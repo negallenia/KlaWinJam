@@ -14,15 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.UiSkin
   panel: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
   screen: {fileID: 21300000, guid: 1e981d176382e48478c1a0472b00c676, type: 3}
-  statusBar: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
+  statusBar: {fileID: 21300000, guid: 60ffb71e81569fa4e9c49e4ad2540057, type: 3}
   card: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
   button: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
   buttonPrimary: {fileID: 21300000, guid: eeeea3a310d999e4a817cdfb1b780bd2, type: 3}
-  slot: {fileID: 0}
-  window: {fileID: 0}
-  warpSegment: {fileID: 0}
-  warpSegmentFill: {fileID: 0}
-  dialFace: {fileID: 0}
+  slot: {fileID: 21300000, guid: 76506d0addb3f3d428c82796fbd22bb7, type: 3}
+  window: {fileID: 21300000, guid: 6f8f0f87cf516e746b43c65e0a845ced, type: 3}
+  warpSegment: {fileID: 21300000, guid: a36af1b458f2d214ca3cb8a1225100dc, type: 3}
+  warpSegmentFill: {fileID: 21300000, guid: ee7104848b8b5844f803c7b43efae95d, type: 3}
+  dialFace: {fileID: 21300000, guid: 35b45b9ca57b97d4bad4cd297555de59, type: 3}
   pixelsPerUnitMultiplier: 0.25
   panelColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
   screenColor: {r: 0.9843137, g: 0.92156863, b: 0.92156863, a: 1}
