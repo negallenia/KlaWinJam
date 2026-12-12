@@ -73,10 +73,10 @@ namespace KluJam.Encounter
             enemy.sizeDelta = Vector2.one * e.enemySize;
             ship.sizeDelta = Vector2.one * e.shipSize;
 
-            enemyImage.sprite = art.alien.At(t);
-            enemyImage.enabled = art.alien.HasFrames;
-            shipImage.sprite = art.ship.At(t);
-            shipImage.enabled = art.ship.HasFrames;
+            //enemyImage.sprite = art.alien.At(t);
+            //enemyImage.enabled = art.alien.HasFrames;
+            //shipImage.sprite = art.ship.At(t);
+            //shipImage.enabled = art.ship.HasFrames;
             background.sprite = e.background.At(t);
             background.enabled = e.background.HasFrames;
         }
