@@ -18,7 +18,15 @@ namespace KluJam.Encounter
         float from, to, stepT = 1f;
         public float EnemyX { get; private set; }
 
+        public RectTransform Projectile;
+        public RectTransform[] Attack;
+        public RectTransform[] Effect;
+
+        private EnemyAttack currentAttack;
+
+
         EncounterSettings Settings => session.content.encounter;
+
 
         void Start()
         {
@@ -32,6 +40,7 @@ namespace KluJam.Encounter
             session.Ticked += OnTick;
             session.StateChanged += OnState;
             session.PhaseStarted += OnPhase;
+            session.AttackTriggered += OnAttack;
         }
 
         void OnDisable()
@@ -39,6 +48,7 @@ namespace KluJam.Encounter
             session.Ticked -= OnTick;
             session.StateChanged -= OnState;
             session.PhaseStarted -= OnPhase;
+            session.AttackTriggered += OnAttack;
         }
 
         void OnTick(int tick)
@@ -92,6 +102,53 @@ namespace KluJam.Encounter
 
             background.sprite = e.background.At(t);
             background.enabled = e.background.HasFrames;
+
+            /* draw projectile */
+            if (currentAttack != EnemyAttack.None &&
+                Attack[(int)currentAttack] != null &&
+                Attack[(int)currentAttack].gameObject.activeSelf &&
+                currentAttack != EnemyAttack.Lazer)
+            {
+                Projectile.anchoredPosition = Vector2.MoveTowards(
+                    Projectile.anchoredPosition,
+                    ship.anchoredPosition,
+                    session.projectileSpeed
+                );
+
+                if (Vector2.Distance(Projectile.anchoredPosition, ship.anchoredPosition) < 0.1f)
+                {
+                    Attack[(int)currentAttack].gameObject.SetActive(false);
+                    Effect[(int)currentAttack].gameObject.SetActive(true);
+                }
+            }
+        }
+
+        // public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Hit, EnergyDrain }
+        void OnAttack(EnemyAttack attack)
+        {
+            resetProjectile();
+
+            currentAttack = attack;
+            if (attack == EnemyAttack.None)
+            {
+                return;
+            }
+
+             
+            Attack[(int)attack].gameObject.SetActive(true);
+            if (attack == EnemyAttack.Lazer)
+            {
+                Effect[(int)attack].gameObject.SetActive(true);
+            }
+        }
+
+        private void resetProjectile()
+        {
+            Projectile.anchoredPosition = enemy.anchoredPosition;
+            for (int i = 1; i < Attack.Length; i++)
+            {
+                Attack[i].gameObject.SetActive(false);
+            }
         }
     }
 }

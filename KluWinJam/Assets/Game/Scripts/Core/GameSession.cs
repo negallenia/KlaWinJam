@@ -10,6 +10,8 @@ using UnityEngine.UI;
 namespace KluJam.Core
 {
     public enum GameState { Intro, Planning, Dispatching, PhaseTransition, WarpReady, Paused, Failed, Success }
+    // dont forget to add visual attacks on enemy/player if adding more attacks
+    public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Hit, EnergyDrain }
 
     public class GameSession : MonoBehaviour
     {
@@ -38,16 +40,31 @@ namespace KluJam.Core
 
         /* Charge stuff */
         public float chargeStep;
-        public float enemyStep = 10f;
         private float currentCharge;
         private float stepCharge;
+
+        /* Movement */
+        public float enemyStep;
+
+        /* Attack stuff*/
+        public event Action<EnemyAttack> AttackTriggered;
+        public int attackDelay;
+        public int projectileSpeed;
+        private int attackDelayCounter;
+        private EnemyAttack currentAttack;
+
 
         GameState beforePause;
         float transitionLeft;
 
         void Awake() => board.TileClicked += RequestRotation;
 
-        void Start() => StartRun(debugSeed != 0 ? debugSeed : UnityEngine.Random.Range(1, int.MaxValue));
+        void Start()
+        {
+            StartRun(debugSeed != 0 ? debugSeed : UnityEngine.Random.Range(1, int.MaxValue));
+            attackDelay = 5;
+            attackDelayCounter = attackDelay;
+        }
 
         void Update()
         {
@@ -110,6 +127,18 @@ namespace KluJam.Core
             if (currentCharge > (100 + chargeStep * 3))
             {
                 SetState(GameState.Success);
+            }
+
+            /* attack trigger */
+            if (currentAttack == EnemyAttack.None)
+            {
+                attackDelayCounter--;
+                if (attackDelayCounter <= 0)
+                {
+                    attackDelayCounter = attackDelay;
+                    currentAttack = GetRandomAttack();
+                    AttackTriggered?.Invoke(currentAttack);
+                }
             }
         }
 
@@ -204,9 +233,23 @@ namespace KluJam.Core
             StateChanged?.Invoke(s);
         }
 
+        /* For outside calles (handled in bottom bar panel, for example) */
         public void FailGame()
         {
             SetState(GameState.Failed);
+        }
+
+        /* Monster attack */
+        private EnemyAttack GetRandomAttack()
+        {
+            return (EnemyAttack)UnityEngine.Random.Range(1, 1);
+            return (EnemyAttack)UnityEngine.Random.Range(1, System.Enum.GetValues(typeof(EnemyAttack)).Length);
+        }
+
+        private void ResetEnemyAttack()
+        {
+            currentAttack = EnemyAttack.None;
+            AttackTriggered?.Invoke(currentAttack);
         }
     }
 }
