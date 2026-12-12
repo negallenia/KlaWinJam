@@ -5,6 +5,7 @@ using KluJam.Puzzle;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 namespace KluJam.Core
 {
@@ -27,12 +28,18 @@ namespace KluJam.Core
         public event Action<GameState> StateChanged;
         public event Action<int, PhaseDefinition> PhaseStarted;
         public event Action<int> Ticked;
+        public event Action Charged;
         public event Action TimeChanged;
         public event Action<GridCoord> TileRotated;
         public event Action BoardReset;
         public event Action<int, int> WarpProgress;
         public event Action<int, MaterialId> MaterialCollected;
         public event Action<string> Feedback;
+
+        /* Charge stuff */
+        public float chargeStep;
+        private float currentCharge;
+        private float stepCharge;
 
         GameState beforePause;
         float transitionLeft;
@@ -49,7 +56,11 @@ namespace KluJam.Core
             if (State == GameState.Planning || State == GameState.Dispatching)
             {
                 int fired = Clock.Advance(dt);
-                for (int i = fired - 1; i >= 0; i--) Ticked?.Invoke(Clock.Ticks - i);
+                for (int i = fired - 1; i >= 0; i--)
+                {
+                    Ticked?.Invoke(Clock.Ticks - i);
+                    HandleGameTick();
+                }
                 TimeChanged?.Invoke();
                 if (State == GameState.Dispatching) board.TickCargo(dt);
                 if (Clock.Done) SetState(GameState.Failed);
@@ -72,10 +83,31 @@ namespace KluJam.Core
             Clock = new RunClock(content.timing.totalSeconds, content.timing.tickSeconds);
             PhaseIndex = 0;
             CompletedPhases = 0;
+
+            currentCharge = 0;
+            stepCharge = 0;
+
             LoadPhase();
             WarpProgress?.Invoke(0, content.phases.Count);
             TimeChanged?.Invoke();
             SetState(GameState.Intro);
+        }
+
+        private void HandleGameTick()
+        {
+            currentCharge += chargeStep;
+            stepCharge += chargeStep;
+
+            if (stepCharge > 33f)
+            {
+                stepCharge = 0f;
+                Charged?.Invoke();
+            }
+           
+            if (currentCharge > 100)
+            {
+                // game win here
+            }
         }
 
         void LoadPhase()
