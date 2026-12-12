@@ -30,7 +30,7 @@ MonoBehaviour:
     bobPixels: 5
     bobSpeed: 1.6
     starCount: 70
-    starSpeed: 18
+    starSpeed: 300
     starSize: {x: 2, y: 5}
     starColor: {r: 1, g: 0.96, b: 0.85, a: 0.85}
     background:
