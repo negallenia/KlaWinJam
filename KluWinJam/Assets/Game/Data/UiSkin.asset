@@ -12,21 +12,40 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f677eb8cc95bb3c499ff2bb7fad6e956, type: 3}
   m_Name: UiSkin
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.UiSkin
-  panel: {fileID: 0}
-  screen: {fileID: 0}
-  statusBar: {fileID: 0}
-  card: {fileID: 0}
-  button: {fileID: 0}
-  buttonPrimary: {fileID: 0}
+  panel: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
+  screen: {fileID: 21300000, guid: 1e981d176382e48478c1a0472b00c676, type: 3}
+  statusBar: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
+  card: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
+  button: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
+  buttonPrimary: {fileID: 21300000, guid: eeeea3a310d999e4a817cdfb1b780bd2, type: 3}
   slot: {fileID: 0}
-  gaugeFrame: {fileID: 0}
-  gaugeFill: {fileID: 0}
+  window: {fileID: 0}
   warpSegment: {fileID: 0}
   warpSegmentFill: {fileID: 0}
-  tileRotatable: {fileID: 0}
-  tileFixed: {fileID: 0}
-  tileEmpty: {fileID: 0}
-  tileBlocked: {fileID: 0}
-  trackStraight: {fileID: 0}
-  trackCorner: {fileID: 0}
+  dialFace: {fileID: 0}
   pixelsPerUnitMultiplier: 0.25
+  panelColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  screenColor: {r: 0.9843137, g: 0.92156863, b: 0.92156863, a: 1}
+  statusBarColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  cardColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  buttonColor: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
+  buttonPrimaryColor: {r: 0.9137255, g: 0.7137255, b: 0.3764706, a: 1}
+  slotColor: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
+  slotCollectedColor: {r: 0.64705884, g: 0.7411765, b: 0.5372549, a: 1}
+  windowColor: {r: 0.039215688, g: 0.0627451, b: 0.11764706, a: 1}
+  warpSegmentColor: {r: 0.7882353, g: 0.7254902, b: 0.6039216, a: 1}
+  warpSegmentFillColor: {r: 0.9137255, g: 0.7137255, b: 0.3764706, a: 1}
+  dialFaceColor: {r: 0.05882353, g: 0.101960786, b: 0.16862746, a: 1}
+  dialMarkColor: {r: 0.7882353, g: 0.7254902, b: 0.6039216, a: 1}
+  dialNeedleColor: {r: 0.9137255, g: 0.7137255, b: 0.3764706, a: 1}
+  bevelLight: {r: 0.22745098, g: 0.33333334, b: 0.4862745, a: 1}
+  bevelDark: {r: 0.043137256, g: 0.07450981, b: 0.1254902, a: 1}
+  glow: {r: 0.38039216, g: 0.6117647, b: 0.59607846, a: 1}
+  heading: {r: 0.9607843, g: 0.9019608, b: 0.78431374, a: 1}
+  body: {r: 0.9607843, g: 0.9019608, b: 0.78431374, a: 1}
+  muted: {r: 0.7882353, g: 0.7254902, b: 0.6039216, a: 1}
+  accent: {r: 0.9137255, g: 0.7137255, b: 0.3764706, a: 1}
+  warning: {r: 0.8627451, g: 0.4745098, b: 0.41960785, a: 1}
+  onPrimary: {r: 0.09411765, g: 0.15686275, b: 0.24705882, a: 1}
+  enemy: {r: 0.8784314, g: 0.1254902, b: 0.59607846, a: 1}
+  player: {r: 0.627451, g: 0.8784314, b: 0.972549, a: 1}
