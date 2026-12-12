@@ -73,11 +73,11 @@ namespace KluJam.UI
             pausePanel.SetActive(s == GameState.Paused);
             failurePanel.SetActive(s == GameState.Failed);
             transitionPanel.SetActive(s == GameState.PhaseTransition);
-            endingPanel.SetActive(s == GameState.Ending);
+            endingPanel.SetActive(s == GameState.Success);
 
             hintText.text = planning ? "Click tracks to rotate them." : s == GameState.WarpReady ? "Warp drive ready!" : "";
             if (s == GameState.PhaseTransition) transitionText.text = session.Phase.countermeasure + " crafted!";
-            if (s == GameState.Ending) endingStats.text = TimeString(session.Clock.Remaining) + " left";
+            if (s == GameState.Success) endingStats.text = TimeString(session.Clock.Remaining) + " left";
             if (s == GameState.Intro)
             {
                 UpdateTime();

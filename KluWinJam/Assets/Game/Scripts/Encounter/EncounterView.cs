@@ -20,6 +20,13 @@ namespace KluJam.Encounter
 
         EncounterSettings Settings => session.content.encounter;
 
+        void Start()
+        {
+            float width = window.rect.width;
+            enemy.anchoredPosition = new Vector2(width * 0.1f, enemy.anchoredPosition.y);
+            ship.anchoredPosition = new Vector2(width * 0.92f, ship.anchoredPosition.y);
+        }
+
         void OnEnable()
         {
             session.Ticked += OnTick;
@@ -36,9 +43,17 @@ namespace KluJam.Encounter
 
         void OnTick(int tick)
         {
-            from = EnemyX;
-            to = Mathf.Lerp(Settings.enemyStart, Settings.enemyCatch, session.Clock.Progress);
-            stepT = 0f;
+            enemy.anchoredPosition = new Vector2 (
+                enemy.anchoredPosition.x + session.enemyStep,
+                enemy.anchoredPosition.y);
+
+            if (enemy.anchoredPosition.x >= ship.anchoredPosition.x)
+            {
+                session.FailGame();
+            }
+            //from = EnemyX;
+            //to = Mathf.Lerp(Settings.enemyStart, Settings.enemyCatch, session.Clock.Progress);
+            //stepT = 0f;
         }
 
         void OnPhase(int i, PhaseDefinition p) => status.text = p.threat;
@@ -51,7 +66,7 @@ namespace KluJam.Encounter
                 stepT = 1f;
             }
             else if (s == GameState.WarpReady) status.text = "WARP READY";
-            else if (s == GameState.Ending) status.text = "ESCAPED!";
+            else if (s == GameState.Success) status.text = "ESCAPED!";
             else if (s == GameState.Failed) status.text = "[Caught text]";
         }
 
@@ -67,16 +82,14 @@ namespace KluJam.Encounter
                 EnemyX = Mathf.Lerp(from, to, Mathf.SmoothStep(0, 1, stepT));
             }
 
-            float w = window.rect.width;
-            enemy.anchoredPosition = new Vector2(EnemyX * w, Mathf.Sin(t * e.bobSpeed) * e.bobPixels);
-            ship.anchoredPosition = new Vector2(e.shipPosition * w, Mathf.Sin(t * e.bobSpeed + 1.7f) * e.bobPixels);
+            //float w = window.rect.width;
+            /* vertical bob */
+            enemy.anchoredPosition =  new Vector2(enemy.anchoredPosition.x, Mathf.Sin(t * e.bobSpeed) * e.bobPixels);
+            //enemy.anchoredPosition = new Vector2(EnemyX * w, Mathf.Sin(t * e.bobSpeed) * e.bobPixels);
+            ship.anchoredPosition = new Vector2(ship.anchoredPosition.x, Mathf.Sin(t * e.bobSpeed + 1.7f) * e.bobPixels);
             enemy.sizeDelta = Vector2.one * e.enemySize;
             ship.sizeDelta = Vector2.one * e.shipSize;
 
-            //enemyImage.sprite = art.alien.At(t);
-            //enemyImage.enabled = art.alien.HasFrames;
-            //shipImage.sprite = art.ship.At(t);
-            //shipImage.enabled = art.ship.HasFrames;
             background.sprite = e.background.At(t);
             background.enabled = e.background.HasFrames;
         }

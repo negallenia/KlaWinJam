@@ -9,7 +9,7 @@ using UnityEngine.UI;
 
 namespace KluJam.Core
 {
-    public enum GameState { Intro, Planning, Dispatching, PhaseTransition, WarpReady, Paused, Failed, Ending }
+    public enum GameState { Intro, Planning, Dispatching, PhaseTransition, WarpReady, Paused, Failed, Success }
 
     public class GameSession : MonoBehaviour
     {
@@ -38,6 +38,7 @@ namespace KluJam.Core
 
         /* Charge stuff */
         public float chargeStep;
+        public float enemyStep = 10f;
         private float currentCharge;
         private float stepCharge;
 
@@ -104,9 +105,11 @@ namespace KluJam.Core
                 Charged?.Invoke();
             }
            
-            if (currentCharge > 100)
+            // charge sound ?
+
+            if (currentCharge > (100 + chargeStep * 3))
             {
-                // game win here
+                SetState(GameState.Success);
             }
         }
 
@@ -187,7 +190,7 @@ namespace KluJam.Core
 
         public void RequestWarp()
         {
-            if (State == GameState.WarpReady) SetState(GameState.Ending);
+            if (State == GameState.WarpReady) SetState(GameState.Success);
         }
 
         public void RetrySameSeed() => StartRun(Seed);
@@ -199,6 +202,11 @@ namespace KluJam.Core
             State = s;
             board.SetInteractable(s == GameState.Planning);
             StateChanged?.Invoke(s);
+        }
+
+        public void FailGame()
+        {
+            SetState(GameState.Failed);
         }
     }
 }

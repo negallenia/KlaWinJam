@@ -89,7 +89,7 @@ namespace KluJam.Tests
 
             Assert.AreEqual(GameState.WarpReady, session.State);
             session.RequestWarp();
-            Assert.AreEqual(GameState.Ending, session.State);
+            Assert.AreEqual(GameState.Success, session.State);
             session.RetrySameSeed();
             Assert.AreEqual(GameState.Intro, session.State);
             Assert.AreEqual(0, session.CompletedPhases);

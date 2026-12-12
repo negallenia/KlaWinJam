@@ -68,7 +68,7 @@ namespace KluJam.Audio
             if (s == GameState.Paused) musicSource.Pause();
             else musicSource.UnPause();
             if (s == GameState.WarpReady) Play(warpReady);
-            if (s == GameState.Ending) Play(warp);
+            if (s == GameState.Success) Play(warp);
             if (s == GameState.Failed) Play(caught);
         }
 
