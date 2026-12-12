@@ -1,0 +1,1147 @@
+fileFormatVersion: 2
+guid: aa9d0525db6dcf4439ae8b952c804722
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -733807963881418933
+    second: recipe_mirror_images_0
+  - first:
+      213: -6787138867159498283
+    second: recipe_mirror_images_1
+  - first:
+      213: -5211816763272175454
+    second: recipe_mirror_images_2
+  - first:
+      213: -5622623058668882456
+    second: recipe_mirror_images_3
+  - first:
+      213: -1157352417998211196
+    second: recipe_mirror_images_4
+  - first:
+      213: 421701728603228287
+    second: recipe_mirror_images_5
+  - first:
+      213: 6497143411701610235
+    second: recipe_mirror_images_6
+  - first:
+      213: 1861787646741331722
+    second: recipe_mirror_images_7
+  - first:
+      213: 6742012881815484028
+    second: recipe_mirror_images_8
+  - first:
+      213: -1712342882307671738
+    second: recipe_mirror_images_9
+  - first:
+      213: -5653945641068005204
+    second: recipe_mirror_images_10
+  - first:
+      213: 737284681199880233
+    second: recipe_mirror_images_11
+  - first:
+      213: -3779444537583672456
+    second: recipe_mirror_images_12
+  - first:
+      213: 1774508987230943324
+    second: recipe_mirror_images_13
+  - first:
+      213: -1684748396942277738
+    second: recipe_mirror_images_14
+  - first:
+      213: -284475455314397069
+    second: recipe_mirror_images_15
+  - first:
+      213: -1830850564988017104
+    second: recipe_mirror_images_16
+  - first:
+      213: -8468814962974813695
+    second: recipe_mirror_images_17
+  - first:
+      213: 6075805264595298446
+    second: recipe_mirror_images_18
+  - first:
+      213: 2339418834032463623
+    second: recipe_mirror_images_19
+  - first:
+      213: 4646470019121643781
+    second: recipe_mirror_images_20
+  - first:
+      213: 8424026294105889108
+    second: recipe_mirror_images_21
+  - first:
+      213: 7652785261756633317
+    second: recipe_mirror_images_22
+  - first:
+      213: -2804406361346383729
+    second: recipe_mirror_images_23
+  - first:
+      213: 2879867557479644924
+    second: recipe_mirror_images_24
+  - first:
+      213: 4384842196842951938
+    second: recipe_mirror_images_25
+  - first:
+      213: 9190738298264354226
+    second: recipe_mirror_images_26
+  - first:
+      213: -3463297536236815376
+    second: recipe_mirror_images_27
+  - first:
+      213: -5689103375112877882
+    second: recipe_mirror_images_28
+  - first:
+      213: -8657456694309190579
+    second: recipe_mirror_images_29
+  - first:
+      213: -788967030617095429
+    second: recipe_mirror_images_30
+  - first:
+      213: 2510381726327961264
+    second: recipe_mirror_images_31
+  - first:
+      213: -456094726646653161
+    second: recipe_mirror_images_32
+  - first:
+      213: 1531750007010905840
+    second: recipe_mirror_images_33
+  - first:
+      213: 7447238490677101310
+    second: recipe_mirror_images_34
+  - first:
+      213: 2217041613079447601
+    second: recipe_mirror_images_35
+  - first:
+      213: 6637649727315931404
+    second: recipe_mirror_images_36
+  - first:
+      213: -7180354931220330064
+    second: recipe_mirror_images_37
+  - first:
+      213: 2564003180780857184
+    second: recipe_mirror_images_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_mirror_images_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 258
+        width: 95
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fce737b8df0d5f0800000000000000
+      internalID: -733807963881418933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_1
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 250
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d106bdf82d3fc1a0800000000000000
+      internalID: -6787138867159498283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_2
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 252
+        width: 195
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a06cb66448eba7b0800000000000000
+      internalID: -5211816763272175454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_3
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 277
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5fe1a3e1e68f1b0800000000000000
+      internalID: -5622623058668882456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 114
+        width: 117
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487f6459b1240ffe0800000000000000
+      internalID: -1157352417998211196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_5
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 258
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f784096ec7f2ad500800000000000000
+      internalID: 421701728603228287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_6
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 252
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf67e35728d7a2a50800000000000000
+      internalID: 6497143411701610235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_7
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 277
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f3a33200666d910800000000000000
+      internalID: 1861787646741331722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_8
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 17
+        width: 116
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7638bbcef0709d50800000000000000
+      internalID: 6742012881815484028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_9
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 258
+        width: 38
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649f16e88398c38e0800000000000000
+      internalID: -1712342882307671738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_10
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 252
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8f5c435662981b0800000000000000
+      internalID: -5653945641068005204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_11
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 277
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9288141e28c5b3a00800000000000000
+      internalID: 737284681199880233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_12
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 232
+        width: 95
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873e809a737bc8bc0800000000000000
+      internalID: -3779444537583672456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 93
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5873aaa58250a810800000000000000
+      internalID: 1774508987230943324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_14
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 232
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693c85852429e98e0800000000000000
+      internalID: -1684748396942277738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_15
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 232
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378faa2a4175d0cf0800000000000000
+      internalID: -284475455314397069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_16
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 232
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036e0158c138796e0800000000000000
+      internalID: -1830850564988017104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_17
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 232
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1029f5f29a9b87a80800000000000000
+      internalID: -8468814962974813695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_18
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 232
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88a6a872b8915450800000000000000
+      internalID: 6075805264595298446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_19
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 175
+        width: 95
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f0d57e809477020800000000000000
+      internalID: 2339418834032463623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_20
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 167
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5018f354dd39b7040800000000000000
+      internalID: 4646470019121643781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_21
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 169
+        width: 195
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4595bb6384728e470800000000000000
+      internalID: 8424026294105889108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_22
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 178
+        width: 89
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0595d36a7243a60800000000000000
+      internalID: 7652785261756633317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 149
+        width: 93
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f806a12d54fb419d0800000000000000
+      internalID: -2804406361346383729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_24
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 149
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfefebb094857f720800000000000000
+      internalID: 2879867557479644924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_25
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 149
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205b7f20fb61adc30800000000000000
+      internalID: 4384842196842951938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_26
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 149
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdff93a9cf0c8f70800000000000000
+      internalID: 9190738298264354226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_27
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 92
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb7e197d35efefc0800000000000000
+      internalID: -3463297536236815376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_28
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 111
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8cbeb5f9e3c01b0800000000000000
+      internalID: -5689103375112877882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_29
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 84
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d448f5571098ad780800000000000000
+      internalID: -8657456694309190579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_30
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 86
+        width: 195
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2c2907aa60d05f0800000000000000
+      internalID: -788967030617095429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_31
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 111
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6f86821eaa6d220800000000000000
+      internalID: 2510381726327961264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_32
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 98
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f1c4a3340aba9f0800000000000000
+      internalID: -456094726646653161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 93
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe469c048ed14510800000000000000
+      internalID: 1531750007010905840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_34
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 66
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2cc6a33f7e95760800000000000000
+      internalID: 7447238490677101310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_35
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 66
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1380cd7c99384ce10800000000000000
+      internalID: 2217041613079447601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_36
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 66
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01722c524bad1c50800000000000000
+      internalID: 6637649727315931404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_37
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 66
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b94363bb314a5c90800000000000000
+      internalID: -7180354931220330064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_mirror_images_38
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 0
+        width: 94
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0672a69ee4b259320800000000000000
+      internalID: 2564003180780857184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_mirror_images_0: -733807963881418933
+      recipe_mirror_images_1: -6787138867159498283
+      recipe_mirror_images_10: -5653945641068005204
+      recipe_mirror_images_11: 737284681199880233
+      recipe_mirror_images_12: -3779444537583672456
+      recipe_mirror_images_13: 1774508987230943324
+      recipe_mirror_images_14: -1684748396942277738
+      recipe_mirror_images_15: -284475455314397069
+      recipe_mirror_images_16: -1830850564988017104
+      recipe_mirror_images_17: -8468814962974813695
+      recipe_mirror_images_18: 6075805264595298446
+      recipe_mirror_images_19: 2339418834032463623
+      recipe_mirror_images_2: -5211816763272175454
+      recipe_mirror_images_20: 4646470019121643781
+      recipe_mirror_images_21: 8424026294105889108
+      recipe_mirror_images_22: 7652785261756633317
+      recipe_mirror_images_23: -2804406361346383729
+      recipe_mirror_images_24: 2879867557479644924
+      recipe_mirror_images_25: 4384842196842951938
+      recipe_mirror_images_26: 9190738298264354226
+      recipe_mirror_images_27: -3463297536236815376
+      recipe_mirror_images_28: -5689103375112877882
+      recipe_mirror_images_29: -8657456694309190579
+      recipe_mirror_images_3: -5622623058668882456
+      recipe_mirror_images_30: -788967030617095429
+      recipe_mirror_images_31: 2510381726327961264
+      recipe_mirror_images_32: -456094726646653161
+      recipe_mirror_images_33: 1531750007010905840
+      recipe_mirror_images_34: 7447238490677101310
+      recipe_mirror_images_35: 2217041613079447601
+      recipe_mirror_images_36: 6637649727315931404
+      recipe_mirror_images_37: -7180354931220330064
+      recipe_mirror_images_38: 2564003180780857184
+      recipe_mirror_images_4: -1157352417998211196
+      recipe_mirror_images_5: 421701728603228287
+      recipe_mirror_images_6: 6497143411701610235
+      recipe_mirror_images_7: 1861787646741331722
+      recipe_mirror_images_8: 6742012881815484028
+      recipe_mirror_images_9: -1712342882307671738
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

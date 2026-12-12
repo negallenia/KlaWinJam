@@ -1,0 +1,1615 @@
+fileFormatVersion: 2
+guid: 92b62d0d7c048b14aa2eea48874c694e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 246693166351628837
+    second: recipe_antidote_images_0
+  - first:
+      213: 3393864863524359258
+    second: recipe_antidote_images_1
+  - first:
+      213: 8939027945092385001
+    second: recipe_antidote_images_2
+  - first:
+      213: 1882882074544800148
+    second: recipe_antidote_images_3
+  - first:
+      213: -9190439332214079307
+    second: recipe_antidote_images_4
+  - first:
+      213: 1191714925523448590
+    second: recipe_antidote_images_5
+  - first:
+      213: -5562001764540099016
+    second: recipe_antidote_images_6
+  - first:
+      213: -8753175005529481911
+    second: recipe_antidote_images_7
+  - first:
+      213: -2699547677254956780
+    second: recipe_antidote_images_8
+  - first:
+      213: 2252719049504816691
+    second: recipe_antidote_images_9
+  - first:
+      213: -3379768496092042854
+    second: recipe_antidote_images_10
+  - first:
+      213: -4514941503750050636
+    second: recipe_antidote_images_11
+  - first:
+      213: 7442010450890188981
+    second: recipe_antidote_images_12
+  - first:
+      213: 3839840965488583151
+    second: recipe_antidote_images_13
+  - first:
+      213: -3356884629343797736
+    second: recipe_antidote_images_14
+  - first:
+      213: 1438315362595236312
+    second: recipe_antidote_images_15
+  - first:
+      213: 4809678238489601115
+    second: recipe_antidote_images_16
+  - first:
+      213: -2894367767904900038
+    second: recipe_antidote_images_17
+  - first:
+      213: 7004832915619390247
+    second: recipe_antidote_images_18
+  - first:
+      213: 3421130953842123851
+    second: recipe_antidote_images_19
+  - first:
+      213: -7111046137961824288
+    second: recipe_antidote_images_20
+  - first:
+      213: -7844445774545527614
+    second: recipe_antidote_images_21
+  - first:
+      213: -8255008422543005430
+    second: recipe_antidote_images_22
+  - first:
+      213: 4971192061296919683
+    second: recipe_antidote_images_23
+  - first:
+      213: 2108469943010966209
+    second: recipe_antidote_images_24
+  - first:
+      213: 5407867485927537650
+    second: recipe_antidote_images_25
+  - first:
+      213: -7418285490399396698
+    second: recipe_antidote_images_26
+  - first:
+      213: 7926889046452523496
+    second: recipe_antidote_images_27
+  - first:
+      213: -2400175888285148106
+    second: recipe_antidote_images_28
+  - first:
+      213: -5686453833054478168
+    second: recipe_antidote_images_29
+  - first:
+      213: 4152596267712419643
+    second: recipe_antidote_images_30
+  - first:
+      213: 8202101949789069552
+    second: recipe_antidote_images_31
+  - first:
+      213: -3373584139557615889
+    second: recipe_antidote_images_32
+  - first:
+      213: 1174618616424065763
+    second: recipe_antidote_images_33
+  - first:
+      213: 6775792628400684727
+    second: recipe_antidote_images_34
+  - first:
+      213: 6073734269661382174
+    second: recipe_antidote_images_35
+  - first:
+      213: 4697951116095665354
+    second: recipe_antidote_images_36
+  - first:
+      213: -6036325103986997141
+    second: recipe_antidote_images_37
+  - first:
+      213: 2254774017101247117
+    second: recipe_antidote_images_38
+  - first:
+      213: -5021228210147753528
+    second: recipe_antidote_images_39
+  - first:
+      213: -7501124127351786540
+    second: recipe_antidote_images_40
+  - first:
+      213: -2728274956214203963
+    second: recipe_antidote_images_41
+  - first:
+      213: -7175392440352659583
+    second: recipe_antidote_images_42
+  - first:
+      213: 7640886787875423384
+    second: recipe_antidote_images_43
+  - first:
+      213: -5949631002183694742
+    second: recipe_antidote_images_44
+  - first:
+      213: -2153141587564928844
+    second: recipe_antidote_images_45
+  - first:
+      213: -112676280591078568
+    second: recipe_antidote_images_46
+  - first:
+      213: 560764493958008367
+    second: recipe_antidote_images_47
+  - first:
+      213: -6193921791024073939
+    second: recipe_antidote_images_48
+  - first:
+      213: 5182042688594013641
+    second: recipe_antidote_images_49
+  - first:
+      213: 6708535326277845866
+    second: recipe_antidote_images_50
+  - first:
+      213: 8167957534451029331
+    second: recipe_antidote_images_51
+  - first:
+      213: -1153140143193145258
+    second: recipe_antidote_images_52
+  - first:
+      213: -1558373660882551091
+    second: recipe_antidote_images_53
+  - first:
+      213: 3366284354049361601
+    second: recipe_antidote_images_54
+  - first:
+      213: 19079940690070695
+    second: recipe_antidote_images_55
+  - first:
+      213: -7005680611459152813
+    second: recipe_antidote_images_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_antidote_images_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 291
+        width: 50
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ab7e4b02e6c6300800000000000000
+      internalID: 246693166351628837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 310
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c8c06ac1e691f20800000000000000
+      internalID: 3393864863524359258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_2
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 283
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e885881e8ecd0c70800000000000000
+      internalID: 8939027945092385001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_3
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 310
+        width: 45
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49181375547512a10800000000000000
+      internalID: 1882882074544800148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_4
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 318
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b00a91de10057080800000000000000
+      internalID: -9190439332214079307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_5
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 285
+        width: 103
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e033b592962d98010800000000000000
+      internalID: 1191714925523448590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_6
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 208
+        width: 133
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836dd782ddccfc2b0800000000000000
+      internalID: -5562001764540099016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_7
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 285
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d569275b9768680800000000000000
+      internalID: -8753175005529481911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_8
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 56
+        width: 132
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419ccfab0b7498ad0800000000000000
+      internalID: -2699547677254956780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_9
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 285
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e7d744a04434f10800000000000000
+      internalID: 2252719049504816691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_10
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 310
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99a067a576a811d0800000000000000
+      internalID: -3379768496092042854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_11
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 257
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc6f4f9f94b751c0800000000000000
+      internalID: -4514941503750050636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_12
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 294
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8ed0c5315574760800000000000000
+      internalID: 7442010450890188981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_13
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 257
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1a0f5830bd94530800000000000000
+      internalID: 3839840965488583151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 257
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e7ef31733f961d0800000000000000
+      internalID: -3356884629343797736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_15
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 257
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9e976a33ce5f310800000000000000
+      internalID: 1438315362595236312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_16
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 257
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54691900e86fb240800000000000000
+      internalID: 4809678238489601115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_17
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 257
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c20b0a9d325d7d0800000000000000
+      internalID: -2894367767904900038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_18
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 257
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723257e6c6a263160800000000000000
+      internalID: 7004832915619390247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 237
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b446ad10a7c4a7f20800000000000000
+      internalID: 3421130953842123851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_20
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 240
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef3f55a63d705d90800000000000000
+      internalID: -7111046137961824288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_21
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 238
+        width: 46
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc5664312ee22390800000000000000
+      internalID: -7844445774545527614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09677c9391507d80800000000000000
+      internalID: -8255008422543005430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_23
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 222
+        width: 58
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38448db57d83df440800000000000000
+      internalID: 4971192061296919683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 201
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cab1c4fd3ac24d10800000000000000
+      internalID: 2108469943010966209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_25
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 204
+        width: 35
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb781b83da9c0b40800000000000000
+      internalID: 5407867485927537650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_26
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 182
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac3f4676a4fc0990800000000000000
+      internalID: -7418285490399396698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 183
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1dcbbd697f10e60800000000000000
+      internalID: 7926889046452523496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_28
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 186
+        width: 33
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c5e4c0fbcd0bed0800000000000000
+      internalID: -2400175888285148106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 165
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a02121fd58a511b0800000000000000
+      internalID: -5686453833054478168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_30
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 166
+        width: 48
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b379c98dd4cf0a930800000000000000
+      internalID: 4152596267712419643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_31
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 117
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f067b84448b3d170800000000000000
+      internalID: 8202101949789069552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_32
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 152
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6c6cd591f9e21d0800000000000000
+      internalID: -3373584139557615889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_33
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 119
+        width: 104
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea648288651d4010800000000000000
+      internalID: 1174618616424065763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 147
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be788fee73780e50800000000000000
+      internalID: 6775792628400684727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_35
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 150
+        width: 51
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e168843632d3a4450800000000000000
+      internalID: 6073734269661382174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_36
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 125
+        width: 50
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4380736a9723140800000000000000
+      internalID: 4697951116095665354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_37
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 144
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68051cbc4aaa3ca0800000000000000
+      internalID: -6036325103986997141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_38
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 144
+        width: 45
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82b912b5019a4f10800000000000000
+      internalID: 2254774017101247117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_39
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 128
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c109f5eb83015ab0800000000000000
+      internalID: -5021228210147753528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 129
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3b51d4957a6e790800000000000000
+      internalID: -7501124127351786540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_41
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 132
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c90241e168332ad0800000000000000
+      internalID: -2728274956214203963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_42
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 132
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187a1c4a792eb6c90800000000000000
+      internalID: -7175392440352659583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_43
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 91
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8944a48ec02e90a60800000000000000
+      internalID: 7640886787875423384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_44
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 91
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a668032402aae6da0800000000000000
+      internalID: -5949631002183694742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_45
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 91
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0621a42218e12e0800000000000000
+      internalID: -2153141587564928844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_46
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 91
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ba1c01581bf6ef0800000000000000
+      internalID: -112676280591078568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_47
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 34
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ec401165c38c700800000000000000
+      internalID: 560764493958008367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_48
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 26
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d237577a2f4ca0aa0800000000000000
+      internalID: -6193921791024073939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_49
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 28
+        width: 192
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd6e80ae505ae740800000000000000
+      internalID: 5182042688594013641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_50
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 53
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6343fdf551891d50800000000000000
+      internalID: 6708535326277845866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_51
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 34
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355dd651a1a6a5170800000000000000
+      internalID: 8167957534451029331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_52
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650cabc36293fffe0800000000000000
+      internalID: -1153140143193145258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_53
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 0
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce35cb796b8f5ae0800000000000000
+      internalID: -1558373660882551091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_54
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 0
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c64110e8c177be20800000000000000
+      internalID: 3366284354049361601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_55
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 0
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acca2fda19c34000800000000000000
+      internalID: 19079940690070695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_antidote_images_56
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 0
+        width: 91
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354c2200a92d6ce90800000000000000
+      internalID: -7005680611459152813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_antidote_images_0: 246693166351628837
+      recipe_antidote_images_1: 3393864863524359258
+      recipe_antidote_images_10: -3379768496092042854
+      recipe_antidote_images_11: -4514941503750050636
+      recipe_antidote_images_12: 7442010450890188981
+      recipe_antidote_images_13: 3839840965488583151
+      recipe_antidote_images_14: -3356884629343797736
+      recipe_antidote_images_15: 1438315362595236312
+      recipe_antidote_images_16: 4809678238489601115
+      recipe_antidote_images_17: -2894367767904900038
+      recipe_antidote_images_18: 7004832915619390247
+      recipe_antidote_images_19: 3421130953842123851
+      recipe_antidote_images_2: 8939027945092385001
+      recipe_antidote_images_20: -7111046137961824288
+      recipe_antidote_images_21: -7844445774545527614
+      recipe_antidote_images_22: -8255008422543005430
+      recipe_antidote_images_23: 4971192061296919683
+      recipe_antidote_images_24: 2108469943010966209
+      recipe_antidote_images_25: 5407867485927537650
+      recipe_antidote_images_26: -7418285490399396698
+      recipe_antidote_images_27: 7926889046452523496
+      recipe_antidote_images_28: -2400175888285148106
+      recipe_antidote_images_29: -5686453833054478168
+      recipe_antidote_images_3: 1882882074544800148
+      recipe_antidote_images_30: 4152596267712419643
+      recipe_antidote_images_31: 8202101949789069552
+      recipe_antidote_images_32: -3373584139557615889
+      recipe_antidote_images_33: 1174618616424065763
+      recipe_antidote_images_34: 6775792628400684727
+      recipe_antidote_images_35: 6073734269661382174
+      recipe_antidote_images_36: 4697951116095665354
+      recipe_antidote_images_37: -6036325103986997141
+      recipe_antidote_images_38: 2254774017101247117
+      recipe_antidote_images_39: -5021228210147753528
+      recipe_antidote_images_4: -9190439332214079307
+      recipe_antidote_images_40: -7501124127351786540
+      recipe_antidote_images_41: -2728274956214203963
+      recipe_antidote_images_42: -7175392440352659583
+      recipe_antidote_images_43: 7640886787875423384
+      recipe_antidote_images_44: -5949631002183694742
+      recipe_antidote_images_45: -2153141587564928844
+      recipe_antidote_images_46: -112676280591078568
+      recipe_antidote_images_47: 560764493958008367
+      recipe_antidote_images_48: -6193921791024073939
+      recipe_antidote_images_49: 5182042688594013641
+      recipe_antidote_images_5: 1191714925523448590
+      recipe_antidote_images_50: 6708535326277845866
+      recipe_antidote_images_51: 8167957534451029331
+      recipe_antidote_images_52: -1153140143193145258
+      recipe_antidote_images_53: -1558373660882551091
+      recipe_antidote_images_54: 3366284354049361601
+      recipe_antidote_images_55: 19079940690070695
+      recipe_antidote_images_56: -7005680611459152813
+      recipe_antidote_images_6: -5562001764540099016
+      recipe_antidote_images_7: -8753175005529481911
+      recipe_antidote_images_8: -2699547677254956780
+      recipe_antidote_images_9: 2252719049504816691
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

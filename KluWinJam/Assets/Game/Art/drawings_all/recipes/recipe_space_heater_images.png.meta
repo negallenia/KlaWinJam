@@ -1,0 +1,991 @@
+fileFormatVersion: 2
+guid: 7313967b6a54dde48ba80d064928e0e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9078435021399588702
+    second: recipe_space_heater_images_0
+  - first:
+      213: 4510698498903113740
+    second: recipe_space_heater_images_1
+  - first:
+      213: 4591195831398205076
+    second: recipe_space_heater_images_2
+  - first:
+      213: -8638404246606218608
+    second: recipe_space_heater_images_3
+  - first:
+      213: -2590955403463290790
+    second: recipe_space_heater_images_4
+  - first:
+      213: 1432946942789189873
+    second: recipe_space_heater_images_5
+  - first:
+      213: 4137675196333667745
+    second: recipe_space_heater_images_6
+  - first:
+      213: -6739861075135556484
+    second: recipe_space_heater_images_7
+  - first:
+      213: 6939599469797884201
+    second: recipe_space_heater_images_8
+  - first:
+      213: -82747223868068603
+    second: recipe_space_heater_images_9
+  - first:
+      213: 8619740604337985428
+    second: recipe_space_heater_images_10
+  - first:
+      213: -5306606139198228044
+    second: recipe_space_heater_images_11
+  - first:
+      213: 7489627643518645462
+    second: recipe_space_heater_images_12
+  - first:
+      213: 9212553712785837782
+    second: recipe_space_heater_images_13
+  - first:
+      213: 1537452451956218909
+    second: recipe_space_heater_images_14
+  - first:
+      213: -3814923534419779619
+    second: recipe_space_heater_images_15
+  - first:
+      213: 397223211290316831
+    second: recipe_space_heater_images_16
+  - first:
+      213: 9192852014968068303
+    second: recipe_space_heater_images_17
+  - first:
+      213: -4341781509649215442
+    second: recipe_space_heater_images_18
+  - first:
+      213: -2021663050053269420
+    second: recipe_space_heater_images_19
+  - first:
+      213: -5112489346278254199
+    second: recipe_space_heater_images_20
+  - first:
+      213: 4604827412851775157
+    second: recipe_space_heater_images_21
+  - first:
+      213: -7548638812356212359
+    second: recipe_space_heater_images_22
+  - first:
+      213: 7540401214268995300
+    second: recipe_space_heater_images_23
+  - first:
+      213: -7838438477837839615
+    second: recipe_space_heater_images_24
+  - first:
+      213: -8008117118341151297
+    second: recipe_space_heater_images_25
+  - first:
+      213: -6931532013244572950
+    second: recipe_space_heater_images_26
+  - first:
+      213: -3835406802749301986
+    second: recipe_space_heater_images_27
+  - first:
+      213: -6642196894114439448
+    second: recipe_space_heater_images_28
+  - first:
+      213: -8006625184444002489
+    second: recipe_space_heater_images_29
+  - first:
+      213: -941509449323503818
+    second: recipe_space_heater_images_30
+  - first:
+      213: -825872443387680046
+    second: recipe_space_heater_images_31
+  - first:
+      213: 1114091069794646448
+    second: recipe_space_heater_images_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_space_heater_images_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 252
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ffcf66d841dfd70800000000000000
+      internalID: 9078435021399588702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 244
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c000204d268399e30800000000000000
+      internalID: 4510698498903113740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 246
+        width: 160
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4968eb0984437bf30800000000000000
+      internalID: 4591195831398205076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_3
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 271
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a7fce1b193e1880800000000000000
+      internalID: -8638404246606218608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_4
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 255
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5011bbb9c31b0cd0800000000000000
+      internalID: -2590955403463290790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_5
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 271
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f08ee207a9d2e310800000000000000
+      internalID: 1432946942789189873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_6
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 246
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5b9613ba9fb6930800000000000000
+      internalID: 4137675196333667745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_7
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 134
+        width: 101
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74101dbf043772a0800000000000000
+      internalID: -6739861075135556484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_8
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 246
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921cac043f86e4060800000000000000
+      internalID: 6939599469797884201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_9
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 46
+        width: 101
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50da13b96d50adef0800000000000000
+      internalID: -82747223868068603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_10
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 246
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497939909687f9770800000000000000
+      internalID: 8619740604337985428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_11
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 271
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9be2ef4d52b56b0800000000000000
+      internalID: -5306606139198228044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_12
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 250
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4ffd7f8a080f760800000000000000
+      internalID: 7489627643518645462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 227
+        width: 76
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de4ec4aac099df70800000000000000
+      internalID: 9212553712785837782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_14
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 227
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c57e9fbd0265510800000000000000
+      internalID: 1537452451956218909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_15
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 227
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf91adf14bae0bc0800000000000000
+      internalID: -3814923534419779619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_16
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 227
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10df75f768338500800000000000000
+      internalID: 397223211290316831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_17
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 227
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8d7e8a332939f70800000000000000
+      internalID: 9192852014968068303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_18
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 227
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20dff088b4eeb3c0800000000000000
+      internalID: -4341781509649215442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_19
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 227
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458ca0eca2c91f3e0800000000000000
+      internalID: -2021663050053269420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_20
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 227
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9899d15d60acc09b0800000000000000
+      internalID: -5112489346278254199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_21
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 227
+        width: 78
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6d2037222a7ef30800000000000000
+      internalID: 4604827412851775157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_22
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 117
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97908cb9ef8dd3790800000000000000
+      internalID: -7548638812356212359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_23
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 24
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e67d6024f2e4a860800000000000000
+      internalID: 7540401214268995300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_24
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 16
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103d8b6fbb5483390800000000000000
+      internalID: -7838438477837839615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_25
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 18
+        width: 160
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb50d81e8e37dd090800000000000000
+      internalID: -8008117118341151297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_26
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 43
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea1f49db504ecf90800000000000000
+      internalID: -6931532013244572950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_27
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 27
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bd20175d5e5cac0800000000000000
+      internalID: -3835406802749301986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_28
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 77
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee1b1edd1d22d3a0800000000000000
+      internalID: -6642196894114439448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_29
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 0
+        width: 77
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fc48fc0d0c2e090800000000000000
+      internalID: -8006625184444002489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_30
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 77
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f1668e4261fe2f0800000000000000
+      internalID: -941509449323503818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_31
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 0
+        width: 77
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dae71e6369e984f0800000000000000
+      internalID: -825872443387680046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_space_heater_images_32
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 0
+        width: 77
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b97b8edceb067f00800000000000000
+      internalID: 1114091069794646448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_space_heater_images_0: 9078435021399588702
+      recipe_space_heater_images_1: 4510698498903113740
+      recipe_space_heater_images_10: 8619740604337985428
+      recipe_space_heater_images_11: -5306606139198228044
+      recipe_space_heater_images_12: 7489627643518645462
+      recipe_space_heater_images_13: 9212553712785837782
+      recipe_space_heater_images_14: 1537452451956218909
+      recipe_space_heater_images_15: -3814923534419779619
+      recipe_space_heater_images_16: 397223211290316831
+      recipe_space_heater_images_17: 9192852014968068303
+      recipe_space_heater_images_18: -4341781509649215442
+      recipe_space_heater_images_19: -2021663050053269420
+      recipe_space_heater_images_2: 4591195831398205076
+      recipe_space_heater_images_20: -5112489346278254199
+      recipe_space_heater_images_21: 4604827412851775157
+      recipe_space_heater_images_22: -7548638812356212359
+      recipe_space_heater_images_23: 7540401214268995300
+      recipe_space_heater_images_24: -7838438477837839615
+      recipe_space_heater_images_25: -8008117118341151297
+      recipe_space_heater_images_26: -6931532013244572950
+      recipe_space_heater_images_27: -3835406802749301986
+      recipe_space_heater_images_28: -6642196894114439448
+      recipe_space_heater_images_29: -8006625184444002489
+      recipe_space_heater_images_3: -8638404246606218608
+      recipe_space_heater_images_30: -941509449323503818
+      recipe_space_heater_images_31: -825872443387680046
+      recipe_space_heater_images_32: 1114091069794646448
+      recipe_space_heater_images_4: -2590955403463290790
+      recipe_space_heater_images_5: 1432946942789189873
+      recipe_space_heater_images_6: 4137675196333667745
+      recipe_space_heater_images_7: -6739861075135556484
+      recipe_space_heater_images_8: 6939599469797884201
+      recipe_space_heater_images_9: -82747223868068603
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

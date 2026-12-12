@@ -1,0 +1,809 @@
+fileFormatVersion: 2
+guid: 32ed8e0a215ed884c87cdbc3c4c8779c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -951114179526603940
+    second: recipe_hot_tea_images_0
+  - first:
+      213: -3117548243251879441
+    second: recipe_hot_tea_images_1
+  - first:
+      213: -6167661176665547194
+    second: recipe_hot_tea_images_2
+  - first:
+      213: 6769780601597126122
+    second: recipe_hot_tea_images_3
+  - first:
+      213: -8079444650182398793
+    second: recipe_hot_tea_images_4
+  - first:
+      213: 8531351898481430948
+    second: recipe_hot_tea_images_5
+  - first:
+      213: 4068042801947878154
+    second: recipe_hot_tea_images_6
+  - first:
+      213: 1497958900082973183
+    second: recipe_hot_tea_images_7
+  - first:
+      213: 3159581379412347212
+    second: recipe_hot_tea_images_8
+  - first:
+      213: 2569065561398846849
+    second: recipe_hot_tea_images_9
+  - first:
+      213: 8518219923370870878
+    second: recipe_hot_tea_images_10
+  - first:
+      213: 9185481479159518153
+    second: recipe_hot_tea_images_11
+  - first:
+      213: 6770437386286090513
+    second: recipe_hot_tea_images_12
+  - first:
+      213: -7370469535189293354
+    second: recipe_hot_tea_images_13
+  - first:
+      213: 3616402807244370787
+    second: recipe_hot_tea_images_14
+  - first:
+      213: -5979641345472674419
+    second: recipe_hot_tea_images_15
+  - first:
+      213: -756440341106524451
+    second: recipe_hot_tea_images_16
+  - first:
+      213: -422619655717816480
+    second: recipe_hot_tea_images_17
+  - first:
+      213: -5779031426823034536
+    second: recipe_hot_tea_images_18
+  - first:
+      213: -2554575844047331635
+    second: recipe_hot_tea_images_19
+  - first:
+      213: -6772975961427769451
+    second: recipe_hot_tea_images_20
+  - first:
+      213: -9213070301946760058
+    second: recipe_hot_tea_images_21
+  - first:
+      213: 116635852146946457
+    second: recipe_hot_tea_images_22
+  - first:
+      213: -5117568156591548848
+    second: recipe_hot_tea_images_23
+  - first:
+      213: -7422105065382461798
+    second: recipe_hot_tea_images_24
+  - first:
+      213: 6236858611779603440
+    second: recipe_hot_tea_images_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 262
+        width: 154
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bca7461b6fcc2f0800000000000000
+      internalID: -951114179526603940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_1
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 287
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe124d6e36e3cb4d0800000000000000
+      internalID: -3117548243251879441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_2
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 260
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ed1e566d0186aa0800000000000000
+      internalID: -6167661176665547194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_3
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 287
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5e68dd69713fd50800000000000000
+      internalID: 6769780601597126122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_4
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 274
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bca27bb5eb00ef80800000000000000
+      internalID: -8079444650182398793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_5
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 287
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a117d2c953756670800000000000000
+      internalID: 8531351898481430948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_6
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 262
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03203dff57947830800000000000000
+      internalID: 4068042801947878154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_7
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 287
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9949fdea1d9c410800000000000000
+      internalID: 1497958900082973183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_8
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 274
+        width: 91
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49cfce368619db20800000000000000
+      internalID: 3159581379412347212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_9
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 260
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1852edf348727a320800000000000000
+      internalID: 2569065561398846849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_10
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 287
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e580d2b83ebc63670800000000000000
+      internalID: 8518219923370870878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_11
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 262
+        width: 56
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c39b301db2697f70800000000000000
+      internalID: 9185481479159518153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 242
+        width: 93
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1194b977eec65fd50800000000000000
+      internalID: 6770437386286090513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_13
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 242
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d624371205d6b990800000000000000
+      internalID: -7370469535189293354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_14
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 242
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363b682513b003230800000000000000
+      internalID: 3616402807244370787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_15
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 242
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85ccd6b0eb040da0800000000000000
+      internalID: -5979641345472674419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_16
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 136
+        width: 181
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddef19e74859085f0800000000000000
+      internalID: -756440341106524451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_17
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 242
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06777d989ad822af0800000000000000
+      internalID: -422619655717816480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_18
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 242
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859e4623981cccfa0800000000000000
+      internalID: -5779031426823034536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_19
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 242
+        width: 95
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dced3c7fdc25c8cd0800000000000000
+      internalID: -2554575844047331635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_20
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 18
+        width: 116
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59786d27f3e8102a0800000000000000
+      internalID: -6772975961427769451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_21
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 136
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68433c19f59942080800000000000000
+      internalID: -9213070301946760058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_22
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 130
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9913b4780bf5e9100800000000000000
+      internalID: 116635852146946457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_23
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 98
+        width: 94
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056928820eebaf8b0800000000000000
+      internalID: -5117568156591548848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_24
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 98
+        width: 94
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e304c54c26ff890800000000000000
+      internalID: -7422105065382461798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_hot_tea_images_25
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 0
+        width: 95
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb8575fcd5cd8650800000000000000
+      internalID: 6236858611779603440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_hot_tea_images_0: -951114179526603940
+      recipe_hot_tea_images_1: -3117548243251879441
+      recipe_hot_tea_images_10: 8518219923370870878
+      recipe_hot_tea_images_11: 9185481479159518153
+      recipe_hot_tea_images_12: 6770437386286090513
+      recipe_hot_tea_images_13: -7370469535189293354
+      recipe_hot_tea_images_14: 3616402807244370787
+      recipe_hot_tea_images_15: -5979641345472674419
+      recipe_hot_tea_images_16: -756440341106524451
+      recipe_hot_tea_images_17: -422619655717816480
+      recipe_hot_tea_images_18: -5779031426823034536
+      recipe_hot_tea_images_19: -2554575844047331635
+      recipe_hot_tea_images_2: -6167661176665547194
+      recipe_hot_tea_images_20: -6772975961427769451
+      recipe_hot_tea_images_21: -9213070301946760058
+      recipe_hot_tea_images_22: 116635852146946457
+      recipe_hot_tea_images_23: -5117568156591548848
+      recipe_hot_tea_images_24: -7422105065382461798
+      recipe_hot_tea_images_25: 6236858611779603440
+      recipe_hot_tea_images_3: 6769780601597126122
+      recipe_hot_tea_images_4: -8079444650182398793
+      recipe_hot_tea_images_5: 8531351898481430948
+      recipe_hot_tea_images_6: 4068042801947878154
+      recipe_hot_tea_images_7: 1497958900082973183
+      recipe_hot_tea_images_8: 3159581379412347212
+      recipe_hot_tea_images_9: 2569065561398846849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

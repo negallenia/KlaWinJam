@@ -1,0 +1,809 @@
+fileFormatVersion: 2
+guid: a5057af1708d7604f858ae9b5daedc21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -931713233931876347
+    second: recipe_magnet_images_0
+  - first:
+      213: -6338293614375785481
+    second: recipe_magnet_images_1
+  - first:
+      213: 5283130079741606319
+    second: recipe_magnet_images_2
+  - first:
+      213: 7130110564087203711
+    second: recipe_magnet_images_3
+  - first:
+      213: 1867134479657556987
+    second: recipe_magnet_images_4
+  - first:
+      213: -693350336551172784
+    second: recipe_magnet_images_5
+  - first:
+      213: -2665096129337948865
+    second: recipe_magnet_images_6
+  - first:
+      213: 3010251835957861511
+    second: recipe_magnet_images_7
+  - first:
+      213: -818686590978374972
+    second: recipe_magnet_images_8
+  - first:
+      213: 5965390810623502070
+    second: recipe_magnet_images_9
+  - first:
+      213: 3618774095363618281
+    second: recipe_magnet_images_10
+  - first:
+      213: -6756550333164904779
+    second: recipe_magnet_images_11
+  - first:
+      213: -3081381809520289118
+    second: recipe_magnet_images_12
+  - first:
+      213: 5662052337452023208
+    second: recipe_magnet_images_13
+  - first:
+      213: -2876477473670971788
+    second: recipe_magnet_images_14
+  - first:
+      213: 6545131662538558239
+    second: recipe_magnet_images_15
+  - first:
+      213: 870126162879964356
+    second: recipe_magnet_images_16
+  - first:
+      213: 7907041144915074347
+    second: recipe_magnet_images_17
+  - first:
+      213: 6875014688205657670
+    second: recipe_magnet_images_18
+  - first:
+      213: -6194065201255811114
+    second: recipe_magnet_images_19
+  - first:
+      213: 8474043416817485601
+    second: recipe_magnet_images_20
+  - first:
+      213: 981782285625228369
+    second: recipe_magnet_images_21
+  - first:
+      213: -8328196754587826053
+    second: recipe_magnet_images_22
+  - first:
+      213: 5994851567208145147
+    second: recipe_magnet_images_23
+  - first:
+      213: -2515841441816895830
+    second: recipe_magnet_images_24
+  - first:
+      213: 1452477116367654965
+    second: recipe_magnet_images_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_magnet_images_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 258
+        width: 123
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508c5fa00c3e113f0800000000000000
+      internalID: -931713233931876347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_1
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 250
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb21091a8bd908a0800000000000000
+      internalID: -6338293614375785481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_2
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 252
+        width: 251
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9fd29f0d2715940800000000000000
+      internalID: 5283130079741606319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_3
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 95
+        width: 192
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f778da5f7cd33f260800000000000000
+      internalID: 7130110564087203711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_4
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 258
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb5fdfaae469e910800000000000000
+      internalID: 1867134479657556987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 252
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05548fcda89b066f0800000000000000
+      internalID: -693350336551172784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_6
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 277
+        width: 67
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f350b8ec03da30bd0800000000000000
+      internalID: -2665096129337948865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_7
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 253
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c5cb6881096c920800000000000000
+      internalID: 3010251835957861511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 121
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2cb5212e073a4f0800000000000000
+      internalID: -818686590978374972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_9
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 232
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6e795165359c250800000000000000
+      internalID: 5965390810623502070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_10
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 232
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5b88cddd7783230800000000000000
+      internalID: 3618774095363618281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_11
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 232
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be98ac0549eb32a0800000000000000
+      internalID: -6756550333164904779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_12
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 232
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa5132f19bbc35d0800000000000000
+      internalID: -3081381809520289118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_13
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 232
+        width: 123
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad7f712a96a39e40800000000000000
+      internalID: 5662052337452023208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 175
+        width: 123
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ebd695af2b418d0800000000000000
+      internalID: -2876477473670971788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_15
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 167
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bc5c9c19af4da50800000000000000
+      internalID: 6545131662538558239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_16
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 169
+        width: 251
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4eb30922f431c00800000000000000
+      internalID: 870126162879964356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 149
+        width: 121
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d9f0b27047bbd60800000000000000
+      internalID: 7907041144915074347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_18
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 149
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646571cfe65f86f50800000000000000
+      internalID: 6875014688205657670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_19
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 149
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7f98b54824a0aa0800000000000000
+      internalID: -6194065201255811114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_20
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 149
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127c4a61799d99570800000000000000
+      internalID: 8474043416817485601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_21
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 17
+        width: 158
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c767d79cdff9d00800000000000000
+      internalID: 981782285625228369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_22
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 86
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b784b372d2d4c6c80800000000000000
+      internalID: -8328196754587826053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_23
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 66
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0a2a00dbdf13350800000000000000
+      internalID: 5994851567208145147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_24
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 66
+        width: 122
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae1c45c98fe51dd0800000000000000
+      internalID: -2515841441816895830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_magnet_images_25
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 0
+        width: 122
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5305a75ed3c382410800000000000000
+      internalID: 1452477116367654965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_magnet_images_0: -931713233931876347
+      recipe_magnet_images_1: -6338293614375785481
+      recipe_magnet_images_10: 3618774095363618281
+      recipe_magnet_images_11: -6756550333164904779
+      recipe_magnet_images_12: -3081381809520289118
+      recipe_magnet_images_13: 5662052337452023208
+      recipe_magnet_images_14: -2876477473670971788
+      recipe_magnet_images_15: 6545131662538558239
+      recipe_magnet_images_16: 870126162879964356
+      recipe_magnet_images_17: 7907041144915074347
+      recipe_magnet_images_18: 6875014688205657670
+      recipe_magnet_images_19: -6194065201255811114
+      recipe_magnet_images_2: 5283130079741606319
+      recipe_magnet_images_20: 8474043416817485601
+      recipe_magnet_images_21: 981782285625228369
+      recipe_magnet_images_22: -8328196754587826053
+      recipe_magnet_images_23: 5994851567208145147
+      recipe_magnet_images_24: -2515841441816895830
+      recipe_magnet_images_25: 1452477116367654965
+      recipe_magnet_images_3: 7130110564087203711
+      recipe_magnet_images_4: 1867134479657556987
+      recipe_magnet_images_5: -693350336551172784
+      recipe_magnet_images_6: -2665096129337948865
+      recipe_magnet_images_7: 3010251835957861511
+      recipe_magnet_images_8: -818686590978374972
+      recipe_magnet_images_9: 5965390810623502070
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

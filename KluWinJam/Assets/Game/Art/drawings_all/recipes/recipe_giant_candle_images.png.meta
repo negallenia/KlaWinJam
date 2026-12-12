@@ -1,0 +1,1277 @@
+fileFormatVersion: 2
+guid: a04dfbfc7c328324191bb7543a30ff29
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3122535520650298167
+    second: recipe_giant_candle_images_0
+  - first:
+      213: -3048730257217494294
+    second: recipe_giant_candle_images_1
+  - first:
+      213: 8597923618809957388
+    second: recipe_giant_candle_images_2
+  - first:
+      213: -7418844598860777361
+    second: recipe_giant_candle_images_3
+  - first:
+      213: 7183358565254375831
+    second: recipe_giant_candle_images_4
+  - first:
+      213: -6917145819640015948
+    second: recipe_giant_candle_images_5
+  - first:
+      213: -2465831610376742811
+    second: recipe_giant_candle_images_6
+  - first:
+      213: -8832618169043906956
+    second: recipe_giant_candle_images_7
+  - first:
+      213: -5701338133261775151
+    second: recipe_giant_candle_images_8
+  - first:
+      213: -7731200487670917185
+    second: recipe_giant_candle_images_9
+  - first:
+      213: -4678537233843041961
+    second: recipe_giant_candle_images_10
+  - first:
+      213: 5613892302568069044
+    second: recipe_giant_candle_images_11
+  - first:
+      213: -8796419790503889139
+    second: recipe_giant_candle_images_12
+  - first:
+      213: -4981196030671587432
+    second: recipe_giant_candle_images_13
+  - first:
+      213: -1234314975278341534
+    second: recipe_giant_candle_images_14
+  - first:
+      213: -8520005212390109869
+    second: recipe_giant_candle_images_15
+  - first:
+      213: 6914522624540832906
+    second: recipe_giant_candle_images_16
+  - first:
+      213: 7100075413282011440
+    second: recipe_giant_candle_images_17
+  - first:
+      213: -2777991958951792480
+    second: recipe_giant_candle_images_18
+  - first:
+      213: 7940548875679507344
+    second: recipe_giant_candle_images_19
+  - first:
+      213: -191417358558397016
+    second: recipe_giant_candle_images_20
+  - first:
+      213: 531158671239328738
+    second: recipe_giant_candle_images_21
+  - first:
+      213: 317930357528166286
+    second: recipe_giant_candle_images_22
+  - first:
+      213: -4623382899281130639
+    second: recipe_giant_candle_images_23
+  - first:
+      213: -6795910933392348052
+    second: recipe_giant_candle_images_24
+  - first:
+      213: -8819999829269745055
+    second: recipe_giant_candle_images_25
+  - first:
+      213: 8579537533215070485
+    second: recipe_giant_candle_images_26
+  - first:
+      213: 8914487789926559608
+    second: recipe_giant_candle_images_27
+  - first:
+      213: 2929774320892637113
+    second: recipe_giant_candle_images_28
+  - first:
+      213: -2274128769484584780
+    second: recipe_giant_candle_images_29
+  - first:
+      213: -5162189109639716195
+    second: recipe_giant_candle_images_30
+  - first:
+      213: -767122591097264957
+    second: recipe_giant_candle_images_31
+  - first:
+      213: 9147185660736397524
+    second: recipe_giant_candle_images_32
+  - first:
+      213: 6707970883794663084
+    second: recipe_giant_candle_images_33
+  - first:
+      213: -5363921266821218197
+    second: recipe_giant_candle_images_34
+  - first:
+      213: -144029948657192706
+    second: recipe_giant_candle_images_35
+  - first:
+      213: -295459534190429460
+    second: recipe_giant_candle_images_36
+  - first:
+      213: -2984363102689656158
+    second: recipe_giant_candle_images_37
+  - first:
+      213: -1858704207104778942
+    second: recipe_giant_candle_images_38
+  - first:
+      213: 3818298549376925308
+    second: recipe_giant_candle_images_39
+  - first:
+      213: -1842887394963644933
+    second: recipe_giant_candle_images_40
+  - first:
+      213: 8031629486376690037
+    second: recipe_giant_candle_images_41
+  - first:
+      213: -7865573825417608109
+    second: recipe_giant_candle_images_42
+  - first:
+      213: -8194380427651682115
+    second: recipe_giant_candle_images_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 227
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc7915ec768aa4d0800000000000000
+      internalID: -3122535520650298167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 219
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2e092ebfbb0b5d0800000000000000
+      internalID: -3048730257217494294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 221
+        width: 270
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ccb114af5f15770800000000000000
+      internalID: 8597923618809957388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_3
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 246
+        width: 58
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68f311e428fa0990800000000000000
+      internalID: -7418844598860777361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_4
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 221
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7992f385e8a60b360800000000000000
+      internalID: 7183358565254375831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_5
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 246
+        width: 48
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b357c0968c5100a0800000000000000
+      internalID: -6917145819640015948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 236
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5689093073b97cdd0800000000000000
+      internalID: -2465831610376742811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_7
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 246
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e0a7d829c3c6580800000000000000
+      internalID: -8832618169043906956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_8
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 219
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de0b8ebc27c0e0b0800000000000000
+      internalID: -5701338133261775151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_9
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 246
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb75c0d3e1245b490800000000000000
+      internalID: -7731200487670917185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_10
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 223
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759c85c7c2f721fb0800000000000000
+      internalID: -4678537233843041961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 76
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b79ed53e4d88ed40800000000000000
+      internalID: 5613892302568069044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_12
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 180
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07bcc35ec6dce580800000000000000
+      internalID: -8796419790503889139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_13
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 180
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897fb330a9c3fdab0800000000000000
+      internalID: -4981196030671587432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_14
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 181
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262e695d115dedee0800000000000000
+      internalID: -1234314975278341534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_15
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 180
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35dc207766cd2c980800000000000000
+      internalID: -8520005212390109869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_16
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 180
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84782b31b155ff50800000000000000
+      internalID: 6914522624540832906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_17
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 180
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039b82778f8888260800000000000000
+      internalID: 7100075413282011440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_18
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 180
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a079c128079279d0800000000000000
+      internalID: -2777991958951792480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_19
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 181
+        width: 78
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0932180b12f723e60800000000000000
+      internalID: 7940548875679507344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_20
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 123
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad78433de2f75df0800000000000000
+      internalID: -191417358558397016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_21
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 115
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3b69e4ffd0f5700800000000000000
+      internalID: 531158671239328738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_22
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 117
+        width: 175
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f77c7c9f3896400800000000000000
+      internalID: 317930357528166286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_23
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 142
+        width: 53
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b8bb3bfb176dfb0800000000000000
+      internalID: -4623382899281130639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_24
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 123
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ca4f9230310b1a0800000000000000
+      internalID: -6795910933392348052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_25
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 143
+        width: 67
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162fe59b2e0199580800000000000000
+      internalID: -8819999829269745055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_26
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 47
+        width: 59
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5195a6c1ee3a01770800000000000000
+      internalID: 8579537533215070485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 76
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f2129f96f96bb70800000000000000
+      internalID: 8914487789926559608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_28
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 98
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfedd4e836a8a820800000000000000
+      internalID: 2929774320892637113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_29
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 98
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b80069deeba070e0800000000000000
+      internalID: -2274128769484584780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_30
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 98
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92e880fa583c58b0800000000000000
+      internalID: -5162189109639716195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_31
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 99
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4687a5112aa55f0800000000000000
+      internalID: -767122591097264957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_32
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 25
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d06db205e451fe70800000000000000
+      internalID: 9147185660736397524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_33
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 17
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca67e3c7aff771d50800000000000000
+      internalID: 6707970883794663084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_34
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 44
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6045ffe6068f85b0800000000000000
+      internalID: -5363921266821218197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_35
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 28
+        width: 50
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef03549568d400ef0800000000000000
+      internalID: -144029948657192706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_36
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 19
+        width: 88
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceab31b7e1156ebf0800000000000000
+      internalID: -295459534190429460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_37
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 44
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a28667e1996596d0800000000000000
+      internalID: -2984363102689656158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_38
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 28
+        width: 20
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ddef81f5e8436e0800000000000000
+      internalID: -1858704207104778942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_39
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 0
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e300aec425df430800000000000000
+      internalID: 3818298549376925308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_40
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd9526adafbc66e0800000000000000
+      internalID: -1842887394963644933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_41
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5712907e674167f60800000000000000
+      internalID: 8031629486376690037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_42
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 0
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3548f55874ed7d290800000000000000
+      internalID: -7865573825417608109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_giant_candle_images_43
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 77
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0786faa66b74e80800000000000000
+      internalID: -8194380427651682115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_giant_candle_images_0: -3122535520650298167
+      recipe_giant_candle_images_1: -3048730257217494294
+      recipe_giant_candle_images_10: -4678537233843041961
+      recipe_giant_candle_images_11: 5613892302568069044
+      recipe_giant_candle_images_12: -8796419790503889139
+      recipe_giant_candle_images_13: -4981196030671587432
+      recipe_giant_candle_images_14: -1234314975278341534
+      recipe_giant_candle_images_15: -8520005212390109869
+      recipe_giant_candle_images_16: 6914522624540832906
+      recipe_giant_candle_images_17: 7100075413282011440
+      recipe_giant_candle_images_18: -2777991958951792480
+      recipe_giant_candle_images_19: 7940548875679507344
+      recipe_giant_candle_images_2: 8597923618809957388
+      recipe_giant_candle_images_20: -191417358558397016
+      recipe_giant_candle_images_21: 531158671239328738
+      recipe_giant_candle_images_22: 317930357528166286
+      recipe_giant_candle_images_23: -4623382899281130639
+      recipe_giant_candle_images_24: -6795910933392348052
+      recipe_giant_candle_images_25: -8819999829269745055
+      recipe_giant_candle_images_26: 8579537533215070485
+      recipe_giant_candle_images_27: 8914487789926559608
+      recipe_giant_candle_images_28: 2929774320892637113
+      recipe_giant_candle_images_29: -2274128769484584780
+      recipe_giant_candle_images_3: -7418844598860777361
+      recipe_giant_candle_images_30: -5162189109639716195
+      recipe_giant_candle_images_31: -767122591097264957
+      recipe_giant_candle_images_32: 9147185660736397524
+      recipe_giant_candle_images_33: 6707970883794663084
+      recipe_giant_candle_images_34: -5363921266821218197
+      recipe_giant_candle_images_35: -144029948657192706
+      recipe_giant_candle_images_36: -295459534190429460
+      recipe_giant_candle_images_37: -2984363102689656158
+      recipe_giant_candle_images_38: -1858704207104778942
+      recipe_giant_candle_images_39: 3818298549376925308
+      recipe_giant_candle_images_4: 7183358565254375831
+      recipe_giant_candle_images_40: -1842887394963644933
+      recipe_giant_candle_images_41: 8031629486376690037
+      recipe_giant_candle_images_42: -7865573825417608109
+      recipe_giant_candle_images_43: -8194380427651682115
+      recipe_giant_candle_images_5: -6917145819640015948
+      recipe_giant_candle_images_6: -2465831610376742811
+      recipe_giant_candle_images_7: -8832618169043906956
+      recipe_giant_candle_images_8: -5701338133261775151
+      recipe_giant_candle_images_9: -7731200487670917185
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

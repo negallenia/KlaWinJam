@@ -1,0 +1,783 @@
+fileFormatVersion: 2
+guid: 68c919c24336baa4e84385a6efa1f55f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9190958623843847079
+    second: recipe_face_mask_images_0
+  - first:
+      213: -5670265204661586310
+    second: recipe_face_mask_images_1
+  - first:
+      213: 1849940020450337809
+    second: recipe_face_mask_images_2
+  - first:
+      213: 86275771988710714
+    second: recipe_face_mask_images_3
+  - first:
+      213: -444718195344504831
+    second: recipe_face_mask_images_4
+  - first:
+      213: 1182967583013094816
+    second: recipe_face_mask_images_5
+  - first:
+      213: 5643524676771008327
+    second: recipe_face_mask_images_6
+  - first:
+      213: 197849391745770602
+    second: recipe_face_mask_images_7
+  - first:
+      213: 1792680665410103279
+    second: recipe_face_mask_images_8
+  - first:
+      213: 3424077233577908916
+    second: recipe_face_mask_images_9
+  - first:
+      213: -7324743414935047915
+    second: recipe_face_mask_images_10
+  - first:
+      213: -5471008182913199606
+    second: recipe_face_mask_images_11
+  - first:
+      213: 4450548339302680401
+    second: recipe_face_mask_images_12
+  - first:
+      213: -6837030919833096716
+    second: recipe_face_mask_images_13
+  - first:
+      213: -8823048429355696565
+    second: recipe_face_mask_images_14
+  - first:
+      213: -7898215477329079384
+    second: recipe_face_mask_images_15
+  - first:
+      213: 76795928628425553
+    second: recipe_face_mask_images_16
+  - first:
+      213: -840259509700082674
+    second: recipe_face_mask_images_17
+  - first:
+      213: -6049479251937912248
+    second: recipe_face_mask_images_18
+  - first:
+      213: 3446660335840378850
+    second: recipe_face_mask_images_19
+  - first:
+      213: 3094907537009036832
+    second: recipe_face_mask_images_20
+  - first:
+      213: -2701466238050303374
+    second: recipe_face_mask_images_21
+  - first:
+      213: -6615976783364364540
+    second: recipe_face_mask_images_22
+  - first:
+      213: -6331892936863543506
+    second: recipe_face_mask_images_23
+  - first:
+      213: -1746629943813746012
+    second: recipe_face_mask_images_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_face_mask_images_0
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 203
+        width: 137
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab868f2c28dc8f70800000000000000
+      internalID: 9190958623843847079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_1
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 256
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7673e5b6db2f41b0800000000000000
+      internalID: -5670265204661586310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_2
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 274
+        width: 82
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114a8bea5ae4ca910800000000000000
+      internalID: 1849940020450337809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_3
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 32
+        width: 117
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a351c168b53823100800000000000000
+      internalID: 86275771988710714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_4
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 256
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1088655582b04d9f0800000000000000
+      internalID: -444718195344504831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_5
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 20
+        width: 136
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a54c46cfbeba6010800000000000000
+      internalID: 1182967583013094816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_6
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 256
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f4618fac3d15e40800000000000000
+      internalID: 5643524676771008327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_7
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 268
+        width: 100
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64a80a39f6eeb200800000000000000
+      internalID: 197849391745770602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 236
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7ea713191e0e810800000000000000
+      internalID: 1792680665410103279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_9
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 236
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bad9e63a14c48f20800000000000000
+      internalID: 3424077233577908916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_10
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 236
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5113ae91ca8495a90800000000000000
+      internalID: -7324743414935047915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_11
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 236
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0214365b031314b0800000000000000
+      internalID: -5471008182913199606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_12
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 236
+        width: 95
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15747d3722683cd30800000000000000
+      internalID: 4450548339302680401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_13
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 185
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd6cf04a9cfd11a0800000000000000
+      internalID: -6837030919833096716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_14
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 136
+        width: 87
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e7f24333c3e8580800000000000000
+      internalID: -8823048429355696565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_15
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 120
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3de42bed6e36290800000000000000
+      internalID: -7898215477329079384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_16
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 122
+        width: 195
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153f71e7d75d01100800000000000000
+      internalID: 76795928628425553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_17
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 147
+        width: 55
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04ce258d6cc654f0800000000000000
+      internalID: -840259509700082674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 93
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a15200caeeb0ca0800000000000000
+      internalID: -6049479251937912248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_19
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 102
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efb133705ff4df20800000000000000
+      internalID: 3446660335840378850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_20
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 102
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e4a14e10253fa20800000000000000
+      internalID: 3094907537009036832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_21
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 102
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2720d4cf4c6728ad0800000000000000
+      internalID: -2701466238050303374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_22
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 0
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407e5512b245f24a0800000000000000
+      internalID: -6615976783364364540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_23
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 18
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f8176fbe89028a0800000000000000
+      internalID: -6331892936863543506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_face_mask_images_24
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 0
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2dbe4f159b2c7e0800000000000000
+      internalID: -1746629943813746012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_face_mask_images_0: 9190958623843847079
+      recipe_face_mask_images_1: -5670265204661586310
+      recipe_face_mask_images_10: -7324743414935047915
+      recipe_face_mask_images_11: -5471008182913199606
+      recipe_face_mask_images_12: 4450548339302680401
+      recipe_face_mask_images_13: -6837030919833096716
+      recipe_face_mask_images_14: -8823048429355696565
+      recipe_face_mask_images_15: -7898215477329079384
+      recipe_face_mask_images_16: 76795928628425553
+      recipe_face_mask_images_17: -840259509700082674
+      recipe_face_mask_images_18: -6049479251937912248
+      recipe_face_mask_images_19: 3446660335840378850
+      recipe_face_mask_images_2: 1849940020450337809
+      recipe_face_mask_images_20: 3094907537009036832
+      recipe_face_mask_images_21: -2701466238050303374
+      recipe_face_mask_images_22: -6615976783364364540
+      recipe_face_mask_images_23: -6331892936863543506
+      recipe_face_mask_images_24: -1746629943813746012
+      recipe_face_mask_images_3: 86275771988710714
+      recipe_face_mask_images_4: -444718195344504831
+      recipe_face_mask_images_5: 1182967583013094816
+      recipe_face_mask_images_6: 5643524676771008327
+      recipe_face_mask_images_7: 197849391745770602
+      recipe_face_mask_images_8: 1792680665410103279
+      recipe_face_mask_images_9: 3424077233577908916
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

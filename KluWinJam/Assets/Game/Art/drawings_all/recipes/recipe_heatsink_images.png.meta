@@ -1,0 +1,861 @@
+fileFormatVersion: 2
+guid: cbf6af1163d5bba4b8476bb570154848
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2500087656392711680
+    second: recipe_heatsink_images_0
+  - first:
+      213: 5912299357034888714
+    second: recipe_heatsink_images_1
+  - first:
+      213: 96581675927214983
+    second: recipe_heatsink_images_2
+  - first:
+      213: 258667799728380726
+    second: recipe_heatsink_images_3
+  - first:
+      213: 3653609548801669766
+    second: recipe_heatsink_images_4
+  - first:
+      213: 4568764513493189836
+    second: recipe_heatsink_images_5
+  - first:
+      213: 6980478394847619310
+    second: recipe_heatsink_images_6
+  - first:
+      213: 7721872227781840046
+    second: recipe_heatsink_images_7
+  - first:
+      213: -1468594279675979894
+    second: recipe_heatsink_images_8
+  - first:
+      213: 6140736090678656202
+    second: recipe_heatsink_images_9
+  - first:
+      213: -8039224541977641548
+    second: recipe_heatsink_images_10
+  - first:
+      213: 5492010972525762383
+    second: recipe_heatsink_images_11
+  - first:
+      213: -7691779247739836425
+    second: recipe_heatsink_images_12
+  - first:
+      213: -5485431936402774643
+    second: recipe_heatsink_images_13
+  - first:
+      213: 212675184891131514
+    second: recipe_heatsink_images_14
+  - first:
+      213: 2730171181690278349
+    second: recipe_heatsink_images_15
+  - first:
+      213: -5707866611127524101
+    second: recipe_heatsink_images_16
+  - first:
+      213: -2550358619432162565
+    second: recipe_heatsink_images_17
+  - first:
+      213: -3739086956313788397
+    second: recipe_heatsink_images_18
+  - first:
+      213: 4863585455462870532
+    second: recipe_heatsink_images_19
+  - first:
+      213: -5113615457426860762
+    second: recipe_heatsink_images_20
+  - first:
+      213: -2037119371209161057
+    second: recipe_heatsink_images_21
+  - first:
+      213: 1009529622068800531
+    second: recipe_heatsink_images_22
+  - first:
+      213: 4751596465771991215
+    second: recipe_heatsink_images_23
+  - first:
+      213: 7508606903962893047
+    second: recipe_heatsink_images_24
+  - first:
+      213: -4212187939561940723
+    second: recipe_heatsink_images_25
+  - first:
+      213: -2687232162338365529
+    second: recipe_heatsink_images_26
+  - first:
+      213: 7895830751597507966
+    second: recipe_heatsink_images_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: recipe_heatsink_images_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 176
+        width: 95
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002af55c587ed4dd0800000000000000
+      internalID: -2500087656392711680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_1
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 168
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0eb5d5c0f4bc0250800000000000000
+      internalID: 5912299357034888714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_2
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 170
+        width: 195
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b1475c580275100800000000000000
+      internalID: 96581675927214983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_3
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 195
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b54ad4ef8f69300800000000000000
+      internalID: 258667799728380726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 101
+        width: 117
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a7c48e68a34b230800000000000000
+      internalID: 3653609548801669766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_5
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 179
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc40c216e13876f30800000000000000
+      internalID: 4568764513493189836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_6
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 170
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee86e2fad14afd060800000000000000
+      internalID: 6980478394847619310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_7
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 26
+        width: 136
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac04e101e9992b60800000000000000
+      internalID: 7721872227781840046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_8
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 179
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a871eb898418e9be0800000000000000
+      internalID: -1468594279675979894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_9
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 170
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc725080f6483550800000000000000
+      internalID: 6140736090678656202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_10
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 195
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdf1d96fdfee6090800000000000000
+      internalID: -8039224541977641548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_11
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 172
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4712ffa1ea873c40800000000000000
+      internalID: 5492010972525762383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 93
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7eeb7e68f414590800000000000000
+      internalID: -7691779247739836425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_13
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 150
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85212787b4dfd3b0800000000000000
+      internalID: -5485431936402774643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 150
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76f9ff24f293f200800000000000000
+      internalID: 212675184891131514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_15
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 150
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc158a4893483e520800000000000000
+      internalID: 2730171181690278349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_16
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 150
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf46e6a0f8599c0b0800000000000000
+      internalID: -5707866611127524101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_17
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 150
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfae3e6195e4b9cd0800000000000000
+      internalID: -2550358619432162565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_18
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 150
+        width: 95
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310ce9849381c1cc0800000000000000
+      internalID: -3739086956313788397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_19
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 83
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eee9f043dee7340800000000000000
+      internalID: 4863585455462870532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_20
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 26
+        width: 95
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6251026a5d9c809b0800000000000000
+      internalID: -5113615457426860762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_21
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 18
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96c20a99b2bab3e0800000000000000
+      internalID: -2037119371209161057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_22
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 20
+        width: 196
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c25a1b7d1920e00800000000000000
+      internalID: 1009529622068800531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_23
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa057528fcf01f140800000000000000
+      internalID: 4751596465771991215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_24
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faf0c4623ee33860800000000000000
+      internalID: 7508606903962893047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_25
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 0
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09d937d26d4b85c0800000000000000
+      internalID: -4212187939561940723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_26
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af11def59805bad0800000000000000
+      internalID: -2687232162338365529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: recipe_heatsink_images_27
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 0
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7533931c30a39d60800000000000000
+      internalID: 7895830751597507966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      recipe_heatsink_images_0: -2500087656392711680
+      recipe_heatsink_images_1: 5912299357034888714
+      recipe_heatsink_images_10: -8039224541977641548
+      recipe_heatsink_images_11: 5492010972525762383
+      recipe_heatsink_images_12: -7691779247739836425
+      recipe_heatsink_images_13: -5485431936402774643
+      recipe_heatsink_images_14: 212675184891131514
+      recipe_heatsink_images_15: 2730171181690278349
+      recipe_heatsink_images_16: -5707866611127524101
+      recipe_heatsink_images_17: -2550358619432162565
+      recipe_heatsink_images_18: -3739086956313788397
+      recipe_heatsink_images_19: 4863585455462870532
+      recipe_heatsink_images_2: 96581675927214983
+      recipe_heatsink_images_20: -5113615457426860762
+      recipe_heatsink_images_21: -2037119371209161057
+      recipe_heatsink_images_22: 1009529622068800531
+      recipe_heatsink_images_23: 4751596465771991215
+      recipe_heatsink_images_24: 7508606903962893047
+      recipe_heatsink_images_25: -4212187939561940723
+      recipe_heatsink_images_26: -2687232162338365529
+      recipe_heatsink_images_27: 7895830751597507966
+      recipe_heatsink_images_3: 258667799728380726
+      recipe_heatsink_images_4: 3653609548801669766
+      recipe_heatsink_images_5: 4568764513493189836
+      recipe_heatsink_images_6: 6980478394847619310
+      recipe_heatsink_images_7: 7721872227781840046
+      recipe_heatsink_images_8: -1468594279675979894
+      recipe_heatsink_images_9: 6140736090678656202
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
