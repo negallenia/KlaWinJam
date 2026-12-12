@@ -1,0 +1,19 @@
+{
+    "name": "KluJam.Tests.EditMode",
+    "rootNamespace": "KluJam.Tests",
+    "references": [
+        "KluJam.Runtime"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

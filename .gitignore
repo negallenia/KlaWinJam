@@ -1,0 +1,36 @@
+# Unity project lives in /KluWinJam sorry for the typo :(
+/KluWinJam/[Ll]ibrary/
+/KluWinJam/[Tt]emp/
+/KluWinJam/[Oo]bj/
+/KluWinJam/[Ll]ogs/
+/KluWinJam/[Uu]ser[Ss]ettings/
+/KluWinJam/[Bb]uild/
+/KluWinJam/[Bb]uilds/
+/KluWinJam/MemoryCaptures/
+/KluWinJam/Recordings/
+/KluWinJam/.vs/
+/KluWinJam/*.csproj
+/KluWinJam/*.sln
+/KluWinJam/*.slnx
+/KluWinJam/*.unityproj
+/KluWinJam/*.pidb
+/KluWinJam/*.pdb
+/KluWinJam/*.mdb
+/KluWinJam/*.opendb
+/KluWinJam/*.VC.db
+/KluWinJam/sysinfo.txt
+/KluWinJam/crashlytics-build.properties
+/KluWinJam/Data/Plugins/lib_burst_generated*
+
+/.vs/
+/Builds/
+*.user
+*.userprefs
+*.unitypackage
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
+
+# scene backups made by Tools > KluJam > Rebuild Gameplay Scene
+/KluWinJam/SceneBackups/

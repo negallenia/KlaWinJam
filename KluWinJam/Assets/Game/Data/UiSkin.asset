@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f677eb8cc95bb3c499ff2bb7fad6e956, type: 3}
+  m_Name: UiSkin
+  m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.UiSkin
+  panel: {fileID: 0}
+  screen: {fileID: 0}
+  statusBar: {fileID: 0}
+  card: {fileID: 0}
+  button: {fileID: 0}
+  buttonPrimary: {fileID: 0}
+  slot: {fileID: 0}
+  gaugeFrame: {fileID: 0}
+  gaugeFill: {fileID: 0}
+  warpSegment: {fileID: 0}
+  warpSegmentFill: {fileID: 0}
+  tileRotatable: {fileID: 0}
+  tileFixed: {fileID: 0}
+  tileEmpty: {fileID: 0}
+  tileBlocked: {fileID: 0}
+  trackStraight: {fileID: 0}
+  trackCorner: {fileID: 0}
+  pixelsPerUnitMultiplier: 0.25
