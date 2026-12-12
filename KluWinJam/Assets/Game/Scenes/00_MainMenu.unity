@@ -436,7 +436,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4291356405
   m_fontColor: {r: 0.9607843, g: 0.9019608, b: 0.78431374, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -449,7 +449,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -515,7 +515,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &80507807
 RectTransform:
   m_ObjectHideFlags: 0
@@ -615,7 +615,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4291356405
   m_fontColor: {r: 0.9607843, g: 0.9019608, b: 0.78431374, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -628,7 +628,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -992,7 +992,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &197190142
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1028,15 +1028,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1044,7 +1044,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &197190144
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1111,8 +1111,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 4
-  flatColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
-  placeholderBevel: {fileID: 288218308}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 288218308}
 --- !u!1 &288218308
 GameObject:
   m_ObjectHideFlags: 0
@@ -1128,7 +1129,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &288218309
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1374,15 +1375,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.9137255, g: 0.7137255, b: 0.3764706, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: eeeea3a310d999e4a817cdfb1b780bd2, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1390,7 +1391,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &393692334
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1457,8 +1458,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 5
-  flatColor: {r: 0.9137255, g: 0.7137255, b: 0.3764706, a: 1}
-  placeholderBevel: {fileID: 1413918543}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 1413918543}
 --- !u!1 &412192062
 GameObject:
   m_ObjectHideFlags: 0
@@ -1613,7 +1615,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &414929540
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1789,7 +1791,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4282329112
   m_fontColor: {r: 0.09411765, g: 0.15686275, b: 0.24705882, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1802,7 +1804,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1872,7 +1874,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &479428749
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1908,15 +1910,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1924,7 +1926,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &479428751
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1991,8 +1993,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 4
-  flatColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
-  placeholderBevel: {fileID: 1030834467}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 1030834467}
 --- !u!114 &504592942
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2953,15 +2956,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -2969,7 +2972,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &789654125
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3036,8 +3039,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 4
-  flatColor: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
-  placeholderBevel: {fileID: 1960635072}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 1960635072}
 --- !u!114 &797814232
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3411,15 +3415,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -3427,7 +3431,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &970712482
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3494,8 +3498,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 4
-  flatColor: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
-  placeholderBevel: {fileID: 1363627033}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 1363627033}
 --- !u!1 &980540101
 GameObject:
   m_ObjectHideFlags: 0
@@ -3934,15 +3939,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -3950,7 +3955,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &1021243614
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3973,8 +3978,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 3
-  flatColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
-  placeholderBevel: {fileID: 414929539}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 414929539}
 --- !u!1 &1030834467
 GameObject:
   m_ObjectHideFlags: 0
@@ -3990,7 +3996,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1030834468
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4291,7 +4297,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4291356405
   m_fontColor: {r: 0.9607843, g: 0.9019608, b: 0.78431374, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4304,7 +4310,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -5215,7 +5221,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288330185
   m_fontColor: {r: 0.7882353, g: 0.7254902, b: 0.6039216, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5228,7 +5234,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -5368,7 +5374,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4291356405
   m_fontColor: {r: 0.9607843, g: 0.9019608, b: 0.78431374, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5381,7 +5387,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -6065,15 +6071,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -6081,7 +6087,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &1301973739
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6148,8 +6154,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 4
-  flatColor: {r: 0.17254902, g: 0.26666668, b: 0.4, a: 1}
-  placeholderBevel: {fileID: 2091125013}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 2091125013}
 --- !u!1 &1339163615
 GameObject:
   m_ObjectHideFlags: 0
@@ -6207,15 +6214,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -6223,7 +6230,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &1339163618
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6246,8 +6253,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 3
-  flatColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
-  placeholderBevel: {fileID: 1992688294}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 1992688294}
 --- !u!1 &1363627033
 GameObject:
   m_ObjectHideFlags: 0
@@ -6263,7 +6271,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1363627034
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6538,7 +6546,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1413918544
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6654,7 +6662,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1456358045
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6855,7 +6863,7 @@ Canvas:
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
   m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -8902,7 +8910,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1960635073
 RectTransform:
   m_ObjectHideFlags: 0
@@ -8988,15 +8996,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: b93272a552d2fcf488fbd65bfc036215, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -9004,7 +9012,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &1985528123
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -9027,8 +9035,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 3
-  flatColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
-  placeholderBevel: {fileID: 80507806}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 80507806}
 --- !u!1 &1992688294
 GameObject:
   m_ObjectHideFlags: 0
@@ -9044,7 +9053,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1992688295
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9164,7 +9173,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1995304875
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9200,15 +9209,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 6e47ffedeefa53742ab4da518fb3c17b, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -9216,7 +9225,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.25
 --- !u!222 &1995304877
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -9283,8 +9292,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.UI.SkinImage
   skin: {fileID: 11400000, guid: 41f0f876c7397944f9d5f57004dcd54b, type: 2}
   role: 4
-  flatColor: {r: 0.13725491, g: 0.21568628, b: 0.3372549, a: 1}
-  placeholderBevel: {fileID: 1456358044}
+  inset: 0
+  fallbackSprite: {fileID: 0}
+  bevel: {fileID: 1456358044}
 --- !u!1 &2007474439
 GameObject:
   m_ObjectHideFlags: 0
@@ -9528,7 +9538,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2091125014
 RectTransform:
   m_ObjectHideFlags: 0
