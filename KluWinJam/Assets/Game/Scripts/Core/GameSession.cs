@@ -572,7 +572,7 @@ namespace KluJam.Core
                 case EnemyAttack.Swarm:
                     ItemsToSpawn.Add(Items.SilverBottle);
                     ItemsToSpawn.Add(Items.SilverBottle);
-                    ItemsToSpawn.Add(Items.Wax);
+                    ItemsToSpawn.Add(Items.HoneyComb);
                     break;
 
                 case EnemyAttack.EnergyDrain:
