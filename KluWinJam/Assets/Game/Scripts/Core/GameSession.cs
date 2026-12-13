@@ -509,7 +509,7 @@ namespace KluJam.Core
                         itemType = Items.MedBottle,
                     });
                     break;
-                case EnemyAttack.Tentacle
+                case EnemyAttack.Tentacle:
                     ItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.Clay,
@@ -522,22 +522,23 @@ namespace KluJam.Core
                     });
                     ItemList.Add(new CraftItem()
                     {
-                        originalItemType = Items.Water,
+                        originalItemType = Items.WaterBottle,
                         itemType = Items.Plastic,
                     });
                     break;
 
             }
 
-            ItemList[i] = SetItem(ItemList[0], 0, inputX, inputY);
-
+            // Create only first item
+            ItemList[0] = SetItem(ItemList[0], 0, inputX, inputY);
+            /*
             if (ItemList.Count > 0)
             {
                 for (int i = 0; i < ItemList.Count; i++)
                 {
                     
                 }
-            }
+            }*/
         }
 
         private CraftItem SetItem(CraftItem item, int i, int x, int y)
