@@ -106,8 +106,7 @@ namespace KluJam.Encounter
             /* draw projectile */
             if (currentAttack != EnemyAttack.None &&
                 Attack[(int)currentAttack] != null &&
-                Attack[(int)currentAttack].gameObject.activeSelf &&
-                currentAttack != EnemyAttack.Lazer)
+                Attack[(int)currentAttack].gameObject.activeSelf)
             {
                 Projectile.anchoredPosition = Vector2.MoveTowards(
                     Projectile.anchoredPosition,
@@ -133,13 +132,8 @@ namespace KluJam.Encounter
             {
                 return;
             }
-
              
             Attack[(int)attack].gameObject.SetActive(true);
-            if (attack == EnemyAttack.Lazer)
-            {
-                Effect[(int)attack].gameObject.SetActive(true);
-            }
         }
 
         private void resetProjectile()
