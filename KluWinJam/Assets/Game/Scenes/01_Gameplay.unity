@@ -10335,6 +10335,7 @@ MonoBehaviour:
   TileSize: 100
   Grid: {fileID: 610281044}
   ItemPrefabs:
+  - {fileID: 0}
   - {fileID: 6869936232386373770, guid: dea3ba93519fa39418f22998c271fb7b, type: 3}
   - {fileID: 6869936232386373770, guid: 9de9c276b1869c644801150e50c8b4ed, type: 3}
   - {fileID: 6869936232386373770, guid: 4f68d74e735d1f54986257817da7939b, type: 3}
