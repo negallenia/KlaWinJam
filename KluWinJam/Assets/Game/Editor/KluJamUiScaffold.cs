@@ -133,8 +133,10 @@ namespace KluJam.EditorTools
 
         static GameObject TilePrefab()
         {
+
             var root = Ui("TileView", null);
             var tile = root.AddComponent<TileView>();
+            /*
             tile.background = Img(root, Color.white, true);
             tile.button = root.AddComponent<Button>();
             tile.button.targetGraphic = tile.background;
@@ -155,6 +157,7 @@ namespace KluJam.EditorTools
             tile.label.alignment = TextAlignmentOptions.Center;
             tile.label.raycastTarget = false;
             tile.highlight = Part(root, "Highlight", Vector2.zero, Vector2.one);
+            */
             return root;
         }
 
@@ -294,7 +297,7 @@ namespace KluJam.EditorTools
             var board = Child<BoardController>(systems, "BoardController");
             var audio = Child<GameAudio>(systems, "GameAudio");
             session.content = content;
-            session.board = board;
+            //session.board = board;
             audio.session = session;
             audio.musicSource = audio.gameObject.AddComponent<AudioSource>();
             audio.sfxSource = audio.gameObject.AddComponent<AudioSource>();
