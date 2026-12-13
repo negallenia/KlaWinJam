@@ -165,9 +165,6 @@ namespace KluJam.Core
             currentCharge = 0;
             stepCharge = 0;
 
-            board = new Board(Rows, Columns);
-            CreateBoardObjects(board);
-
             attackDelay = 5;
             attackDelayCounter = attackDelay;
 
@@ -340,8 +337,12 @@ namespace KluJam.Core
                 attackDelayCounter--;
                 if (attackDelayCounter <= 0)
                 {
+                    board = new Board(Rows, Columns);
+                    CreateBoardObjects(board);
+
                     attackDelayCounter = attackDelay;
                     currentAttack = GetRandomAttack();
+
                     AttackTriggered?.Invoke(currentAttack);
                     GenerateCraftItems(currentAttack);
                 }
@@ -712,6 +713,12 @@ namespace KluJam.Core
             return;
         }
 
+        private void TotalDestroy(int i)
+        {
+            Destroy(ActiveItemList[i].Prefab);
+            ActiveItemList.RemoveAt(i);
+        }
+
         private void DoItemMove(int i)
         {
             if (ActiveItemList[i].Prefab == null)
@@ -762,6 +769,21 @@ namespace KluJam.Core
                     {
                         canSpawn = true;
                     }
+                }
+
+                if  (board.tiles[ActiveItemList[i].currentTileX, ActiveItemList[i].currentTileY].stationType == StationType.Output &&
+                    (ActiveItemList[i].itemType == Items.Antidote ||
+                     ActiveItemList[i].itemType == Items.TeaCupHot ||
+                     ActiveItemList[i].itemType == Items.FluffyMuffMask ||
+                     ActiveItemList[i].itemType == Items.Mirror ||
+                     ActiveItemList[i].itemType == Items.SpaceHeater ||
+                     ActiveItemList[i].itemType == Items.Heatsink ||
+                     ActiveItemList[i].itemType == Items.SpaceCandleholder ||
+                     ActiveItemList[i].itemType == Items.DecoyMagnet))
+                {
+                    TotalDestroy(i);
+                    currentAttack = EnemyAttack.None;
+                    AttackTriggered?.Invoke(currentAttack);
                 }
 
                 Debug.Log($"Moving to X: {movingToX} Y: {movingToY} Columns: {Columns} Rows: {Rows}");
