@@ -1137,18 +1137,7 @@ namespace KluJam.Core
                     break;
 
                 case Items.Kaka:
-                    switch (stationType)
-                    {
-                        case StationType.Assembler:
-                        case StationType.Dispenser:
-                        case StationType.Welder:
-                            // kaka default
-                            if (!UseStation(x, y, i)) return;
-                            break;
-                        default:
-                            return;
-                    }
-                    break;
+                    return;
 
                 default:
                     return;
