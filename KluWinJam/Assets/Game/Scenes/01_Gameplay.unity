@@ -10881,13 +10881,15 @@ MonoBehaviour:
   content: {fileID: 11400000, guid: 42f47da7bcc989c49b7254adaa4e6258, type: 2}
   menuScene: 00_MainMenu
   debugSeed: 0
-  chargeStep: 0
+  chargeStepPerTick: 0
+  currentCharge: 0
+  stepCharge: 0
   minutes: 3
   pseudoMinutes: 0
   seconds: 0
   pseudoSeconds: 0
   TimerText: {fileID: 2071519132}
-  enemyStep: 5
+  enemyStep: 7
   attackDelay: 0
   projectileSpeed: 1
   Rows: 7

@@ -109,9 +109,9 @@ namespace KluJam.Core
         public event Action<string> Feedback;
 
         /* Charge stuff */
-        public float chargeStep;
-        private float currentCharge;
-        private float stepCharge;
+        public float chargeStepPerTick;
+        public float currentCharge;
+        public float stepCharge;
         public int minutes;
         public int pseudoMinutes;
         public int seconds;
@@ -177,7 +177,8 @@ namespace KluJam.Core
         {
             int totalSeconds = s + m * 60;
 
-            chargeStep = 100 / totalSeconds;
+            Debug.Log($"Total seconds: {totalSeconds}");
+            chargeStepPerTick = 100f / totalSeconds;
 
             for (int i = 0; i < totalSeconds; i++)
             {
@@ -382,8 +383,8 @@ namespace KluJam.Core
                 }
             }
 
-            currentCharge += chargeStep;
-            stepCharge += chargeStep;
+            currentCharge += chargeStepPerTick;
+            stepCharge += chargeStepPerTick;
 
             if (stepCharge > 33f)
             {
@@ -395,7 +396,7 @@ namespace KluJam.Core
                 updateTimer = false;
             }
 
-            if (currentCharge > (100 + (chargeStep * 5)))
+            if (currentCharge > (100 + (chargeStepPerTick * 5)))
             {
                 SetState(GameState.Success);
             }
