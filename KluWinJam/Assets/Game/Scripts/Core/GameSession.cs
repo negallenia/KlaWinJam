@@ -232,21 +232,6 @@ namespace KluJam.Core
                     HandleGameTick();
                 }
 
-                // too slow on game tick
-                if (ItemList.Count > 0)
-                {
-                    for (int i = 0; i < ItemList.Count; i++)
-                    {
-                        
-                        if (ItemList[i].Prefab != null &&
-                            ItemList[i].Prefab.activeSelf)
-                        {
-                            Debug.Log($"ItemList : {ItemList.Count} i: {i}");
-                            DoItemMove(i);
-                        }
-                    }
-                }
-
                 TimeChanged?.Invoke();
                 //if (State == GameState.Dispatching) board.TickCargo(dt);
                 if (Clock.Done) SetState(GameState.Failed);
@@ -282,19 +267,16 @@ namespace KluJam.Core
             }
 
             /* move craft items if any */
-            /*
             if (ItemList.Count > 0)
             {
                 for (int i = 0; i < ItemList.Count; i++)
                 {
-                    if (ItemList[i].Prefab != null &&
-                        ItemList[i].Prefab.activeSelf)
+                    if (ItemList[i].Prefab.activeSelf)
                     {
                         DoItemMove(i);
                     }
                 }
             }
-            */
 
             /* attack trigger */
             if (currentAttack == EnemyAttack.None)
@@ -493,52 +475,15 @@ namespace KluJam.Core
                         originalItemType = Items.MetalScrap,
                         itemType = Items.MetalScrap,
                     });
-                    ItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.Plastic,
-                        itemType = Items.Plastic,
-                    });
-                    ItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.Plastic,
-                        itemType = Items.Plastic,
-                    });
-                    ItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.MedBottle,
-                        itemType = Items.MedBottle,
-                    });
                     break;
-                case EnemyAttack.Tentacle:
-                    ItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.Clay,
-                        itemType = Items.Clay,
-                    });
-                    ItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.TeaLeaf,
-                        itemType = Items.TeaLeaf,
-                    });
-                    ItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.WaterBottle,
-                        itemType = Items.Plastic,
-                    });
-                    break;
-
             }
-
-            // Create only first item
-            ItemList[0] = SetItem(ItemList[0], 0, inputX, inputY);
-            /*
             if (ItemList.Count > 0)
             {
                 for (int i = 0; i < ItemList.Count; i++)
                 {
-                    
+                    ItemList[i] = SetItem(ItemList[i], i, inputX, inputY);
                 }
-            }*/
+            }
         }
 
         private CraftItem SetItem(CraftItem item, int i, int x, int y)
@@ -546,7 +491,6 @@ namespace KluJam.Core
             item.currentTileX = x;
             item.currentTileY = y;
             item.itemNumber = i;
-            Debug.Log($"Type: {item.itemType}");
             item.Prefab = UnityEngine.Object.Instantiate(ItemPrefabs[(int)item.itemType], Grid);
             RectTransform rect = item.Prefab.GetComponent<RectTransform>();
             rect.anchorMin = new Vector2(0, 1);
@@ -564,20 +508,17 @@ namespace KluJam.Core
         {
             Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
 
-
             ItemList.Add(new CraftItem()
             {
                 currentTileX = inputX,
                 currentTileY = inputY,
-                itemType = ItemList[i].originalItemType,
-                originalItemType = ItemList[i].originalItemType
+                itemType = ItemList[i].originalItemType
             });
 
             Destroy(ItemList[i].Prefab);
             ItemList.RemoveAt(i);
 
             int lastItem = ItemList.Count - 1;
-            Debug.Log("OnDestroy this?");
             ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
             return;
         }
@@ -588,6 +529,30 @@ namespace KluJam.Core
             {
                 return;
             }
+
+            // recreate item if tile is empty
+            if (ItemList[i].currentTileX < 0 || ItemList[i].currentTileY < 0 ||
+                ItemList[i].currentTileX > Columns || ItemList[i].currentTileY > Rows ||
+                !board.tiles[ItemList[i].currentTileX, ItemList[i].currentTileY].occupied)
+            {
+                DestroyItem(i);
+                /*Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
+
+                ItemList.Add(new CraftItem()
+                {
+                    currentTileX = inputX,
+                    currentTileY = inputY,
+                    itemType = ItemList[i].originalItemType
+                });
+
+                Destroy(ItemList[i].Prefab);
+                ItemList.RemoveAt(i);
+
+                int lastItem = ItemList.Count - 1;
+                ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
+                return;*/
+            }
+
 
             // get direction
             int movingToX = ItemList[i].currentTileX;
@@ -626,20 +591,8 @@ namespace KluJam.Core
             // if distance more then half -> change current tile
             if (Vector2.Distance(rect.anchoredPosition, movingToVector) < 0.5f)
             {
-                if (movingToX < 0 || movingToY < 0 ||
-                    movingToX > Columns || movingToY > Rows ||
-                    !board.tiles[movingToX, movingToY].occupied)
-                {
-                    Debug.Log("Destroy on out of bound");
-                    DestroyItem(i);
-                    return;
-                }
-
                 ItemList[i].currentTileX = movingToX;
                 ItemList[i].currentTileY = movingToY;
-
-                // recreate item if tile is empty
-                
 
                 // change item if crafting station
                 if (board.tiles[movingToX, movingToY].occupied &&
@@ -658,44 +611,167 @@ namespace KluJam.Core
         // change item type in station
         private void ChangeItemType(int x, int y, int i)
         {
-            // validation exit?
+            // validation exit: nothing is crafted at Input / Output
             StationType stationType = board.tiles[x, y].stationType;
-            Items stationSlotA = board.tiles[x, y].stationSlotA;
-            Items stationSlotB = board.tiles[x, y].stationSlotB;
+            if (stationType == StationType.Input || stationType == StationType.Output)
+            {
+                return;
+            }
 
             switch (ItemList[i].itemType)
             {
+                // final items 
+                case Items.Antidote:
+                case Items.TeaCupHot:
+                case Items.DecoyMagnet:
+                case Items.FluffyMuffMask:
+                case Items.SpaceHeater:
+                case Items.SpaceCandleholder:
+                case Items.Mirror:
+                case Items.Heatsink:
+                case Items.HoneyComb:
+                    ItemList[i].itemType = Items.Kaka;
+                    break;
+
+                // Assembler 
+                case Items.Candle:
+                case Items.CylindersOiled:
+                case Items.IronMaskBody:
+                case Items.Leather:
+                case Items.Lens:
+                case Items.MirrorFrame:
+                case Items.Needle:
+                case Items.Plate:
+                case Items.PotatoClean:
+                case Items.Screw:
+                case Items.SilverCandleBase:
+                case Items.SyringeMedicine:
+                case Items.SyringePusher:
+                case Items.TeaLeaf:
+                case Items.Wire:
+                    switch (stationType)
+                    {
+                        case StationType.Assembler:
+                            if (!UseStation(x, y, i)) return;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                // Dispenser 
+                case Items.AssembledMask:
+                case Items.Cotton:
+                case Items.CylindersWelded:
+                case Items.MedBottle:
+                case Items.MirrorForm:
+                case Items.OilBottle:
+                case Items.PotatoDirty:
+                case Items.SyringeBody:
+                case Items.Tank:
+                case Items.WaterWithTeaLeaf:
+                    switch (stationType)
+                    {
+                        case StationType.Dispenser:
+                            if (!UseStation(x, y, i)) return;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                // Welder 
+                case Items.Cylinder:
+                case Items.Fins:
+                case Items.TankWater:
+                    switch (stationType)
+                    {
+                        case StationType.Welder:
+                            if (!UseStation(x, y, i)) return;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.WaterBottle:
+                    switch (stationType)
+                    {
+                        case StationType.Assembler:
+                        case StationType.Dispenser:
+                            if (!UseStation(x, y, i)) return;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                // Burner / Former 
                 case Items.MetalScrap:
                     switch (stationType)
                     {
                         case StationType.Burner:
                             ItemList[i].itemType = Items.MetalScrapHot;
                             break;
-                        case StationType.Former:
-                            ItemList[i].itemType = Items.Kaka;
-                            break;
-                        case StationType.Assembler:
-                            if (stationSlotA == Items.None)
-                            {
-                                stationSlotA = Items.MetalScrap;
-                                DestroyItem(i);
-                                return;
-                            }
-                            else
-                            {
-                                stationSlotB = Items.MetalScrap;
-                                ItemList[i].itemType = AssembleItem(stationSlotA, stationSlotB);
-                            }
+                        case StationType.Welder:
+                            if (!UseStation(x, y, i)) return;
                             break;
                         default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.CopperScrap:
+                case Items.Glass:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            ItemList[i].itemType = Items.MetalScrapHot;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
 
                 case Items.MetalScrapHot:
-                    switch(stationType)
+                    switch (stationType)
                     {
+                        case StationType.Burner:
+                            return;
+                        case StationType.Former:
+                            switch (currentAttack)
+                            {
+                                case EnemyAttack.Poison:
+                                    ItemList[i].itemType = FormNext(x, y, Items.Needle);
+                                    break;
+                                case EnemyAttack.Lazer:
+                                    ItemList[i].itemType = FormNext(x, y, Items.Screw, Items.MirrorFrame, Items.Lens);
+                                    break;
+                                case EnemyAttack.Singing:
+                                    ItemList[i].itemType = FormNext(x, y, Items.Screw);
+                                    break;
+                                case EnemyAttack.Freeze:
+                                    ItemList[i].itemType = FormNext(x, y, Items.Cylinder, Items.Wire);
+                                    break;
+                                case EnemyAttack.Hit:
+                                    ItemList[i].itemType = FormNext(x, y, Items.Tank, Items.Fins);
+                                    break;
+                                case EnemyAttack.EnergyDrain:
+                                    ItemList[i].itemType = FormNext(x, y, Items.Screw, Items.Wire);
+                                    break;
+                                default:
+                                    ItemList[i].itemType = Items.Kaka;
+                                    break;
+                            }
+                            break;
                         default:
+                            ItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -707,7 +783,8 @@ namespace KluJam.Core
                             ItemList[i].itemType = Items.LiquidPlastic;
                             break;
                         default:
-                            return;
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
                     }
                     break;
 
@@ -715,22 +792,134 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            break;
-                        case StationType.Assembler:
-                            if (stationSlotA == Items.None)
+                            return;
+                        case StationType.Former:
+                            switch (currentAttack)
                             {
-                                stationSlotA = Items.LiquidPlastic;
-                                DestroyItem(i);
-                                return;
-                            }
-                            else
-                            {
-                                stationSlotB = Items.LiquidPlastic;
-                                ItemList[i].itemType = AssembleItem(stationSlotA, stationSlotB);
+                                case EnemyAttack.Poison:
+                                    ItemList[i].itemType = FormNext(x, y, Items.SyringeBody, Items.SyringePusher);
+                                    break;
+                                default:
+                                    ItemList[i].itemType = Items.Kaka;
+                                    break;
                             }
                             break;
                         default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.Wax:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            ItemList[i].itemType = Items.SoftWax;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.SoftWax:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
                             return;
+                        case StationType.Former:
+                            ItemList[i].itemType = Items.Candle;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.SilverBottle:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            ItemList[i].itemType = Items.HeatedSilver;
+                            break;
+                        case StationType.Dispenser:
+                            if (!UseStation(x, y, i)) return;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.HeatedSilver:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            return;
+                        case StationType.Former:
+                            switch (currentAttack)
+                            {
+                                case EnemyAttack.Swarm:
+                                    ItemList[i].itemType = FormNext(x, y, Items.Plate, Items.SilverCandleBase);
+                                    break;
+                                default:
+                                    ItemList[i].itemType = Items.Kaka;
+                                    break;
+                            }
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.Clay:
+                    switch (stationType)
+                    {
+                        case StationType.Former:
+                            ItemList[i].itemType = Items.Cup;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.Cup:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            return;
+                        case StationType.Dispenser:
+                            if (!UseStation(x, y, i)) return;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.TeaCup:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            ItemList[i].itemType = Items.TeaCupHot;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                    }
+                    break;
+
+                case Items.Candleholder:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            ItemList[i].itemType = Items.SpaceCandleholder;
+                            break;
+                        default:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
                     }
                     break;
 
@@ -740,58 +929,321 @@ namespace KluJam.Core
                         case StationType.Assembler:
                         case StationType.Dispenser:
                         case StationType.Welder:
-                            if (stationSlotA == Items.None)
-                            {
-                                stationSlotA = Items.Kaka;
-                                DestroyItem(i);
-                                return;
-                            }
-                            return;
+                            // kaka default
+                            if (!UseStation(x, y, i)) return;
+                            break;
                         default:
                             return;
                     }
                     break;
 
                 default:
-                    break;
+                    return;
             }
 
             Destroy(ItemList[i].Prefab);
-            Debug.Log("Trying this?");
+
             SetItem(ItemList[i], i, x, y);
         }
 
-        private Items AssembleItem(Items a, Items b)
+        private Items FormNext(int x, int y, params Items[] parts)
         {
-            if (a == Items.TeaLeaf || b == Items.TeaLeaf)
+            int next = Array.IndexOf(parts, board.tiles[x, y].stationSlotA) + 1;
+            if (next >= parts.Length)
             {
-                if (a == Items.WaterBottle || b == Items.WaterBottle)
+                next = 0;
+            }
+            board.tiles[x, y].stationSlotA = parts[next];
+            return parts[next];
+        }
+
+        private bool UseStation(int x, int y, int i)
+        {
+            StationType stationType = board.tiles[x, y].stationType;
+            Items stationSlotA = board.tiles[x, y].stationSlotA;
+            Items stationSlotB = board.tiles[x, y].stationSlotB;
+            Items arrived = ItemList[i].itemType;
+            Items result = Items.Kaka;
+
+            switch (stationType)
+            {
+                case StationType.Assembler:
+                    result = AssembleItem(stationSlotA, stationSlotB, arrived);
+                    break;
+                case StationType.Dispenser:
+                    result = DispenseItem(stationSlotA, stationSlotB, arrived);
+                    break;
+                case StationType.Welder:
+                    result = WeldItem(stationSlotA, stationSlotB, arrived);
+                    break;
+            }
+
+            if (result == Items.None)
+            {
+                if (stationSlotA == Items.None)
+                {
+                    board.tiles[x, y].stationSlotA = arrived;
+                }
+                else
+                {
+                    board.tiles[x, y].stationSlotB = arrived;
+                }
+                DestroyItem(i);
+                return false;
+            }
+
+            board.tiles[x, y].stationSlotA = Items.None;
+            board.tiles[x, y].stationSlotB = Items.None;
+            ItemList[i].itemType = result;
+            return true;
+        }
+/
+        private Items AssembleItem(Items a, Items b, Items c)
+        {
+            int total = CountItems(a, b, c);
+            bool waiting = false;
+
+            // Water with tea leaf: TeaLeaf + WaterBottle
+            if (OnlyFrom(a, b, c, Items.TeaLeaf, Items.WaterBottle, Items.None))
+            {
+                if (total == 2)
                 {
                     return Items.WaterWithTeaLeaf;
                 }
+                waiting = true;
+            }
+
+            // Antidote: SyringeMedicine + SyringePusher + Needle
+            if (OnlyFrom(a, b, c, Items.SyringeMedicine, Items.SyringePusher, Items.Needle))
+            {
+                if (total == 3)
+                {
+                    return Items.Antidote;
+                }
+                waiting = true;
+            }
+
+            // Assembled mask: IronMaskBody + Screw + Leather
+            if (OnlyFrom(a, b, c, Items.IronMaskBody, Items.Screw, Items.Leather))
+            {
+                if (total == 3)
+                {
+                    return Items.AssembledMask;
+                }
+                waiting = true;
+            }
+
+            // Assembled mirror: Screw + MirrorFrame + Lens
+            if (OnlyFrom(a, b, c, Items.Screw, Items.MirrorFrame, Items.Lens))
+            {
+                if (total == 3)
+                {
+                    return Items.MirrorForm;
+                }
+                waiting = true;
+            }
+
+            // Decoy magnet: Screw + Wire + PotatoClean
+            if (OnlyFrom(a, b, c, Items.Screw, Items.Wire, Items.PotatoClean))
+            {
+                if (total == 3)
+                {
+                    return Items.DecoyMagnet;
+                }
+                waiting = true;
+            }
+
+            // Space heater: CylindersOiled + Wire
+            if (OnlyFrom(a, b, c, Items.CylindersOiled, Items.Wire, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.SpaceHeater;
+                }
+                waiting = true;
+            }
+
+            // Unlit candle in candleholder: Plate + Candle + SilverCandleBase
+            if (OnlyFrom(a, b, c, Items.Plate, Items.Candle, Items.SilverCandleBase))
+            {
+                if (total == 3)
+                {
+                    return Items.Candleholder;
+                }
+                waiting = true;
+            }
+
+            if (waiting)
+            {
+                return Items.None;
             }
             return Items.Kaka;
         }
 
-        private Items DispenseItem(Items a, Items b)
+        private Items DispenseItem(Items a, Items b, Items c)
         {
-            if (a == Items.SyringeBody || b == Items.SyringeBody)
+            int total = CountItems(a, b, c);
+            bool waiting = false;
+
+            // Syringe with medicine: SyringeBody + MedBottle
+            if (OnlyFrom(a, b, c, Items.SyringeBody, Items.MedBottle, Items.None))
             {
-                if (a == Items.MedBottle || b == Items.MedBottle)
+                if (total == 2)
                 {
                     return Items.SyringeMedicine;
                 }
+                waiting = true;
             }
 
+            // Fluffy muff mask: AssembledMask + Cotton
+            if (OnlyFrom(a, b, c, Items.AssembledMask, Items.Cotton, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.FluffyMuffMask;
+                }
+                waiting = true;
+            }
 
+            // Mirror: MirrorForm + SilverBottle
+            if (OnlyFrom(a, b, c, Items.MirrorForm, Items.SilverBottle, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.Mirror;
+                }
+                waiting = true;
+            }
+
+            // Washed potato: PotatoDirty + WaterBottle
+            if (OnlyFrom(a, b, c, Items.PotatoDirty, Items.WaterBottle, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.PotatoClean;
+                }
+                waiting = true;
+            }
+
+            // Tank with water: Tank + WaterBottle
+            if (OnlyFrom(a, b, c, Items.Tank, Items.WaterBottle, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.TankWater;
+                }
+                waiting = true;
+            }
+
+            // Heater body with oil: CylindersWelded + OilBottle
+            if (OnlyFrom(a, b, c, Items.CylindersWelded, Items.OilBottle, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.CylindersOiled;
+                }
+                waiting = true;
+            }
+
+            // Tea in cup: Cup + WaterWithTeaLeaf
+            if (OnlyFrom(a, b, c, Items.Cup, Items.WaterWithTeaLeaf, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.TeaCup;
+                }
+                waiting = true;
+            }
+
+            if (waiting)
+            {
+                return Items.None;
+            }
             return Items.Kaka;
         }
 
-        private Items WeldItem(Items a, Items b)
+        private Items WeldItem(Items a, Items b, Items c)
         {
+            int total = CountItems(a, b, c);
+            bool waiting = false;
 
+            // Iron mask body: MetalScrap + MetalScrap
+            if (CountItem(Items.MetalScrap, a, b, c) == total)
+            {
+                if (total == 2)
+                {
+                    return Items.IronMaskBody;
+                }
+                if (total == 1)
+                {
+                    waiting = true;
+                }
+            }
 
+            // Heater body: Cylinder
+            if (OnlyFrom(a, b, c, Items.Cylinder, Items.None, Items.None))
+            {
+                if (total == 1)
+                {
+                    return Items.CylindersWelded;
+                }
+            }
+
+            // Heatsink: TankWater + Fins
+            if (OnlyFrom(a, b, c, Items.TankWater, Items.Fins, Items.None))
+            {
+                if (total == 2)
+                {
+                    return Items.Heatsink;
+                }
+                waiting = true;
+            }
+
+            if (waiting)
+            {
+                return Items.None;
+            }
             return Items.Kaka;
+        }
+
+        private int CountItem(Items item, Items a, Items b, Items c)
+        {
+            int count = 0;
+            if (a == item) count++;
+            if (b == item) count++;
+            if (c == item) count++;
+            return count;
+        }
+
+        private int CountItems(Items a, Items b, Items c)
+        {
+            int count = 0;
+            if (a != Items.None) count++;
+            if (b != Items.None) count++;
+            if (c != Items.None) count++;
+            return count;
+        }
+
+        // true if every item present (not None) is one of r1, r2, r3 and appears only once
+        private bool OnlyFrom(Items a, Items b, Items c, Items r1, Items r2, Items r3)
+        {
+            Items[] present = { a, b, c };
+            foreach (Items item in present)
+            {
+                if (item == Items.None)
+                {
+                    continue;
+                }
+                if (item != r1 && item != r2 && item != r3)
+                {
+                    return false;
+                }
+                if (CountItem(item, a, b, c) > 1)
+                {
+                    return false;
+                }
+            }
+            return true;
         }
     }
 }
