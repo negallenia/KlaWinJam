@@ -16,72 +16,64 @@ namespace KluJam.Core
     public enum StationType { None, Assembler, Burner, Dispenser, Former, Input, Output, Welder }
     public enum Direction { Up, Right, Down, Left }
     // ItemPrefabs[] is indexed by (int)Items - keep the prefab array in exactly this order.
-    // Sources: ingredients/*.png and battle_items/*.png (None and Kaka are special).
+    // Sources: ingredients/*.png and battle_items/*.png. None stays first so default(Items) == None.
     public enum Items
     {
         None,
-
-        // battle items (final results)
         Antidote,
-        DecoyMagnet,
-        FluffyMuffMask,
-        Heatsink,
-        Mirror,
-        SpaceCandleholder,
-        SpaceHeater,
-        TeaCupHot,
-
-        // raw materials (spawned at Input)
-        Clay,
-        CopperScrap,
-        Cotton,
-        Glass,
-        Leather,
-        MedBottle,
-        MetalScrap,
-        OilBottle,
-        Plastic,
-        PotatoDirty,
-        SilverBottle,
-        TeaLeaf,
-        WaterBottle,
-        Wax,
-
-        // intermediates
         AssembledMask,
         Candle,
         Candleholder,
+        Clay,
         ClayCup,            // unfired cup (Former from Clay). No sprite yet.
+        CopperScrap,
+        Cotton,
         Cup,
         Cylinder,
         CylindersOiled,
         CylindersWelded,
+        DecoyMagnet,
         Fins,
+        FluffyMuffMask,
+        Glass,
         HeatedSilver,
+        Heatsink,
         HoneyComb,          // has a sprite, not used by any recipe yet
         IronMaskBody,
+        Kaka,               // wrong combination result
+        Leather,
         Lens,               // "glass pane"
         LiquidPlastic,
+        MedBottle,
+        MetalScrap,
         MetalScrapHot,      // heated scrap; also used for heated copper and heated glass
+        Mirror,
         MirrorForm,         // "assembled mirror"
         MirrorFrame,
         Needle,
+        OilBottle,
+        Plastic,
         Plate,
         PotatoClean,
+        PotatoDirty,
         Screw,
+        SilverBottle,
         SilverCandleBase,
         SoftWax,
+        SpaceCandleholder,
+        SpaceHeater,
         SyringeBody,
         SyringeMedicine,
         SyringePusher,
         Tank,
         TankWater,
         TeaCup,             // tea in cup
+        TeaCupHot,
+        TeaLeaf,
+        WaterBottle,
         WaterWithTeaLeaf,
-        Wire,
-
-        // wrong combination result
-        Kaka
+        Wax,
+        Wire
     }
 
     public class CraftItem
