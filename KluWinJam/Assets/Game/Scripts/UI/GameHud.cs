@@ -40,13 +40,13 @@ namespace KluJam.UI
             warpButton.onClick.AddListener(session.RequestWarp);
             continueButton.onClick.AddListener(session.Continue);
             resumeButton.onClick.AddListener(session.Resume);
-            restartButton.onClick.AddListener(session.RetrySameSeed);
+            //restartButton.onClick.AddListener(session.RetrySameSeed);
             pauseMenuButton.onClick.AddListener(session.GoToMenu);
-            retryButton.onClick.AddListener(session.RetrySameSeed);
-            failNewRunButton.onClick.AddListener(session.NewRun);
+            //retryButton.onClick.AddListener(session.RetrySameSeed);
+            //failNewRunButton.onClick.AddListener(session.NewRun);
             failMenuButton.onClick.AddListener(session.GoToMenu);
-            replayButton.onClick.AddListener(session.RetrySameSeed);
-            endNewRunButton.onClick.AddListener(session.NewRun);
+            //replayButton.onClick.AddListener(session.RetrySameSeed);
+            //endNewRunButton.onClick.AddListener(session.NewRun);
             endMenuButton.onClick.AddListener(session.GoToMenu);
         }
 

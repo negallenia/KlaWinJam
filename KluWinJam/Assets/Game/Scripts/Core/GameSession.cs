@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using KluJam.Content;
 using KluJam.Crafting;
 using KluJam.Puzzle;
@@ -14,6 +15,64 @@ namespace KluJam.Core
     public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Hit, EnergyDrain }
     public enum StationType { None, Assembler, Burner, Dispenser, Former, Input, Output, Welder }
     public enum Direction { Up, Right, Down, Left }
+    public enum Items { 
+        Antidote,
+        AssembledMask,
+        Candle,
+        Candleholder,
+        Clay,
+        CopperScrap,
+        Cotton,
+        Cup,
+        Cylinder,
+        CylindersOiled,
+        CylindersWelded,
+        Fins,
+        Glass,
+        HeatedSilver,
+        HoneyComb,
+        HotTea,
+        IronMaskBody,
+        Kaka,
+        Leater,
+        Lens,
+        LiquidPlastic, 
+        MedBottle,
+        MetalScrapHot, 
+        MetalScrap, 
+        MirrorForm,
+        MirrorFrame,
+        Needle,
+        None, 
+        OilBottle,
+        Plastic,
+        Plate,
+        PotatoClean,
+        PotatoDirty,
+        Screw,
+        SilverBottle,
+        SilverCandleBase,
+        SyringeBody,
+        SyringeMedicine,
+        SyringePusher,
+        TankWater,
+        TeaCup,
+        TeaLeaf,
+        WaterBottle,
+        WaterWithTeaLeaf,
+        Wax,
+        Wire
+    }
+
+    public class CraftItem
+    {
+        public int itemNumber;
+        public int currentTileX;
+        public int currentTileY;
+        public Items itemType;
+        public Items originalItemType;
+        public GameObject Prefab;
+    }
 
     public class GameSession : MonoBehaviour
     {
@@ -61,9 +120,17 @@ namespace KluJam.Core
         public RectTransform Grid;
         private Board board;
 
+        /* For crafting */
+        private int inputX;
+        private int inputY;
+        public GameObject[] ItemPrefabs;
+        public float ItemSpeed;
+
+
         public GameObject[] StationPrefabs;
         public GameObject ConveyorPrefab;
 
+        private List<CraftItem> ItemList = new List<CraftItem>();
 
         GameState beforePause;
         float transitionLeft;
@@ -83,12 +150,9 @@ namespace KluJam.Core
             attackDelay = 5;
             attackDelayCounter = attackDelay;
 
-
             WarpProgress?.Invoke(0, content.phases.Count);
             TimeChanged?.Invoke();
             SetState(GameState.Intro);
-
-            
         }
 
         /* Creates stantions only */
@@ -101,10 +165,16 @@ namespace KluJam.Core
                 {
                     if (board.tiles[x, y].occupied)
                     {
+                        if (board.tiles[x, y].stationType == StationType.Input)
+                        {
+                            inputX = x;
+                            inputY = y;
+                        }
+
                         int stationType = (int)board.tiles[x, y].stationType;
                         Debug.Log($"{this}");
                         board.tiles[x, y].stationObject = UnityEngine.Object.Instantiate(StationPrefabs[stationType], Grid);
-                        Debug.Log($"{ board.tiles[x, y].stationObject}");
+                        Debug.Log($"{board.tiles[x, y].stationObject}");
                         board.tiles[x, y].stationObject.GetComponent<PrefabChangeScript>().Initialize(this);
 
                         RectTransform rect = board.tiles[x, y].stationObject.GetComponent<RectTransform>();
@@ -116,10 +186,10 @@ namespace KluJam.Core
                         RectTransform childRect = rect.Find("Direction").GetComponent<RectTransform>();
                         childRect.GetComponent<PrefabChangeScript>().Initialize(this);
 
-                        switch (board.tiles[x,y].outputDirection)
+                        switch (board.tiles[x, y].outputDirection)
                         {
                             case Direction.Down:
-                                childRect.transform.Rotate(0, 0, 90);
+                                childRect.transform.Rotate(0, 0, -90);
                                 break;
                             case Direction.Left:
                                 childRect.transform.Rotate(0, 0, 180);
@@ -128,9 +198,10 @@ namespace KluJam.Core
                                 // do nothing
                                 break;
                             case Direction.Up:
-                                childRect.transform.Rotate(0, 0, -90);
+                                childRect.transform.Rotate(0, 0, 90);
                                 break;
                             default:
+                                // do nothing
                                 break;
                         }
                     }
@@ -151,6 +222,7 @@ namespace KluJam.Core
                     Ticked?.Invoke(Clock.Ticks - i);
                     HandleGameTick();
                 }
+
                 TimeChanged?.Invoke();
                 //if (State == GameState.Dispatching) board.TickCargo(dt);
                 if (Clock.Done) SetState(GameState.Failed);
@@ -167,12 +239,6 @@ namespace KluJam.Core
             }
         }
 
-        public void StartRun(int seed)
-        {
-            
-            
-        }
-
         private void HandleGameTick()
         {
             currentCharge += chargeStep;
@@ -183,12 +249,24 @@ namespace KluJam.Core
                 stepCharge = 0f;
                 Charged?.Invoke();
             }
-           
+
             // charge sound ?
 
             if (currentCharge > (100 + chargeStep * 3))
             {
                 SetState(GameState.Success);
+            }
+
+            /* move craft items if any */
+            if (ItemList.Count > 0)
+            {
+                for (int i = 0; i < ItemList.Count; i++)
+                {
+                    if (ItemList[i].Prefab.activeSelf)
+                    {
+                        DoItemMove(i);
+                    }
+                }
             }
 
             /* attack trigger */
@@ -200,6 +278,7 @@ namespace KluJam.Core
                     attackDelayCounter = attackDelay;
                     currentAttack = GetRandomAttack();
                     AttackTriggered?.Invoke(currentAttack);
+                    GenerateCraftItems(currentAttack);
                 }
             }
         }
@@ -281,8 +360,8 @@ namespace KluJam.Core
             if (State == GameState.WarpReady) SetState(GameState.Success);
         }
 
-        public void RetrySameSeed() => StartRun(0/*Seed*/);
-        public void NewRun() => StartRun(UnityEngine.Random.Range(1, int.MaxValue));
+        //public void RetrySameSeed() => StartRun(0/*Seed*/);
+        //public void NewRun() => StartRun(UnityEngine.Random.Range(1, int.MaxValue));
         public void GoToMenu() => SceneManager.LoadScene(menuScene);
 
         void SetState(GameState s)
@@ -296,19 +375,6 @@ namespace KluJam.Core
         public void FailGame()
         {
             SetState(GameState.Failed);
-        }
-
-        /* Monster attack */
-        private EnemyAttack GetRandomAttack()
-        {
-            return (EnemyAttack)UnityEngine.Random.Range(1, 1);
-            return (EnemyAttack)UnityEngine.Random.Range(1, System.Enum.GetValues(typeof(EnemyAttack)).Length);
-        }
-
-        private void ResetEnemyAttack()
-        {
-            currentAttack = EnemyAttack.None;
-            AttackTriggered?.Invoke(currentAttack);
         }
 
         /* Grid click */
@@ -372,6 +438,303 @@ namespace KluJam.Core
                 rect.pivot = new Vector2(0.5f, 0.5f);
                 rect.anchoredPosition = new Vector2(50 + tileX * TileSize, -50 - tileY * TileSize);
             }
+        }
+
+        /* Attack stuff */
+        private EnemyAttack GetRandomAttack()
+        {
+            return (EnemyAttack)UnityEngine.Random.Range(1, 1);
+            return (EnemyAttack)UnityEngine.Random.Range(1, System.Enum.GetValues(typeof(EnemyAttack)).Length);
+        }
+
+        private void ResetEnemyAttack()
+        {
+            currentAttack = EnemyAttack.None;
+            AttackTriggered?.Invoke(currentAttack);
+        }
+
+        private void GenerateCraftItems(EnemyAttack attack)
+        {
+            switch (attack)
+            {
+                case EnemyAttack.None:
+                    ItemList.Clear();
+                    break;
+                case EnemyAttack.Poison:
+                    ItemList.Add(new CraftItem()
+                    {
+                        originalItemType = Items.MetalScrap,
+                        itemType = Items.MetalScrap,
+                    });
+                    break;
+            }
+            if (ItemList.Count > 0)
+            {
+                for (int i = 0; i < ItemList.Count; i++)
+                {
+                    ItemList[i] = SetItem(ItemList[i], i, inputX, inputY);
+                }
+            }
+        }
+
+        private CraftItem SetItem(CraftItem item, int i, int x, int y)
+        {
+            item.currentTileX = x;
+            item.currentTileY = y;
+            item.itemNumber = i;
+            item.Prefab = UnityEngine.Object.Instantiate(ItemPrefabs[(int)item.itemType], Grid);
+            RectTransform rect = item.Prefab.GetComponent<RectTransform>();
+            rect.anchorMin = new Vector2(0, 1);
+            rect.anchorMax = new Vector2(0, 1);
+            rect.pivot = new Vector2(0.5f, 0.5f);
+            rect.anchoredPosition = new Vector2(50 + x * TileSize, -50 - y * TileSize);
+            rect.sizeDelta = new Vector2(50, 50);
+            item.Prefab.SetActive(false);
+
+            item.Prefab.SetActive(true);
+            return item;
+        }
+
+        private void DestroyItem(int i)
+        {
+            Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
+
+            ItemList.Add(new CraftItem()
+            {
+                currentTileX = inputX,
+                currentTileY = inputY,
+                itemType = ItemList[i].originalItemType
+            });
+
+            Destroy(ItemList[i].Prefab);
+            ItemList.RemoveAt(i);
+
+            int lastItem = ItemList.Count - 1;
+            ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
+            return;
+        }
+
+        private void DoItemMove(int i)
+        {
+            if (ItemList[i].Prefab == null)
+            {
+                return;
+            }
+
+            // recreate item if tile is empty
+            if (ItemList[i].currentTileX < 0 || ItemList[i].currentTileY < 0 ||
+                ItemList[i].currentTileX > Columns || ItemList[i].currentTileY > Rows ||
+                !board.tiles[ItemList[i].currentTileX, ItemList[i].currentTileY].occupied)
+            {
+                DestroyItem(i);
+                /*Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
+
+                ItemList.Add(new CraftItem()
+                {
+                    currentTileX = inputX,
+                    currentTileY = inputY,
+                    itemType = ItemList[i].originalItemType
+                });
+
+                Destroy(ItemList[i].Prefab);
+                ItemList.RemoveAt(i);
+
+                int lastItem = ItemList.Count - 1;
+                ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
+                return;*/
+            }
+
+
+            // get direction
+            int movingToX = ItemList[i].currentTileX;
+            int movingToY = ItemList[i].currentTileY;
+            Direction direction = board.tiles[ItemList[i].currentTileX, ItemList[i].currentTileY].outputDirection;
+            Debug.Log($"Tile X: {movingToX} Y:{movingToY} Output: {direction}");
+            switch (direction)
+            {
+                case Direction.Up:
+                    movingToY -= 1;
+                    break;
+                case Direction.Down:
+                    movingToY += 1;
+                    break;
+                case Direction.Left:
+                    movingToX -= 1;
+                    break;
+                case Direction.Right:
+                    movingToX += 1;
+                    break;
+                default:
+                    return;
+            }
+
+            Debug.Log($"Moving to X: {movingToX} Y: {movingToY}");
+
+            Vector2 movingToVector = new Vector2(50 + movingToX * TileSize, -50 - movingToY * TileSize);
+
+            RectTransform rect = ItemList[i].Prefab.GetComponent<RectTransform>();
+            rect.anchoredPosition = Vector2.MoveTowards(
+                rect.anchoredPosition,
+                movingToVector,
+                ItemSpeed
+            );
+
+            // if distance more then half -> change current tile
+            if (Vector2.Distance(rect.anchoredPosition, movingToVector) < 0.5f)
+            {
+                ItemList[i].currentTileX = movingToX;
+                ItemList[i].currentTileY = movingToY;
+
+                // change item if crafting station
+                if (board.tiles[movingToX, movingToY].occupied &&
+                    board.tiles[movingToX, movingToY].stationType != StationType.None)
+                {
+                    ChangeItemType(movingToX, movingToY, i);
+                }
+            }
+
+            // draw on top
+            ItemList[i].Prefab.transform.SetAsLastSibling();
+        }
+
+
+        /* huge ass functions below*/
+        // change item type in station
+        private void ChangeItemType(int x, int y, int i)
+        {
+            // validation exit?
+            StationType stationType = board.tiles[x, y].stationType;
+            Items stationSlotA = board.tiles[x, y].stationSlotA;
+            Items stationSlotB = board.tiles[x, y].stationSlotB;
+
+            switch (ItemList[i].itemType)
+            {
+                case Items.MetalScrap:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            ItemList[i].itemType = Items.MetalScrapHot;
+                            break;
+                        case StationType.Former:
+                            ItemList[i].itemType = Items.Kaka;
+                            break;
+                        case StationType.Assembler:
+                            if (stationSlotA == Items.None)
+                            {
+                                stationSlotA = Items.MetalScrap;
+                                DestroyItem(i);
+                                return;
+                            }
+                            else
+                            {
+                                stationSlotB = Items.MetalScrap;
+                                ItemList[i].itemType = AssembleItem(stationSlotA, stationSlotB);
+                            }
+                            break;
+                        default:
+                            break;
+                    }
+                    break;
+
+                case Items.MetalScrapHot:
+                    switch(stationType)
+                    {
+                        default:
+                            break;
+                    }
+
+                case Items.Plastic:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            ItemList[i].itemType = Items.LiquidPlastic;
+                            break;
+                        default:
+                            return;
+                    }
+                    break;
+
+                case Items.LiquidPlastic:
+                    switch (stationType)
+                    {
+                        case StationType.Burner:
+                            break;
+                        case StationType.Assembler:
+                            if (stationSlotA == Items.None)
+                            {
+                                stationSlotA = Items.LiquidPlastic;
+                                DestroyItem(i);
+                                return;
+                            }
+                            else
+                            {
+                                stationSlotB = Items.LiquidPlastic;
+                                ItemList[i].itemType = AssembleItem(stationSlotA, stationSlotB);
+                            }
+                            break;
+                        default:
+                            return;
+                    }
+                    break;
+
+                case Items.Kaka:
+                    switch (stationType)
+                    {
+                        case StationType.Assembler:
+                        case StationType.Dispenser:
+                        case StationType.Welder:
+                            if (stationSlotA == Items.None)
+                            {
+                                stationSlotA = Items.Kaka;
+                                DestroyItem(i);
+                                return;
+                            }
+                            return;
+                        default:
+                            return;
+                    }
+                    break;
+
+                default:
+                    break;
+            }
+
+            Destroy(ItemList[i].Prefab);
+
+            SetItem(ItemList[i], i, x, y);
+        }
+
+        private Items AssembleItem(Items a, Items b)
+        {
+            if (a == Items.TeaLeaf || b == Items.TeaLeaf)
+            {
+                if (a == Items.WaterBottle || Items.WaterBottle)
+                {
+                    return Items.WaterWithTeaLeaf;
+                }
+            }
+            return Items.Kaka;
+        }
+
+        private Items DispenseItem(Items a, Items b)
+        {
+            if (a == Items.SyringeBody || b == Items.SyringeBody)
+            {
+                if (a == Items.MedBottle || b == Items.MedBottle)
+                {
+                    return Items.SyringeMedicine;
+                }
+            }
+
+
+            return Items.Kaka;
+        }
+
+        private Items WeldItem(Items a, Items b)
+        {
+
+
+            return Items.Kaka;
         }
     }
 }

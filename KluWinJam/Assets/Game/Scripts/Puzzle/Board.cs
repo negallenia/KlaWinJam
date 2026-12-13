@@ -5,12 +5,6 @@ using UnityEngine.UI;
 
 namespace KluJam.Puzzle
 {
-    public enum ItemType
-    {
-        Scrap,
-        HeatedScrap,
-    }
-
     public struct TileData
     {
         public int tileX;
@@ -19,6 +13,8 @@ namespace KluJam.Puzzle
         public StationType stationType;
         public Direction outputDirection;
         public GameObject stationObject;
+        public Items stationSlotA;
+        public Items stationSlotB;
     }
 
     public class Board
@@ -44,6 +40,8 @@ namespace KluJam.Puzzle
                     {
                         occupied = false,
                         stationType = StationType.None,
+                        stationSlotA = Items.None,
+                        stationSlotB = Items.None,
                         outputDirection = Direction.Up,
                     };
                 }
