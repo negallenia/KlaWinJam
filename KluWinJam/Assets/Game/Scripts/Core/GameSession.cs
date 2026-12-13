@@ -15,52 +15,73 @@ namespace KluJam.Core
     public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Hit, EnergyDrain }
     public enum StationType { None, Assembler, Burner, Dispenser, Former, Input, Output, Welder }
     public enum Direction { Up, Right, Down, Left }
-    public enum Items { 
+    // ItemPrefabs[] is indexed by (int)Items - keep the prefab array in exactly this order.
+    // Sources: ingredients/*.png and battle_items/*.png (None and Kaka are special).
+    public enum Items
+    {
+        None,
+
+        // battle items (final results)
         Antidote,
-        AssembledMask,
-        Candle,
-        Candleholder,
+        DecoyMagnet,
+        FluffyMuffMask,
+        Heatsink,
+        Mirror,
+        SpaceCandleholder,
+        SpaceHeater,
+        TeaCupHot,
+
+        // raw materials (spawned at Input)
         Clay,
         CopperScrap,
         Cotton,
+        Glass,
+        Leather,
+        MedBottle,
+        MetalScrap,
+        OilBottle,
+        Plastic,
+        PotatoDirty,
+        SilverBottle,
+        TeaLeaf,
+        WaterBottle,
+        Wax,
+
+        // intermediates
+        AssembledMask,
+        Candle,
+        Candleholder,
+        ClayCup,            // unfired cup (Former from Clay). No sprite yet.
         Cup,
         Cylinder,
         CylindersOiled,
         CylindersWelded,
         Fins,
-        Glass,
         HeatedSilver,
-        HoneyComb,
+        HoneyComb,          // has a sprite, not used by any recipe yet
         IronMaskBody,
-        Kaka,
-        Leater,
-        Lens,
-        LiquidPlastic, 
-        MedBottle,
-        MetalScrapHot, 
-        MetalScrap, 
-        MirrorForm,
+        Lens,               // "glass pane"
+        LiquidPlastic,
+        MetalScrapHot,      // heated scrap; also used for heated copper and heated glass
+        MirrorForm,         // "assembled mirror"
         MirrorFrame,
         Needle,
-        None, 
-        OilBottle,
-        Plastic,
         Plate,
         PotatoClean,
-        PotatoDirty,
         Screw,
-        SilverBottle,
         SilverCandleBase,
+        SoftWax,
         SyringeBody,
         SyringeMedicine,
         SyringePusher,
+        Tank,
         TankWater,
-        TeaCup,
-        TeaLeaf,
-        WaterBottle,
+        TeaCup,             // tea in cup
         WaterWithTeaLeaf,
-        Wax,
-        Wire
+        Wire,
+
+        // wrong combination result
+        Kaka
     }
 
     public class CraftItem
@@ -70,6 +91,8 @@ namespace KluJam.Core
         public int currentTileY;
         public Items itemType;
         public Items originalItemType;
+        // Part the Former makes from this item; assigned by the current attack's recipe
+        public Items formTarget = Items.None;
         public GameObject Prefab;
     }
 
@@ -257,14 +280,12 @@ namespace KluJam.Core
             }
 
             /* move craft items if any */
-            if (ItemList.Count > 0)
+            // backwards: stations can remove the current item from the list
+            for (int i = ItemList.Count - 1; i >= 0; i--)
             {
-                for (int i = 0; i < ItemList.Count; i++)
+                if (ItemList[i].Prefab.activeSelf)
                 {
-                    if (ItemList[i].Prefab.activeSelf)
-                    {
-                        DoItemMove(i);
-                    }
+                    DoItemMove(i);
                 }
             }
 
@@ -454,17 +475,57 @@ namespace KluJam.Core
 
         private void GenerateCraftItems(EnemyAttack attack)
         {
+            // raw materials of the matching recipe (recipe_diagrams/*_images.drawio);
+            // the second argument is the part the Former makes from that item
             switch (attack)
             {
                 case EnemyAttack.None:
                     ItemList.Clear();
                     break;
-                case EnemyAttack.Poison:
-                    ItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.MetalScrap,
-                        itemType = Items.MetalScrap,
-                    });
+                case EnemyAttack.Poison: // Antidote
+                    AddRawItem(Items.Plastic, Items.SyringeBody);
+                    AddRawItem(Items.Plastic, Items.SyringePusher);
+                    AddRawItem(Items.MedBottle);
+                    AddRawItem(Items.MetalScrap, Items.Needle);
+                    break;
+                case EnemyAttack.Tentacle: // Hot tea
+                    AddRawItem(Items.Clay);
+                    AddRawItem(Items.TeaLeaf);
+                    AddRawItem(Items.WaterBottle);
+                    break;
+                case EnemyAttack.Lazer: // Mirror
+                    AddRawItem(Items.MetalScrap, Items.Screw);
+                    AddRawItem(Items.MetalScrap, Items.MirrorFrame);
+                    AddRawItem(Items.Glass);
+                    AddRawItem(Items.SilverBottle);
+                    break;
+                case EnemyAttack.Singing: // Fluffy muff mask
+                    AddRawItem(Items.MetalScrap);
+                    AddRawItem(Items.MetalScrap);
+                    AddRawItem(Items.MetalScrap, Items.Screw);
+                    AddRawItem(Items.Leather);
+                    AddRawItem(Items.Cotton);
+                    break;
+                case EnemyAttack.Swarm: // Giant candle on silver candleholder
+                    AddRawItem(Items.Wax);
+                    AddRawItem(Items.SilverBottle, Items.Plate);
+                    AddRawItem(Items.SilverBottle, Items.SilverCandleBase);
+                    break;
+                case EnemyAttack.Freeze: // Space heater
+                    AddRawItem(Items.MetalScrap, Items.Cylinder);
+                    AddRawItem(Items.OilBottle);
+                    AddRawItem(Items.CopperScrap);
+                    break;
+                case EnemyAttack.Hit: // Heatsink
+                    AddRawItem(Items.MetalScrap, Items.Tank);
+                    AddRawItem(Items.MetalScrap, Items.Fins);
+                    AddRawItem(Items.WaterBottle);
+                    break;
+                case EnemyAttack.EnergyDrain: // Decoy magnet
+                    AddRawItem(Items.MetalScrap, Items.Screw);
+                    AddRawItem(Items.CopperScrap);
+                    AddRawItem(Items.PotatoDirty);
+                    AddRawItem(Items.WaterBottle);
                     break;
             }
             if (ItemList.Count > 0)
@@ -474,6 +535,16 @@ namespace KluJam.Core
                     ItemList[i] = SetItem(ItemList[i], i, inputX, inputY);
                 }
             }
+        }
+
+        private void AddRawItem(Items type, Items formTarget = Items.None)
+        {
+            ItemList.Add(new CraftItem()
+            {
+                originalItemType = type,
+                itemType = type,
+                formTarget = formTarget
+            });
         }
 
         private CraftItem SetItem(CraftItem item, int i, int x, int y)
@@ -494,6 +565,7 @@ namespace KluJam.Core
             return item;
         }
 
+        // item is lost: put a fresh copy of the original back at Input
         private void DestroyItem(int i)
         {
             Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
@@ -502,7 +574,9 @@ namespace KluJam.Core
             {
                 currentTileX = inputX,
                 currentTileY = inputY,
-                itemType = ItemList[i].originalItemType
+                itemType = ItemList[i].originalItemType,
+                originalItemType = ItemList[i].originalItemType,
+                formTarget = ItemList[i].formTarget
             });
 
             Destroy(ItemList[i].Prefab);
@@ -511,6 +585,13 @@ namespace KluJam.Core
             int lastItem = ItemList.Count - 1;
             ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
             return;
+        }
+
+        // item was consumed by a station (waiting in its slots): remove it without respawning
+        private void AbsorbItem(int i)
+        {
+            Destroy(ItemList[i].Prefab);
+            ItemList.RemoveAt(i);
         }
 
         private void DoItemMove(int i)
@@ -588,7 +669,11 @@ namespace KluJam.Core
                 if (board.tiles[movingToX, movingToY].occupied &&
                     board.tiles[movingToX, movingToY].stationType != StationType.None)
                 {
-                    ChangeItemType(movingToX, movingToY, i);
+                    if (!ChangeItemType(movingToX, movingToY, i))
+                    {
+                        // item was absorbed by the station
+                        return;
+                    }
                 }
             }
 
@@ -597,144 +682,261 @@ namespace KluJam.Core
         }
 
 
-        /* huge ass functions below*/
-        // change item type in station
-        private void ChangeItemType(int x, int y, int i)
+        /* ---------- Station behavior ---------- */
+
+        private enum CraftOutcome { Waiting, Crafted, Failed }
+
+        private sealed class StationRecipe
         {
-            // validation exit?
-            StationType stationType = board.tiles[x, y].stationType;
-            Items stationSlotA = board.tiles[x, y].stationSlotA;
-            Items stationSlotB = board.tiles[x, y].stationSlotB;
+            public readonly Items[] inputs;
+            public readonly Items output;
 
-            switch (ItemList[i].itemType)
+            public StationRecipe(Items output, params Items[] inputs)
             {
-                case Items.MetalScrap:
-                    switch (stationType)
-                    {
-                        case StationType.Burner:
-                            ItemList[i].itemType = Items.MetalScrapHot;
-                            break;
-                        case StationType.Former:
-                            ItemList[i].itemType = Items.Kaka;
-                            break;
-                        case StationType.Assembler:
-                            if (stationSlotA == Items.None)
-                            {
-                                stationSlotA = Items.MetalScrap;
-                                DestroyItem(i);
-                                return;
-                            }
-                            else
-                            {
-                                stationSlotB = Items.MetalScrap;
-                                ItemList[i].itemType = AssembleItem(stationSlotA, stationSlotB);
-                            }
-                            break;
-                        default:
-                            break;
-                    }
+                this.output = output;
+                this.inputs = inputs;
+            }
+        }
+
+        // Input order does not matter. Anything not listed here is a wrong combination -> Kaka.
+        private static readonly StationRecipe[] AssemblerRecipes =
+        {
+            new StationRecipe(Items.WaterWithTeaLeaf, Items.TeaLeaf, Items.WaterBottle),
+            new StationRecipe(Items.Antidote, Items.SyringeMedicine, Items.SyringePusher, Items.Needle),
+            new StationRecipe(Items.AssembledMask, Items.IronMaskBody, Items.Screw, Items.Leather),
+            new StationRecipe(Items.MirrorForm, Items.Screw, Items.MirrorFrame, Items.Lens),
+            new StationRecipe(Items.DecoyMagnet, Items.Screw, Items.Wire, Items.PotatoClean),
+            new StationRecipe(Items.SpaceHeater, Items.CylindersOiled, Items.Wire),
+            new StationRecipe(Items.Candleholder, Items.Plate, Items.Candle, Items.SilverCandleBase),
+        };
+
+        private static readonly StationRecipe[] DispenserRecipes =
+        {
+            new StationRecipe(Items.SyringeMedicine, Items.SyringeBody, Items.MedBottle),
+            new StationRecipe(Items.FluffyMuffMask, Items.AssembledMask, Items.Cotton),
+            new StationRecipe(Items.Mirror, Items.MirrorForm, Items.SilverBottle),
+            new StationRecipe(Items.PotatoClean, Items.PotatoDirty, Items.WaterBottle),
+            new StationRecipe(Items.TankWater, Items.Tank, Items.WaterBottle),
+            new StationRecipe(Items.CylindersOiled, Items.CylindersWelded, Items.OilBottle),
+            new StationRecipe(Items.TeaCup, Items.Cup, Items.WaterWithTeaLeaf),
+        };
+
+        private static readonly StationRecipe[] WelderRecipes =
+        {
+            new StationRecipe(Items.IronMaskBody, Items.MetalScrap, Items.MetalScrap),
+            new StationRecipe(Items.CylindersWelded, Items.Cylinder),
+            new StationRecipe(Items.Heatsink, Items.TankWater, Items.Fins),
+        };
+
+        // Called when an item arrives at a station tile.
+        // Burner/Former change the item. Assembler/Dispenser/Welder collect items in the tile slots
+        // (A, B) until a recipe is complete (2 or 3 inputs), then the arriving item becomes the result.
+        // Wrong combination -> Kaka. Nothing arriving -> nothing happens (no output).
+        // Returns false if the item was consumed (removed from ItemList).
+        private bool ChangeItemType(int x, int y, int i)
+        {
+            CraftItem item = ItemList[i];
+            Items result;
+
+            switch (board.tiles[x, y].stationType)
+            {
+                case StationType.Burner:
+                    result = BurnItem(item);
                     break;
 
-                case Items.MetalScrapHot:
-                    switch(stationType)
-                    {
-                        default:
-                            break;
-                    }
+                case StationType.Former:
+                    result = FormItem(item);
                     break;
 
-                case Items.Plastic:
-                    switch (stationType)
+                case StationType.Assembler:
+                case StationType.Dispenser:
+                case StationType.Welder:
+                    if (!TryCraft(x, y, item.itemType, out result))
                     {
-                        case StationType.Burner:
-                            ItemList[i].itemType = Items.LiquidPlastic;
-                            break;
-                        default:
-                            return;
-                    }
-                    break;
-
-                case Items.LiquidPlastic:
-                    switch (stationType)
-                    {
-                        case StationType.Burner:
-                            break;
-                        case StationType.Assembler:
-                            if (stationSlotA == Items.None)
-                            {
-                                stationSlotA = Items.LiquidPlastic;
-                                DestroyItem(i);
-                                return;
-                            }
-                            else
-                            {
-                                stationSlotB = Items.LiquidPlastic;
-                                ItemList[i].itemType = AssembleItem(stationSlotA, stationSlotB);
-                            }
-                            break;
-                        default:
-                            return;
-                    }
-                    break;
-
-                case Items.Kaka:
-                    switch (stationType)
-                    {
-                        case StationType.Assembler:
-                        case StationType.Dispenser:
-                        case StationType.Welder:
-                            if (stationSlotA == Items.None)
-                            {
-                                stationSlotA = Items.Kaka;
-                                DestroyItem(i);
-                                return;
-                            }
-                            return;
-                        default:
-                            return;
+                        // still waiting for the other inputs: item stays in the slots
+                        AbsorbItem(i);
+                        return false;
                     }
                     break;
 
                 default:
+                    // Input, Output
+                    return true;
+            }
+
+            if (result == item.itemType)
+            {
+                return true;
+            }
+
+            item.itemType = result;
+            Destroy(item.Prefab);
+            SetItem(item, i, x, y);
+            return true;
+        }
+
+        // Returns true when the station produced an item (recipe done or wrong combination).
+        private bool TryCraft(int x, int y, Items arrived, out Items result)
+        {
+            StationType stationType = board.tiles[x, y].stationType;
+            List<Items> inputs = new List<Items>();
+            if (board.tiles[x, y].stationSlotA != Items.None) inputs.Add(board.tiles[x, y].stationSlotA);
+            if (board.tiles[x, y].stationSlotB != Items.None) inputs.Add(board.tiles[x, y].stationSlotB);
+            inputs.Add(arrived);
+
+            CraftOutcome outcome;
+            switch (stationType)
+            {
+                case StationType.Assembler:
+                    outcome = AssembleItem(inputs, out result);
+                    break;
+                case StationType.Dispenser:
+                    outcome = DispenseItem(inputs, out result);
+                    break;
+                default:
+                    outcome = WeldItem(inputs, out result);
                     break;
             }
 
-            Destroy(ItemList[i].Prefab);
+            Debug.Log($"{stationType} at X:{x} Y:{y}: [{string.Join(", ", inputs)}] -> {outcome} {(outcome == CraftOutcome.Waiting ? "" : result.ToString())}");
 
-            SetItem(ItemList[i], i, x, y);
-        }
-
-        private Items AssembleItem(Items a, Items b)
-        {
-            if (a == Items.TeaLeaf || b == Items.TeaLeaf)
+            if (outcome == CraftOutcome.Waiting)
             {
-                if (a == Items.WaterBottle || b == Items.WaterBottle)
-                {
-                    return Items.WaterWithTeaLeaf;
-                }
-            }
-            return Items.Kaka;
-        }
-
-        private Items DispenseItem(Items a, Items b)
-        {
-            if (a == Items.SyringeBody || b == Items.SyringeBody)
-            {
-                if (a == Items.MedBottle || b == Items.MedBottle)
-                {
-                    return Items.SyringeMedicine;
-                }
+                // a waiting buffer is always shorter than the longest recipe (3), so 2 slots are enough
+                board.tiles[x, y].stationSlotA = inputs[0];
+                board.tiles[x, y].stationSlotB = inputs.Count > 1 ? inputs[1] : Items.None;
+                return false;
             }
 
-
-            return Items.Kaka;
+            board.tiles[x, y].stationSlotA = Items.None;
+            board.tiles[x, y].stationSlotB = Items.None;
+            return true;
         }
 
-        private Items WeldItem(Items a, Items b)
+        private Items BurnItem(CraftItem item)
         {
+            switch (item.itemType)
+            {
+                case Items.MetalScrap:
+                case Items.CopperScrap:
+                case Items.Glass:
+                    return Items.MetalScrapHot; // the Former tells them apart by originalItemType
+                case Items.Plastic:
+                    return Items.LiquidPlastic;
+                case Items.Wax:
+                    return Items.SoftWax;
+                case Items.SilverBottle:
+                    return Items.HeatedSilver;
+                case Items.ClayCup:
+                    return Items.Cup;
+                case Items.TeaCup:
+                    return Items.TeaCupHot;
+                case Items.Candleholder:
+                    return Items.SpaceCandleholder;
 
+                // already processed by a burner: stays as it is
+                case Items.MetalScrapHot:
+                case Items.LiquidPlastic:
+                case Items.SoftWax:
+                case Items.HeatedSilver:
+                case Items.Cup:
+                case Items.TeaCupHot:
+                case Items.SpaceCandleholder:
+                case Items.Kaka:
+                    return item.itemType;
 
-            return Items.Kaka;
+                default:
+                    return Items.Kaka;
+            }
+        }
+
+        private Items FormItem(CraftItem item)
+        {
+            switch (item.itemType)
+            {
+                case Items.MetalScrapHot:
+                    switch (item.originalItemType)
+                    {
+                        case Items.CopperScrap:
+                            return Items.Wire;
+                        case Items.Glass:
+                            return Items.Lens;
+                        default:
+                            return PickFormTarget(item, Items.Screw, Items.Needle, Items.Fins,
+                                Items.Tank, Items.Cylinder, Items.MirrorFrame);
+                    }
+                case Items.LiquidPlastic:
+                    return PickFormTarget(item, Items.SyringeBody, Items.SyringePusher);
+                case Items.HeatedSilver:
+                    return PickFormTarget(item, Items.Plate, Items.SilverCandleBase);
+                case Items.SoftWax:
+                    return Items.Candle;
+                case Items.Clay:
+                    return Items.ClayCup;
+                default:
+                    return Items.Kaka;
+            }
+        }
+
+        // The attack decides what the Former makes; a missing/unsuitable target is a wrong form -> Kaka
+        private static Items PickFormTarget(CraftItem item, params Items[] allowed)
+        {
+            return Array.IndexOf(allowed, item.formTarget) >= 0 ? item.formTarget : Items.Kaka;
+        }
+
+        private CraftOutcome AssembleItem(List<Items> inputs, out Items output)
+        {
+            return ResolveRecipe(AssemblerRecipes, inputs, out output);
+        }
+
+        private CraftOutcome DispenseItem(List<Items> inputs, out Items output)
+        {
+            return ResolveRecipe(DispenserRecipes, inputs, out output);
+        }
+
+        private CraftOutcome WeldItem(List<Items> inputs, out Items output)
+        {
+            return ResolveRecipe(WelderRecipes, inputs, out output);
+        }
+
+        // Crafted: inputs match a recipe exactly.
+        // Waiting: inputs are only a part of some recipe.
+        // Failed:  inputs fit no recipe -> output is Kaka.
+        private static CraftOutcome ResolveRecipe(StationRecipe[] recipes, List<Items> inputs, out Items output)
+        {
+            output = Items.Kaka;
+            bool partial = false;
+
+            foreach (StationRecipe recipe in recipes)
+            {
+                if (inputs.Count > recipe.inputs.Length || !IsPartOf(inputs, recipe.inputs))
+                {
+                    continue;
+                }
+
+                if (inputs.Count == recipe.inputs.Length)
+                {
+                    output = recipe.output;
+                    return CraftOutcome.Crafted;
+                }
+                partial = true;
+            }
+
+            return partial ? CraftOutcome.Waiting : CraftOutcome.Failed;
+        }
+
+        // every input is used at most as many times as the recipe has it
+        private static bool IsPartOf(List<Items> inputs, Items[] recipeInputs)
+        {
+            List<Items> remaining = new List<Items>(recipeInputs);
+            foreach (Items input in inputs)
+            {
+                if (!remaining.Remove(input))
+                {
+                    return false;
+                }
+            }
+            return true;
         }
     }
 }
