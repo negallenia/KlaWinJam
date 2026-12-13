@@ -232,6 +232,21 @@ namespace KluJam.Core
                     HandleGameTick();
                 }
 
+                // too slow on game tick
+                if (ItemList.Count > 0)
+                {
+                    for (int i = 0; i < ItemList.Count; i++)
+                    {
+                        
+                        if (ItemList[i].Prefab != null &&
+                            ItemList[i].Prefab.activeSelf)
+                        {
+                            Debug.Log($"ItemList : {ItemList.Count} i: {i}");
+                            DoItemMove(i);
+                        }
+                    }
+                }
+
                 TimeChanged?.Invoke();
                 //if (State == GameState.Dispatching) board.TickCargo(dt);
                 if (Clock.Done) SetState(GameState.Failed);
@@ -267,16 +282,19 @@ namespace KluJam.Core
             }
 
             /* move craft items if any */
+            /*
             if (ItemList.Count > 0)
             {
                 for (int i = 0; i < ItemList.Count; i++)
                 {
-                    if (ItemList[i].Prefab.activeSelf)
+                    if (ItemList[i].Prefab != null &&
+                        ItemList[i].Prefab.activeSelf)
                     {
                         DoItemMove(i);
                     }
                 }
             }
+            */
 
             /* attack trigger */
             if (currentAttack == EnemyAttack.None)
@@ -475,13 +493,49 @@ namespace KluJam.Core
                         originalItemType = Items.MetalScrap,
                         itemType = Items.MetalScrap,
                     });
+                    ItemList.Add(new CraftItem()
+                    {
+                        originalItemType = Items.Plastic,
+                        itemType = Items.Plastic,
+                    });
+                    ItemList.Add(new CraftItem()
+                    {
+                        originalItemType = Items.Plastic,
+                        itemType = Items.Plastic,
+                    });
+                    ItemList.Add(new CraftItem()
+                    {
+                        originalItemType = Items.MedBottle,
+                        itemType = Items.MedBottle,
+                    });
                     break;
+                case EnemyAttack.Tentacle
+                    ItemList.Add(new CraftItem()
+                    {
+                        originalItemType = Items.Clay,
+                        itemType = Items.Clay,
+                    });
+                    ItemList.Add(new CraftItem()
+                    {
+                        originalItemType = Items.TeaLeaf,
+                        itemType = Items.TeaLeaf,
+                    });
+                    ItemList.Add(new CraftItem()
+                    {
+                        originalItemType = Items.Water,
+                        itemType = Items.Plastic,
+                    });
+                    break;
+
             }
+
+            ItemList[i] = SetItem(ItemList[0], 0, inputX, inputY);
+
             if (ItemList.Count > 0)
             {
                 for (int i = 0; i < ItemList.Count; i++)
                 {
-                    ItemList[i] = SetItem(ItemList[i], i, inputX, inputY);
+                    
                 }
             }
         }
@@ -491,6 +545,7 @@ namespace KluJam.Core
             item.currentTileX = x;
             item.currentTileY = y;
             item.itemNumber = i;
+            Debug.Log($"Type: {item.itemType}");
             item.Prefab = UnityEngine.Object.Instantiate(ItemPrefabs[(int)item.itemType], Grid);
             RectTransform rect = item.Prefab.GetComponent<RectTransform>();
             rect.anchorMin = new Vector2(0, 1);
@@ -508,17 +563,20 @@ namespace KluJam.Core
         {
             Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
 
+
             ItemList.Add(new CraftItem()
             {
                 currentTileX = inputX,
                 currentTileY = inputY,
-                itemType = ItemList[i].originalItemType
+                itemType = ItemList[i].originalItemType,
+                originalItemType = ItemList[i].originalItemType
             });
 
             Destroy(ItemList[i].Prefab);
             ItemList.RemoveAt(i);
 
             int lastItem = ItemList.Count - 1;
+            Debug.Log("OnDestroy this?");
             ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
             return;
         }
@@ -529,30 +587,6 @@ namespace KluJam.Core
             {
                 return;
             }
-
-            // recreate item if tile is empty
-            if (ItemList[i].currentTileX < 0 || ItemList[i].currentTileY < 0 ||
-                ItemList[i].currentTileX > Columns || ItemList[i].currentTileY > Rows ||
-                !board.tiles[ItemList[i].currentTileX, ItemList[i].currentTileY].occupied)
-            {
-                DestroyItem(i);
-                /*Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
-
-                ItemList.Add(new CraftItem()
-                {
-                    currentTileX = inputX,
-                    currentTileY = inputY,
-                    itemType = ItemList[i].originalItemType
-                });
-
-                Destroy(ItemList[i].Prefab);
-                ItemList.RemoveAt(i);
-
-                int lastItem = ItemList.Count - 1;
-                ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
-                return;*/
-            }
-
 
             // get direction
             int movingToX = ItemList[i].currentTileX;
@@ -591,8 +625,20 @@ namespace KluJam.Core
             // if distance more then half -> change current tile
             if (Vector2.Distance(rect.anchoredPosition, movingToVector) < 0.5f)
             {
+                if (movingToX < 0 || movingToY < 0 ||
+                    movingToX > Columns || movingToY > Rows ||
+                    !board.tiles[movingToX, movingToY].occupied)
+                {
+                    Debug.Log("Destroy on out of bound");
+                    DestroyItem(i);
+                    return;
+                }
+
                 ItemList[i].currentTileX = movingToX;
                 ItemList[i].currentTileY = movingToY;
+
+                // recreate item if tile is empty
+                
 
                 // change item if crafting station
                 if (board.tiles[movingToX, movingToY].occupied &&
@@ -710,7 +756,7 @@ namespace KluJam.Core
             }
 
             Destroy(ItemList[i].Prefab);
-
+            Debug.Log("Trying this?");
             SetItem(ItemList[i], i, x, y);
         }
 

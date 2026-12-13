@@ -10387,7 +10387,7 @@ MonoBehaviour:
   - {fileID: 6869936232386373770, guid: 4b6e83743088e6a4dbc8cfce9f4a2662, type: 3}
   - {fileID: 6869936232386373770, guid: e5f95976f32c74d40a08f4cb05c6e64b, type: 3}
   - {fileID: 6869936232386373770, guid: ead7fcbd794576b41a1285189aa599fc, type: 3}
-  ItemSpeed: 20
+  ItemSpeed: 0.3
   StationPrefabs:
   - {fileID: 0}
   - {fileID: 3118500188451128590, guid: 82d08722fac5f094785c3ea12073140a, type: 3}
