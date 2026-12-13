@@ -804,7 +804,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '[INTRO TITLE]'
+  m_text: HOW TO PLAY
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 1bdff2fb090929c4d899ead0b6708bf9, type: 2}
   m_sharedMaterial: {fileID: -418607414749225753, guid: 1bdff2fb090929c4d899ead0b6708bf9, type: 2}
@@ -7042,10 +7042,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '[Intro text]
+  m_text: 'The alien is singing your ship apart! Build the countermeasure before it catches you.
 
+    
 
-    Click tracks to rotate them. Link IN to the fabricator through the recipe stations in the order shown, then press DISPATCH. Craft a countermeasure for each act to charge the warp drive.'
+    Lay conveyor belts by clicking on an empty space on the left panel through the stations in the right recipe order!'
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: b4b86bc56efc1e545ad8d0580256bb9c, type: 2}
   m_sharedMaterial: {fileID: -5849157204082478899, guid: b4b86bc56efc1e545ad8d0580256bb9c, type: 2}
