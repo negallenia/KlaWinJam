@@ -10887,7 +10887,7 @@ MonoBehaviour:
   seconds: 0
   pseudoSeconds: 0
   TimerText: {fileID: 2071519132}
-  enemyStep: 0
+  enemyStep: 5
   attackDelay: 0
   projectileSpeed: 1
   Rows: 7
