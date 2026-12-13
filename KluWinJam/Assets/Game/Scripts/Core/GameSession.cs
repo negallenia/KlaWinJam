@@ -489,7 +489,7 @@ namespace KluJam.Core
         /* Attack stuff */
         private EnemyAttack GetRandomAttack()
         {
-            return (EnemyAttack)UnityEngine.Random.Range(1, 1);
+            //return (EnemyAttack)UnityEngine.Random.Range(1, 1);
             return (EnemyAttack)UnityEngine.Random.Range(1, System.Enum.GetValues(typeof(EnemyAttack)).Length);
         }
 
@@ -693,8 +693,9 @@ namespace KluJam.Core
                     }
                 }
 
+                Debug.Log($"Moving to X: {movingToX} Y: {movingToY} Columns: {Columns} Rows: {Rows}");
                 if (movingToX < 0 || movingToY < 0 ||
-                    movingToX > Columns || movingToY > Rows ||
+                    movingToX >= Columns || movingToY >= Rows ||
                     !board.tiles[movingToX, movingToY].occupied)
                 {
                     Debug.Log("Destroy on out of bound");
@@ -858,8 +859,12 @@ namespace KluJam.Core
                         case StationType.Former:
                             switch (currentAttack)
                             {
+                                // public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Fire, EnergyDrain }
                                 case EnemyAttack.Poison:
                                     ActiveItemList[i].itemType = FormNext(x, y, Items.Needle);
+                                    break;
+                                case EnemyAttack.Tentacle:
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.TeaCupHot);
                                     break;
                                 case EnemyAttack.Lazer:
                                     ActiveItemList[i].itemType = FormNext(x, y, Items.Screw, Items.MirrorFrame, Items.Lens);
@@ -867,10 +872,13 @@ namespace KluJam.Core
                                 case EnemyAttack.Singing:
                                     ActiveItemList[i].itemType = FormNext(x, y, Items.Screw);
                                     break;
+                                case EnemyAttack.Swarm:
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.SpaceCandleholder);
+                                    break;
                                 case EnemyAttack.Freeze:
                                     ActiveItemList[i].itemType = FormNext(x, y, Items.Cylinder, Items.Wire);
                                     break;
-                                case EnemyAttack.Hit:
+                                case EnemyAttack.Fire:
                                     ActiveItemList[i].itemType = FormNext(x, y, Items.Tank, Items.Fins);
                                     break;
                                 case EnemyAttack.EnergyDrain:

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a8a0ff6cb51ab0448b47a27ec0a74d2b
+guid: 2e065922ef3342d479c33d26802c84e4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7593562568414146319
-    second: ship-2_0
+      213: 7504684708689455305
+    second: title_no_bg-export_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -111,17 +111,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ship-2_0
+      name: title_no_bg-export_0
       rect:
         serializedVersion: 2
-        x: 9
-        y: 7
-        width: 66
-        height: 64
+        x: 98
+        y: 29
+        width: 533
+        height: 185
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1f0d8f1931f3e9690800000000000000
-      internalID: -7593562568414146319
+      spriteID: 9c8adb42bfef52860800000000000000
+      internalID: 7504684708689455305
       vertices: []
       indices: 
       edges: []
@@ -150,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ship-2_0: -7593562568414146319
+      title_no_bg-export_0: 7504684708689455305
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
