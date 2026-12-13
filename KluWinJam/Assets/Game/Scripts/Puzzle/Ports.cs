@@ -2,16 +2,16 @@ using System;
 
 namespace KluJam.Puzzle
 {
-    public enum Direction { North, East, South, West }
+    public enum Direction_i { North, East, South, West }
 
     [Flags]
     public enum PortMask { None = 0, North = 1, East = 2, South = 4, West = 8 }
 
     public static class Ports
     {
-        public static Direction Opposite(this Direction d) => (Direction)(((int)d + 2) % 4);
-        public static PortMask Mask(this Direction d) => (PortMask)(1 << (int)d);
-        public static bool Has(this PortMask m, Direction d) => (m & d.Mask()) != 0;
+        public static Direction_i Opposite(this Direction_i d) => (Direction_i)(((int)d + 2) % 4);
+        public static PortMask Mask(this Direction_i d) => (PortMask)(1 << (int)d);
+        public static bool Has(this PortMask m, Direction_i d) => (m & d.Mask()) != 0;
         public static bool IsStraight(this PortMask m) => m == (PortMask.North | PortMask.South) || m == (PortMask.East | PortMask.West);
 
         // clockwise quarter turns

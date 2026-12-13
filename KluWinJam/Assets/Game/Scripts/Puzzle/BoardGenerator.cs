@@ -9,6 +9,7 @@ namespace KluJam.Puzzle
     {
         public static Board Generate(PhaseDefinition phase, int seed)
         {
+            /*
             var rng = new Random(seed);
             var b = new Board(phase.columns, phase.rows);
 
@@ -38,7 +39,7 @@ namespace KluJam.Puzzle
                 while (b[c].type == TileType.Station && ++tries < 200);
 
                 var t = b[c];
-                t.type = TileType.Station;
+                //t.type = TileType.Station;
                 t.material = m;
                 t.ports = RandomPipe(rng);
                 t.rotatable = true;
@@ -48,9 +49,11 @@ namespace KluJam.Puzzle
                 if (b.tiles[i].rotatable) b.rotation[i] = rng.Next(4);
             b.SaveStart();
             return b;
+            */
+            return null;
         }
 
-        static void Set(TileData t, TileType type, PortMask ports)
+        static void Set(TileData_i t, TileType_i type, PortMask ports)
         {
             t.type = type;
             t.ports = ports;

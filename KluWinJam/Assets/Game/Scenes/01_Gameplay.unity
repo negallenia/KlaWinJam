@@ -6521,6 +6521,7 @@ GameObject:
   - component: {fileID: 610281047}
   - component: {fileID: 610281046}
   - component: {fileID: 610281045}
+  - component: {fileID: 610281048}
   m_Layer: 5
   m_Name: GridViewport
   m_TagString: Untagged
@@ -6582,7 +6583,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 0
+  m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -6606,6 +6607,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 610281043}
   m_CullTransparentMesh: 1
+--- !u!114 &610281048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 610281043}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b218ce21ad7987439eb49b763b316bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: KluJam.Runtime::KluJam.GridClickScript
+  gameSession: {fileID: 897276107}
 --- !u!1 &614457639
 GameObject:
   m_ObjectHideFlags: 0
@@ -10310,13 +10324,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: KluJam.Runtime::KluJam.Core.GameSession
   content: {fileID: 11400000, guid: 42f47da7bcc989c49b7254adaa4e6258, type: 2}
-  board: {fileID: 936070572}
   menuScene: 00_MainMenu
   debugSeed: 0
   chargeStep: 0
   enemyStep: 0
   attackDelay: 0
   projectileSpeed: 1
+  Rows: 7
+  Columns: 10
+  TileSize: 100
+  Grid: {fileID: 610281044}
+  StationPrefabs:
+  - {fileID: 0}
+  - {fileID: 3118500188451128590, guid: 82d08722fac5f094785c3ea12073140a, type: 3}
+  - {fileID: 3118500188451128590, guid: 39d5cb1bbc06e294cacaf390dcc0d5ae, type: 3}
+  - {fileID: 3118500188451128590, guid: e00a0c572cbfa744885e2f823fbd5c80, type: 3}
+  - {fileID: 3118500188451128590, guid: 40e698c5d17992247a0aa42309ad38e7, type: 3}
+  - {fileID: 3118500188451128590, guid: 85455890f20436e478a001c581df9c26, type: 3}
+  - {fileID: 3118500188451128590, guid: ddac30e1184fe2e4daf08b97012cd25f, type: 3}
+  - {fileID: 3118500188451128590, guid: 45beb5f852a29f64d984baf8deb3d22a, type: 3}
+  ConveyorPrefab: {fileID: 3118500188451128590, guid: 694a8174cac0eea4695417ab84d9b688, type: 3}
 --- !u!4 &897276108
 Transform:
   m_ObjectHideFlags: 0
@@ -12454,7 +12481,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 0
+  m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -20868,7 +20895,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 0
 --- !u!114 &1968753426
 MonoBehaviour:
   m_ObjectHideFlags: 0

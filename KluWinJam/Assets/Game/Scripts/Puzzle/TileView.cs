@@ -8,6 +8,7 @@ namespace KluJam.Puzzle
 {
     public class TileView : MonoBehaviour
     {
+        /*
         public Button button;
         public Image background, pipe, icon, highlight, hub;
         public Image barNorth, barEast, barSouth, barWest;
@@ -131,18 +132,22 @@ namespace KluJam.Puzzle
 
         Color IconColor()
         {
+            
             if (data.type == TileType.Source) return UI.PlaceholderPalette.Amber;
             if (data.type == TileType.Fabricator) return UI.PlaceholderPalette.Ember;
             var m = content.FindMaterial(data.material);
             return m != null ? m.color : Color.white;
+            
         }
 
         string Label()
         {
+            
             if (data.type == TileType.Source) return "IN";
             if (data.type == TileType.Fabricator) return "FAB";
             var m = content.FindMaterial(data.material);
             return m != null && !string.IsNullOrEmpty(m.shortLabel) ? m.shortLabel : data.material.ToString().Substring(0, 3).ToUpper();
+            
         }
 
         static int TurnsFromNorth(PortMask p)
@@ -153,5 +158,6 @@ namespace KluJam.Puzzle
             if (p == (PortMask.South | PortMask.West)) return 2;
             return 3;
         }
+        */
     }
 }

@@ -38,7 +38,7 @@ namespace KluJam.Puzzle
             for (int x = 0; x < board.columns; x++)
             {
                 var t = Instantiate(tilePrefab, gridContent);
-                t.Bind(board, new GridCoord(x, y), gc, c => TileClicked?.Invoke(c));
+                //t.Bind(board, new GridCoord(x, y), gc, c => TileClicked?.Invoke(c));
                 tiles.Add(t);
             }
 
@@ -47,20 +47,40 @@ namespace KluJam.Puzzle
             Layout();
         }
 
-        public TileView TileAt(GridCoord c) => Board != null && Board.Contains(c) ? tiles[Board.Index(c)] : null;
-        public void Refresh(GridCoord c) => TileAt(c).Refresh();
+        public void GenerateBoard(int rows, int columns, int seed)
+        {
+            /*
+            var rng = new Random(seed);
+            var board = new Board(columns, rows);
+
+            foreach (var tile in board.tiles)
+            {
+                double r = rng.NextDouble();
+                if (r < phase.blockedChance) t.type = TileType.Blocked;
+                else if (r < phase.blockedChance + phase.pipeChance)
+                {
+                    t.type = TileType.Pipe;
+                    t.ports = RandomPipe(rng);
+                    t.rotatable = true;
+                }
+            }
+            */
+        }
+
+        //public TileView TileAt(GridCoord c) => Board != null && Board.Contains(c) ? tiles[Board.Index(c)] : null;
+        //public void Refresh(GridCoord c) => TileAt(c).Refresh();
 
         public void RefreshAll()
         {
-            foreach (var t in tiles) t.Refresh();
+            //foreach (var t in tiles) t.Refresh();
         }
 
         public void SetInteractable(bool on)
         {
-            foreach (var t in tiles) t.button.interactable = on && t.Rotatable;
+            //foreach (var t in tiles) t.button.interactable = on && t.Rotatable;
         }
 
-        public void SetLit(bool on) => TileAt(Board.fabricator).SetLit(on);
+        //public void SetLit(bool on) => TileAt(Board.fabricator).SetLit(on);
 
         // Moves the cargo along a path (one tile after another). GameSession drives it via TickCargo so pause works.
         // For Evgeniy: build the path when tracing the route and pass it in here.
@@ -90,9 +110,12 @@ namespace KluJam.Puzzle
 
         Vector2 Center(GridCoord c)
         {
+            /*
             var rt = TileAt(c).Rect;
             Vector2 local = cargoLayer.InverseTransformPoint(rt.TransformPoint(rt.rect.center));
             return local - cargoLayer.rect.center;
+            */
+            return new Vector2(0,0);
         }
 
         void LateUpdate()
@@ -125,8 +148,12 @@ namespace KluJam.Puzzle
             grid.spacing = new Vector2(look.gap, look.gap);
             gridContent.sizeDelta = new Vector2(cols * cell + (cols - 1) * look.gap, rows * cell + (rows - 1) * look.gap);
             cargo.sizeDelta = Vector2.one * Mathf.Round(cell * 0.5f);
-            foreach (var t in tiles) t.SetCellSize(cell);
+            //foreach (var t in tiles) t.SetCellSize(cell);
             LayoutRebuilder.ForceRebuildLayoutImmediate(gridContent);
+        }
+
+        private void ResetBoard()
+        { 
         }
     }
 }

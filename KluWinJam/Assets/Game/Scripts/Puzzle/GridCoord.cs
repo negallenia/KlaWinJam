@@ -14,8 +14,9 @@ namespace KluJam.Puzzle
             this.y = y;
         }
 
-        public GridCoord Step(Direction d)
-        {
+        //public GridCoord Step(Direction d)
+        //{
+            /*
             switch (d)
             {
                 case Direction.North: return new GridCoord(x, y - 1);
@@ -23,7 +24,9 @@ namespace KluJam.Puzzle
                 case Direction.South: return new GridCoord(x, y + 1);
                 default: return new GridCoord(x - 1, y);
             }
-        }
+            */
+        //    return new GridCoord(1,1);
+        //}
 
         public bool Equals(GridCoord o) => x == o.x && y == o.y;
         public override bool Equals(object obj) => obj is GridCoord o && Equals(o);

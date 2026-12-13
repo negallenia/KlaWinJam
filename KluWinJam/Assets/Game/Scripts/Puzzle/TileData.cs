@@ -2,11 +2,11 @@ using KluJam.Crafting;
 
 namespace KluJam.Puzzle
 {
-    public enum TileType { Empty, Blocked, Pipe, Station, Source, Fabricator }
+    public enum TileType_i { Empty, Blocked, Pipe, Station, Source, Fabricator }
 
-    public class TileData
+    public class TileData_i
     {
-        public TileType type;
+        public TileType_i type;
         public PortMask ports; // before rotation
         public MaterialId material;
         public bool rotatable;

@@ -12,17 +12,18 @@ namespace KluJam.Core
     public enum GameState { Intro, Planning, Dispatching, PhaseTransition, WarpReady, Paused, Failed, Success }
     // dont forget to add visual attacks on enemy/player if adding more attacks
     public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Hit, EnergyDrain }
+    public enum StationType { None, Assembler, Burner, Dispenser, Former, Input, Output, Welder }
+    public enum Direction { Up, Right, Down, Left }
 
     public class GameSession : MonoBehaviour
     {
         public GameContent content;
-        public BoardController board;
+        //public BoardController board;
         public string menuScene = "00_MainMenu";
         public int debugSeed;
 
         public GameState State { get; private set; }
         public RunClock Clock { get; private set; }
-        public int Seed { get; private set; }
         public int PhaseIndex { get; private set; }
         public int CompletedPhases { get; private set; }
         public PhaseDefinition Phase => content.phases[PhaseIndex];
@@ -53,17 +54,88 @@ namespace KluJam.Core
         private int attackDelayCounter;
         private EnemyAttack currentAttack;
 
+        /* Board stuff */
+        public int Rows;
+        public int Columns;
+        public int TileSize;
+        public RectTransform Grid;
+        private Board board;
+
+        public GameObject[] StationPrefabs;
+        public GameObject ConveyorPrefab;
+
 
         GameState beforePause;
         float transitionLeft;
 
-        void Awake() => board.TileClicked += RequestRotation;
+        //void Awake() => board.TileClicked += RequestRotation;
 
         void Start()
         {
-            StartRun(debugSeed != 0 ? debugSeed : UnityEngine.Random.Range(1, int.MaxValue));
+            Clock = new RunClock(content.timing.totalSeconds, content.timing.tickSeconds);
+
+            currentCharge = 0;
+            stepCharge = 0;
+
+            board = new Board(Rows, Columns);
+            CreateBoardObjects(board);
+
             attackDelay = 5;
             attackDelayCounter = attackDelay;
+
+
+            WarpProgress?.Invoke(0, content.phases.Count);
+            TimeChanged?.Invoke();
+            SetState(GameState.Intro);
+
+            
+        }
+
+        /* Creates stantions only */
+        void CreateBoardObjects(Board board)
+        {
+            Debug.Log($"{board}");
+            for (int x = 0; x < board.columns; x++)
+            {
+                for (int y = 0; y < board.rows; y++)
+                {
+                    if (board.tiles[x, y].occupied)
+                    {
+                        int stationType = (int)board.tiles[x, y].stationType;
+                        Debug.Log($"{this}");
+                        board.tiles[x, y].stationObject = UnityEngine.Object.Instantiate(StationPrefabs[stationType], Grid);
+                        Debug.Log($"{ board.tiles[x, y].stationObject}");
+                        board.tiles[x, y].stationObject.GetComponent<PrefabChangeScript>().Initialize(this);
+
+                        RectTransform rect = board.tiles[x, y].stationObject.GetComponent<RectTransform>();
+                        rect.anchorMin = new Vector2(0, 1);
+                        rect.anchorMax = new Vector2(0, 1);
+                        rect.pivot = new Vector2(0.5f, 0.5f);
+                        rect.anchoredPosition = new Vector2(50 + x * TileSize, -50 - y * TileSize);
+
+                        RectTransform childRect = rect.Find("Direction").GetComponent<RectTransform>();
+                        childRect.GetComponent<PrefabChangeScript>().Initialize(this);
+
+                        switch (board.tiles[x,y].outputDirection)
+                        {
+                            case Direction.Down:
+                                childRect.transform.Rotate(0, 0, 90);
+                                break;
+                            case Direction.Left:
+                                childRect.transform.Rotate(0, 0, 180);
+                                break;
+                            case Direction.Right:
+                                // do nothing
+                                break;
+                            case Direction.Up:
+                                childRect.transform.Rotate(0, 0, -90);
+                                break;
+                            default:
+                                break;
+                        }
+                    }
+                }
+            }
         }
 
         void Update()
@@ -80,7 +152,7 @@ namespace KluJam.Core
                     HandleGameTick();
                 }
                 TimeChanged?.Invoke();
-                if (State == GameState.Dispatching) board.TickCargo(dt);
+                //if (State == GameState.Dispatching) board.TickCargo(dt);
                 if (Clock.Done) SetState(GameState.Failed);
             }
             else if (State == GameState.PhaseTransition)
@@ -89,7 +161,7 @@ namespace KluJam.Core
                 if (transitionLeft <= 0)
                 {
                     PhaseIndex++;
-                    LoadPhase();
+                    //LoadPhase();
                     SetState(GameState.Planning);
                 }
             }
@@ -97,18 +169,8 @@ namespace KluJam.Core
 
         public void StartRun(int seed)
         {
-            Seed = seed;
-            Clock = new RunClock(content.timing.totalSeconds, content.timing.tickSeconds);
-            PhaseIndex = 0;
-            CompletedPhases = 0;
-
-            currentCharge = 0;
-            stepCharge = 0;
-
-            LoadPhase();
-            WarpProgress?.Invoke(0, content.phases.Count);
-            TimeChanged?.Invoke();
-            SetState(GameState.Intro);
+            
+            
         }
 
         private void HandleGameTick()
@@ -142,13 +204,6 @@ namespace KluJam.Core
             }
         }
 
-        void LoadPhase()
-        {
-            var p = Phase;
-            board.Show(BoardGenerator.Generate(p, p.seed != 0 ? p.seed : Seed + PhaseIndex * 7919), content);
-            PhaseStarted?.Invoke(PhaseIndex, p);
-        }
-
         public void Continue()
         {
             if (State == GameState.Intro) SetState(GameState.Planning);
@@ -156,9 +211,11 @@ namespace KluJam.Core
 
         public void RequestRotation(GridCoord c)
         {
+            /*
             if (State != GameState.Planning || !board.Board.Rotate(c)) return;
             board.Refresh(c);
             TileRotated?.Invoke(c);
+            */
         }
 
         public void RequestDispatch()
@@ -180,7 +237,7 @@ namespace KluJam.Core
         public void CompletePhase()
         {
             CompletedPhases++;
-            board.SetLit(true);
+            //board.SetLit(true);
             WarpProgress?.Invoke(CompletedPhases, content.phases.Count);
             if (CompletedPhases >= content.phases.Count)
             {
@@ -193,10 +250,12 @@ namespace KluJam.Core
 
         public void ResetBoard()
         {
+            /*
             if (State != GameState.Planning) return;
             board.Board.ResetRotations();
             board.RefreshAll();
             BoardReset?.Invoke();
+            */
         }
 
         public void TogglePause()
@@ -222,14 +281,14 @@ namespace KluJam.Core
             if (State == GameState.WarpReady) SetState(GameState.Success);
         }
 
-        public void RetrySameSeed() => StartRun(Seed);
+        public void RetrySameSeed() => StartRun(0/*Seed*/);
         public void NewRun() => StartRun(UnityEngine.Random.Range(1, int.MaxValue));
         public void GoToMenu() => SceneManager.LoadScene(menuScene);
 
         void SetState(GameState s)
         {
             State = s;
-            board.SetInteractable(s == GameState.Planning);
+            //board.SetInteractable(s == GameState.Planning);
             StateChanged?.Invoke(s);
         }
 
@@ -250,6 +309,69 @@ namespace KluJam.Core
         {
             currentAttack = EnemyAttack.None;
             AttackTriggered?.Invoke(currentAttack);
+        }
+
+        /* Grid click */
+        public void HandleGridClick(Vector2 localPoint, bool isRightClick)
+        {
+            int tileX = (int)(localPoint.x / TileSize);
+            int tileY = -(int)(localPoint.y / TileSize);
+
+            Debug.Log($"Click X:{tileX} Y:{tileY}");
+
+            if (board.tiles[tileX, tileY].occupied)
+            {
+                RectTransform rect = new RectTransform();
+                if (board.tiles[tileX, tileY].stationType == StationType.None)
+                {
+                    // Conveyour
+                    rect = board.tiles[tileX, tileY].stationObject.GetComponent<RectTransform>();
+                }
+                else
+                {
+                    // do not rotate output
+                    if (board.tiles[tileX, tileY].stationType == StationType.Output)
+                    {
+                        return;
+                    }
+                    rect = board.tiles[tileX, tileY].stationObject.GetComponent<RectTransform>().
+                    Find("Direction").GetComponent<RectTransform>();
+                }
+
+                if (isRightClick)
+                {
+                    rect.transform.Rotate(0, 0, -90);
+                    board.tiles[tileX, tileY].outputDirection += 1;
+                }
+                else
+                {
+                    rect.transform.Rotate(0, 0, 90);
+                    board.tiles[tileX, tileY].outputDirection -= 1;
+                }
+
+                if (board.tiles[tileX, tileY].outputDirection < Direction.Up)
+                {
+                    board.tiles[tileX, tileY].outputDirection = Direction.Left;
+                }
+                if (board.tiles[tileX, tileY].outputDirection > Direction.Left)
+                {
+                    board.tiles[tileX, tileY].outputDirection = Direction.Up;
+                }
+                Debug.Log($"Direction: {board.tiles[tileX, tileY].outputDirection}");
+            }
+            else
+            {
+                board.tiles[tileX, tileY].occupied = true;
+                board.tiles[tileX, tileY].stationType = StationType.None;
+                board.tiles[tileX, tileY].outputDirection = Direction.Right;
+                board.tiles[tileX, tileY].stationObject = UnityEngine.Object.Instantiate(ConveyorPrefab, Grid);
+                board.tiles[tileX, tileY].stationObject.GetComponent<PrefabChangeScript>().Initialize(this);
+                RectTransform rect = board.tiles[tileX, tileY].stationObject.GetComponent<RectTransform>();
+                rect.anchorMin = new Vector2(0, 1);
+                rect.anchorMax = new Vector2(0, 1);
+                rect.pivot = new Vector2(0.5f, 0.5f);
+                rect.anchoredPosition = new Vector2(50 + tileX * TileSize, -50 - tileY * TileSize);
+            }
         }
     }
 }
