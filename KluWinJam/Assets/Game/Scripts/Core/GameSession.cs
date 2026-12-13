@@ -31,7 +31,6 @@ namespace KluJam.Core
         Glass,
         HeatedSilver,
         HoneyComb,
-        HotTea,
         IronMaskBody,
         Kaka,
         Leater,
@@ -642,6 +641,7 @@ namespace KluJam.Core
                         default:
                             break;
                     }
+                    break;
 
                 case Items.Plastic:
                     switch (stationType)
@@ -708,7 +708,7 @@ namespace KluJam.Core
         {
             if (a == Items.TeaLeaf || b == Items.TeaLeaf)
             {
-                if (a == Items.WaterBottle || Items.WaterBottle)
+                if (a == Items.WaterBottle || b == Items.WaterBottle)
                 {
                     return Items.WaterWithTeaLeaf;
                 }
