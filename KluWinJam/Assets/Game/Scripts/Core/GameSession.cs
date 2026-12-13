@@ -624,13 +624,12 @@ namespace KluJam.Core
             item.Prefab.SetActive(false);
 
             item.Prefab.SetActive(true);
-            canSpawn = false;
             return item;
         }
 
         private void DestroyItem(int i)
         {
-            Debug.Log($"Trying remove item {ActiveItemList[i].itemNumber}");
+            Debug.Log($"Trying remove item {ActiveItemList[i].itemNumber} Type: {ActiveItemList[i].originalItemType}");
 
             Items itemToCreate = ActiveItemList[i].originalItemType;
 
@@ -638,6 +637,7 @@ namespace KluJam.Core
             ActiveItemList.RemoveAt(i);
 
             ItemsToSpawn.Add(itemToCreate);
+            Debug.Log($"Items to create : {ItemsToSpawn.Count}");
             return;
         }
 
@@ -1060,9 +1060,11 @@ namespace KluJam.Core
                     return;
             }
 
+            //Items itemType = ActiveItemList[i].itemType;
             Destroy(ActiveItemList[i].Prefab);
-
-            SetItem(ActiveItemList[i], i, x, y);
+            //item.Prefab = UnityEngine.Object.Instantiate(ItemPrefabs[(int)item.itemType], Grid);
+            //ActiveItemList[i].originalItemType = itemType;
+            ActiveItemList[i] = SetItem(ActiveItemList[i], i, x, y);
         }
 
         private Items FormNext(int x, int y, params Items[] parts)
