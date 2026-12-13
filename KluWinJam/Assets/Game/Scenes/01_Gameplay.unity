@@ -20811,7 +20811,7 @@ MonoBehaviour:
   session: {fileID: 897276107}
   musicSource: {fileID: 1820722351}
   sfxSource: {fileID: 1820722350}
-  music: {fileID: 0}
+  music: {fileID: 8300000, guid: ad814ac527612b044a473ee97ae5f3b3, type: 3}
   tick: {fileID: 0}
   rotate: {fileID: 0}
   collect: {fileID: 0}
