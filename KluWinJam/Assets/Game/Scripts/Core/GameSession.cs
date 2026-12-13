@@ -693,8 +693,9 @@ namespace KluJam.Core
                     }
                 }
 
+                Debug.Log($"Moving to X: {movingToX} Y: {movingToY} Columns: {Columns} Rows: {Rows}");
                 if (movingToX < 0 || movingToY < 0 ||
-                    movingToX > Columns || movingToY > Rows ||
+                    movingToX >= Columns || movingToY >= Rows ||
                     !board.tiles[movingToX, movingToY].occupied)
                 {
                     Debug.Log("Destroy on out of bound");
