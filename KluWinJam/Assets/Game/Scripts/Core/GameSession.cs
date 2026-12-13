@@ -12,7 +12,7 @@ namespace KluJam.Core
 {
     public enum GameState { Intro, Planning, Dispatching, PhaseTransition, WarpReady, Paused, Failed, Success }
     // dont forget to add visual attacks on enemy/player if adding more attacks
-    public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Hit, EnergyDrain }
+    public enum EnemyAttack { None, Poison, Tentacle, Lazer, Singing, Swarm, Freeze, Fire, EnergyDrain }
     public enum StationType { None, Assembler, Burner, Dispenser, Former, Input, Output, Welder }
     public enum Direction { Up, Right, Down, Left }
     public enum Items
@@ -537,22 +537,51 @@ namespace KluJam.Core
                     });*/
                     break;
                 case EnemyAttack.Tentacle:
-                    ActiveItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.Clay,
-                        itemType = Items.Clay,
-                    });
-                    ActiveItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.TeaLeaf,
-                        itemType = Items.TeaLeaf,
-                    });
-                    ActiveItemList.Add(new CraftItem()
-                    {
-                        originalItemType = Items.WaterBottle,
-                        itemType = Items.Plastic,
-                    });
+                    ItemsToSpawn.Add(Items.Clay);
+                    ItemsToSpawn.Add(Items.TeaLeaf);
+                    ItemsToSpawn.Add(Items.WaterBottle);
                     break;
+
+                case EnemyAttack.Singing:
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.Leather);
+                    ItemsToSpawn.Add(Items.Cotton);
+                    break;
+
+                case EnemyAttack.Lazer:
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.Glass);
+                    ItemsToSpawn.Add(Items.SilverBottle);
+                    break;
+
+                case EnemyAttack.Freeze:
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.OilBottle);
+                    ItemsToSpawn.Add(Items.CopperScrap);
+                    break;
+
+                case EnemyAttack.Fire:
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.WaterBottle);
+                    break;
+
+                case EnemyAttack.Swarm:
+                    ItemsToSpawn.Add(Items.SilverBottle);
+                    ItemsToSpawn.Add(Items.SilverBottle);
+                    ItemsToSpawn.Add(Items.Wax);
+                    break;
+
+                case EnemyAttack.EnergyDrain:
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.PotatoDirty);
+                    ItemsToSpawn.Add(Items.CopperScrap);
+                    ItemsToSpawn.Add(Items.WaterBottle);
+                    break;
+
                 default:
                     break;
             }
