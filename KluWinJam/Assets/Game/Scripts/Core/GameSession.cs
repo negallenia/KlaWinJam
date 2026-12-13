@@ -7,6 +7,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using TMPro;
 
 namespace KluJam.Core
 {
@@ -111,9 +112,15 @@ namespace KluJam.Core
         public float chargeStep;
         private float currentCharge;
         private float stepCharge;
+        public int minutes;
+        public int pseudoMinutes;
+        public int seconds;
+        public int pseudoSeconds;
+        public TextMeshProUGUI TimerText;
+        private bool updateTimer;
 
-        /* Movement */
-        public float enemyStep;
+    /* Movement */
+    public float enemyStep;
 
         /* Attack stuff*/
         public event Action<EnemyAttack> AttackTriggered;
@@ -153,6 +160,8 @@ namespace KluJam.Core
         {
             Clock = new RunClock(content.timing.totalSeconds, content.timing.tickSeconds);
 
+            SetCountDown(minutes, seconds);
+
             currentCharge = 0;
             stepCharge = 0;
 
@@ -165,6 +174,44 @@ namespace KluJam.Core
             WarpProgress?.Invoke(0, content.phases.Count);
             TimeChanged?.Invoke();
             SetState(GameState.Intro);
+        }
+
+        void SetCountDown(int m, int s)
+        {
+            int totalSeconds = s + m * 60;
+
+            chargeStep = 100 / totalSeconds;
+
+            for (int i = 0; i < totalSeconds; i++)
+            {
+                bool loop = true;
+                while(loop)
+                {
+                    pseudoSeconds++;
+
+                    int ones = pseudoSeconds % 10;
+                    int tens = (pseudoSeconds / 10) % 10;
+
+                    if (pseudoSeconds >= 60)
+                    {
+                        pseudoMinutes++;
+                        pseudoSeconds = 0;
+
+                        int mins = pseudoMinutes % 10;
+                        if (mins == 4)
+                        {
+                            pseudoMinutes++;
+                        }
+                    }
+
+                    if (ones != 4 && tens != 4)
+                    {
+                        loop = false;
+                    }
+                }    
+            }
+
+            updateTimer = true;
         }
 
         /* Creates stantions only */
@@ -284,36 +331,8 @@ namespace KluJam.Core
 
         private void HandleGameTick()
         {
-            currentCharge += chargeStep;
-            stepCharge += chargeStep;
 
-            if (stepCharge > 33f)
-            {
-                stepCharge = 0f;
-                Charged?.Invoke();
-            }
-
-            // charge sound ?
-
-            if (currentCharge > (100 + chargeStep * 3))
-            {
-                SetState(GameState.Success);
-            }
-
-            /* move craft items if any */
-            /*
-            if (ItemList.Count > 0)
-            {
-                for (int i = 0; i < ItemList.Count; i++)
-                {
-                    if (ItemList[i].Prefab != null &&
-                        ItemList[i].Prefab.activeSelf)
-                    {
-                        DoItemMove(i);
-                    }
-                }
-            }
-            */
+            UpdateCharge();
 
             /* attack trigger */
             if (currentAttack == EnemyAttack.None)
@@ -326,6 +345,58 @@ namespace KluJam.Core
                     AttackTriggered?.Invoke(currentAttack);
                     GenerateCraftItems(currentAttack);
                 }
+            }
+        }
+
+        public void UpdateCharge()
+        {
+            if (updateTimer)
+            {
+                TimerText.text = $"Charge Time: {pseudoMinutes:D2}:{pseudoSeconds:D2}";
+
+                bool loop = true;
+                while (loop)
+                {
+                    pseudoSeconds--;
+
+                    int ones = pseudoSeconds % 10;
+                    int tens = (pseudoSeconds / 10) % 10;
+
+                    if (pseudoSeconds < 0)
+                    {
+                        pseudoMinutes--;
+                        pseudoSeconds = 59;
+
+                        int mins = pseudoMinutes % 10;
+                        if (mins == 4)
+                        {
+                            pseudoMinutes--;
+                        }
+                    }
+
+                    if (ones != 4 && tens != 4)
+                    {
+                        loop = false;
+                    }
+                }
+            }
+
+            currentCharge += chargeStep;
+            stepCharge += chargeStep;
+
+            if (stepCharge > 33f)
+            {
+                stepCharge = 0f;
+                Charged?.Invoke();
+            }
+            if (currentCharge >= 100)
+            {
+                updateTimer = false;
+            }
+
+            if (currentCharge > (100 + (chargeStep * 5)))
+            {
+                SetState(GameState.Success);
             }
         }
 
