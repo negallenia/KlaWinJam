@@ -18,60 +18,60 @@ namespace KluJam.Core
     public enum Direction { Up, Right, Down, Left }
     public enum Items
     {
-        None,
-        Antidote,
-        AssembledMask,
-        Candle,
-        Candleholder,
-        Clay,      
-        CopperScrap,
-        Cotton,
-        Cup,
-        Cylinder,
-        CylindersOiled,
-        CylindersWelded,
-        DecoyMagnet,
-        Fins,
-        FluffyMuffMask,
-        Glass,
-        HeatedSilver,
-        Heatsink,
-        HoneyComb,          
-        IronMaskBody,
-        Kaka,               
-        Leather,
-        Lens,               
-        LiquidPlastic,
-        MedBottle,
-        MetalScrap,
-        MetalScrapHot,      
-        Mirror,
-        MirrorForm,         
-        MirrorFrame,
-        Needle,
-        OilBottle,
-        Plastic,
-        Plate,
-        PotatoClean,
-        PotatoDirty,
-        Screw,
-        SilverBottle,
-        SilverCandleBase,
-        SoftWax,
-        SpaceCandleholder,
-        SpaceHeater,
-        SyringeBody,
-        SyringeMedicine,
-        SyringePusher,
-        Tank,
-        TankWater,
-        TeaCup,             
-        TeaCupHot,
-        TeaLeaf,
-        WaterBottle,
-        WaterWithTeaLeaf,
-        Wax,
-        Wire
+        None,               // 0
+        Antidote,           // 1
+        AssembledMask,      // 2
+        Candle,             // 3
+        Candleholder,       // 4
+        Clay,               // 5
+        CopperScrap,        // 6
+        Cotton,             // 7
+        Cup,                // 8
+        Cylinder,           // 9
+        CylindersOiled,     // 10  
+        CylindersWelded,    // 11
+        DecoyMagnet,        // 12
+        Fins,               // 13
+        FluffyMuffMask,     // 14
+        Glass,              // 15
+        HeatedSilver,       // 16
+        Heatsink,           // 17
+        HoneyComb,          // 18
+        IronMaskBody,       // 19
+        Kaka,               // 20
+        Leather,            // 21
+        Lens,               // 22
+        LiquidPlastic,      // 23
+        MedBottle,          // 24
+        MetalScrap,         // 25
+        MetalScrapHot,      // 26
+        Mirror,             // 27
+        MirrorForm,         // 28
+        MirrorFrame,        // 29
+        Needle,             // 30
+        OilBottle,          // 31
+        Plastic,            // 32
+        Plate,              // 33
+        PotatoClean,        // 34
+        PotatoDirty,        // 35
+        Screw,              // 36
+        SilverBottle,       // 37
+        SilverCandleBase,   // 38
+        SoftWax,            // 39
+        SpaceCandleholder,  // 40
+        SpaceHeater,        // 41
+        SyringeBody,        // 42
+        SyringeMedicine,    // 43
+        SyringePusher,      // 44
+        Tank,               // 45
+        TankWater,          // 46
+        TeaCup,             // 47
+        TeaCupHot,          // 48
+        TeaLeaf,            // 49
+        WaterBottle,        // 50
+        WaterWithTeaLeaf,   // 51
+        Wax,                // 52
+        Wire                // 53
     }
 
     public class CraftItem
