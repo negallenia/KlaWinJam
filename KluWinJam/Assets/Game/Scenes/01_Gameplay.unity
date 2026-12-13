@@ -7044,7 +7044,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'The alien is singing your ship apart! Build the countermeasure before it catches you.
 
-    
+
 
     Lay conveyor belts by clicking on an empty space on the left panel through the stations in the right recipe order!'
   m_TextDirection: 0
@@ -18958,8 +18958,8 @@ MonoBehaviour:
   session: {fileID: 897276107}
   targetImage: {fileID: 1692113907}
   Images:
-  - {fileID: 21300000, guid: c42bc93d97a862c48ab6c67ad8ee8bf5, type: 3}
-  - {fileID: 21300000, guid: 416d9ee168ae6364494505faba287c1c, type: 3}
+  - {fileID: 21300000, guid: 2719d77cb44b2674aa295c3f416b2b1a, type: 3}
+  - {fileID: 21300000, guid: b1061267216d24748892b08ef2cfa5a8, type: 3}
 --- !u!114 &1692113907
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20217,8 +20217,8 @@ MonoBehaviour:
   session: {fileID: 897276107}
   targetImage: {fileID: 1840203075}
   Images:
-  - {fileID: 21300000, guid: c42bc93d97a862c48ab6c67ad8ee8bf5, type: 3}
-  - {fileID: 21300000, guid: 416d9ee168ae6364494505faba287c1c, type: 3}
+  - {fileID: 21300000, guid: 36a3099fcd0712e44bd0e9a3b134a87f, type: 3}
+  - {fileID: 21300000, guid: cf4132622c8f18e4ba83415faef1985a, type: 3}
 --- !u!114 &1840203075
 MonoBehaviour:
   m_ObjectHideFlags: 0
