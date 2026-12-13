@@ -134,12 +134,15 @@ namespace KluJam.Core
         private int inputY;
         public GameObject[] ItemPrefabs;
         public float ItemSpeed;
+        public int nextItemToSpawn;
+        public bool canSpawn;
 
 
         public GameObject[] StationPrefabs;
         public GameObject ConveyorPrefab;
 
-        private List<CraftItem> ItemList = new List<CraftItem>();
+        private List<Items> ItemsToSpawn = new List<Items>();
+        private List<CraftItem> ActiveItemList = new List<CraftItem>();
 
         GameState beforePause;
         float transitionLeft;
@@ -233,14 +236,31 @@ namespace KluJam.Core
                 }
 
                 // too slow on game tick
-                if (ItemList.Count > 0)
+                if (canSpawn &&
+                    ItemsToSpawn.Count > 0)
                 {
-                    for (int i = 0; i < ItemList.Count; i++)
+                    ActiveItemList.Add(new CraftItem()
                     {
-                        if (ItemList[i].Prefab != null &&
-                            ItemList[i].Prefab.activeSelf)
+                        originalItemType = ItemsToSpawn[0],
+                        itemType = ItemsToSpawn[0],
+                    });
+                    int pointer = ActiveItemList.Count - 1;
+
+                    // need to correct that later if time allows
+                    ActiveItemList[pointer] = SetItem(ActiveItemList[pointer], pointer, inputX, inputY);
+
+                    ItemsToSpawn.RemoveAt(0);
+                    canSpawn = false;
+                }
+
+                if (ActiveItemList.Count > 0)
+                {
+                    for (int i = 0; i < ActiveItemList.Count; i++)
+                    {
+                        if (ActiveItemList[i].Prefab != null &&
+                            ActiveItemList[i].Prefab.activeSelf)
                         {
-                            Debug.Log($"ItemList : {ItemList.Count} i: {i}");
+                            Debug.Log($"ItemList : {ActiveItemList.Count} i: {i}");
                             DoItemMove(i);
                         }
                     }
@@ -481,45 +501,53 @@ namespace KluJam.Core
 
         private void GenerateCraftItems(EnemyAttack attack)
         {
+            canSpawn = false;
+            nextItemToSpawn = 0;
             switch (attack)
             {
                 case EnemyAttack.None:
-                    ItemList.Clear();
+                    ItemsToSpawn.Clear();
+                    ActiveItemList.Clear();
                     break;
                 case EnemyAttack.Poison:
-                    ItemList.Add(new CraftItem()
+                    ItemsToSpawn.Add(Items.MetalScrap);
+                    ItemsToSpawn.Add(Items.Plastic);
+                    ItemsToSpawn.Add(Items.Plastic);
+                    ItemsToSpawn.Add(Items.MedBottle);
+                    /*
+                    ActiveItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.MetalScrap,
                         itemType = Items.MetalScrap,
                     });
-                    ItemList.Add(new CraftItem()
+                    ActiveItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.Plastic,
                         itemType = Items.Plastic,
                     });
-                    ItemList.Add(new CraftItem()
+                    ActiveItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.Plastic,
                         itemType = Items.Plastic,
                     });
-                    ItemList.Add(new CraftItem()
+                    ActiveItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.MedBottle,
                         itemType = Items.MedBottle,
-                    });
+                    });*/
                     break;
                 case EnemyAttack.Tentacle:
-                    ItemList.Add(new CraftItem()
+                    ActiveItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.Clay,
                         itemType = Items.Clay,
                     });
-                    ItemList.Add(new CraftItem()
+                    ActiveItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.TeaLeaf,
                         itemType = Items.TeaLeaf,
                     });
-                    ItemList.Add(new CraftItem()
+                    ActiveItemList.Add(new CraftItem()
                     {
                         originalItemType = Items.WaterBottle,
                         itemType = Items.Plastic,
@@ -529,8 +557,19 @@ namespace KluJam.Core
                     break;
             }
 
+
+            if (ItemsToSpawn.Count > 0)
+            {
+                canSpawn = true;
+            }
+
             // Create only first item
-            ItemList[0] = SetItem(ItemList[0], 0, inputX, inputY);
+            //ActiveItemList[nextItemToSpawn] = SetItem(ActiveItemList[0], 0, inputX, inputY);
+            //nextItemToSpawn += 1;
+            //if (nextItemToSpawn >= ActiveItemList.Count)
+            //{
+            //    nextItemToSpawn = 0;
+            //}
             /*
             if (ItemList.Count > 0)
             {
@@ -556,40 +595,34 @@ namespace KluJam.Core
             item.Prefab.SetActive(false);
 
             item.Prefab.SetActive(true);
+            canSpawn = false;
             return item;
         }
 
         private void DestroyItem(int i)
         {
-            Debug.Log($"Trying remove item {ItemList[i].itemNumber}");
+            Debug.Log($"Trying remove item {ActiveItemList[i].itemNumber}");
 
-            ItemList.Add(new CraftItem()
-            {
-                currentTileX = inputX,
-                currentTileY = inputY,
-                itemType = ItemList[i].originalItemType,
-                originalItemType = ItemList[i].originalItemType
-            });
+            Items itemToCreate = ActiveItemList[i].originalItemType;
 
-            Destroy(ItemList[i].Prefab);
-            ItemList.RemoveAt(i);
+            Destroy(ActiveItemList[i].Prefab);
+            ActiveItemList.RemoveAt(i);
 
-            int lastItem = ItemList.Count - 1;
-            ItemList[lastItem] = SetItem(ItemList[lastItem], lastItem, inputX, inputY);
+            ItemsToSpawn.Add(itemToCreate);
             return;
         }
 
         private void DoItemMove(int i)
         {
-            if (ItemList[i].Prefab == null)
+            if (ActiveItemList[i].Prefab == null)
             {
                 return;
             }
 
             // get direction
-            int movingToX = ItemList[i].currentTileX;
-            int movingToY = ItemList[i].currentTileY;
-            Direction direction = board.tiles[ItemList[i].currentTileX, ItemList[i].currentTileY].outputDirection;
+            int movingToX = ActiveItemList[i].currentTileX;
+            int movingToY = ActiveItemList[i].currentTileY;
+            Direction direction = board.tiles[ActiveItemList[i].currentTileX, ActiveItemList[i].currentTileY].outputDirection;
             Debug.Log($"Tile X: {movingToX} Y:{movingToY} Output: {direction}");
             switch (direction)
             {
@@ -613,7 +646,7 @@ namespace KluJam.Core
 
             Vector2 movingToVector = new Vector2(50 + movingToX * TileSize, -50 - movingToY * TileSize);
 
-            RectTransform rect = ItemList[i].Prefab.GetComponent<RectTransform>();
+            RectTransform rect = ActiveItemList[i].Prefab.GetComponent<RectTransform>();
             rect.anchoredPosition = Vector2.MoveTowards(
                 rect.anchoredPosition,
                 movingToVector,
@@ -623,6 +656,14 @@ namespace KluJam.Core
             // if distance more then half -> change current tile
             if (Vector2.Distance(rect.anchoredPosition, movingToVector) < 0.5f)
             {
+                if (board.tiles[ActiveItemList[i].currentTileX, ActiveItemList[i].currentTileY].stationType == StationType.Input)
+                {
+                    if (ActiveItemList.Count > nextItemToSpawn)
+                    {
+                        canSpawn = true;
+                    }
+                }
+
                 if (movingToX < 0 || movingToY < 0 ||
                     movingToX > Columns || movingToY > Rows ||
                     !board.tiles[movingToX, movingToY].occupied)
@@ -632,8 +673,8 @@ namespace KluJam.Core
                     return;
                 }
 
-                ItemList[i].currentTileX = movingToX;
-                ItemList[i].currentTileY = movingToY;
+                ActiveItemList[i].currentTileX = movingToX;
+                ActiveItemList[i].currentTileY = movingToY;
 
                 // change item if crafting station
                 if (board.tiles[movingToX, movingToY].occupied &&
@@ -644,7 +685,7 @@ namespace KluJam.Core
             }
 
             // draw on top
-            ItemList[i].Prefab.transform.SetAsLastSibling();
+            ActiveItemList[i].Prefab.transform.SetAsLastSibling();
         }
 
 
@@ -659,7 +700,7 @@ namespace KluJam.Core
                 return;
             }
 
-            switch (ItemList[i].itemType)
+            switch (ActiveItemList[i].itemType)
             {
                 // final items 
                 case Items.Antidote:
@@ -671,7 +712,7 @@ namespace KluJam.Core
                 case Items.Mirror:
                 case Items.Heatsink:
                 case Items.HoneyComb:
-                    ItemList[i].itemType = Items.Kaka;
+                    ActiveItemList[i].itemType = Items.Kaka;
                     break;
 
                 // Assembler 
@@ -696,7 +737,7 @@ namespace KluJam.Core
                             if (!UseStation(x, y, i)) return;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -718,7 +759,7 @@ namespace KluJam.Core
                             if (!UseStation(x, y, i)) return;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -733,7 +774,7 @@ namespace KluJam.Core
                             if (!UseStation(x, y, i)) return;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -746,7 +787,7 @@ namespace KluJam.Core
                             if (!UseStation(x, y, i)) return;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -756,13 +797,13 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            ItemList[i].itemType = Items.MetalScrapHot;
+                            ActiveItemList[i].itemType = Items.MetalScrapHot;
                             break;
                         case StationType.Welder:
                             if (!UseStation(x, y, i)) return;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -772,10 +813,10 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            ItemList[i].itemType = Items.MetalScrapHot;
+                            ActiveItemList[i].itemType = Items.MetalScrapHot;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -789,30 +830,30 @@ namespace KluJam.Core
                             switch (currentAttack)
                             {
                                 case EnemyAttack.Poison:
-                                    ItemList[i].itemType = FormNext(x, y, Items.Needle);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.Needle);
                                     break;
                                 case EnemyAttack.Lazer:
-                                    ItemList[i].itemType = FormNext(x, y, Items.Screw, Items.MirrorFrame, Items.Lens);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.Screw, Items.MirrorFrame, Items.Lens);
                                     break;
                                 case EnemyAttack.Singing:
-                                    ItemList[i].itemType = FormNext(x, y, Items.Screw);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.Screw);
                                     break;
                                 case EnemyAttack.Freeze:
-                                    ItemList[i].itemType = FormNext(x, y, Items.Cylinder, Items.Wire);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.Cylinder, Items.Wire);
                                     break;
                                 case EnemyAttack.Hit:
-                                    ItemList[i].itemType = FormNext(x, y, Items.Tank, Items.Fins);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.Tank, Items.Fins);
                                     break;
                                 case EnemyAttack.EnergyDrain:
-                                    ItemList[i].itemType = FormNext(x, y, Items.Screw, Items.Wire);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.Screw, Items.Wire);
                                     break;
                                 default:
-                                    ItemList[i].itemType = Items.Kaka;
+                                    ActiveItemList[i].itemType = Items.Kaka;
                                     break;
                             }
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -821,10 +862,10 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            ItemList[i].itemType = Items.LiquidPlastic;
+                            ActiveItemList[i].itemType = Items.LiquidPlastic;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -838,15 +879,15 @@ namespace KluJam.Core
                             switch (currentAttack)
                             {
                                 case EnemyAttack.Poison:
-                                    ItemList[i].itemType = FormNext(x, y, Items.SyringeBody, Items.SyringePusher);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.SyringeBody, Items.SyringePusher);
                                     break;
                                 default:
-                                    ItemList[i].itemType = Items.Kaka;
+                                    ActiveItemList[i].itemType = Items.Kaka;
                                     break;
                             }
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -855,10 +896,10 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            ItemList[i].itemType = Items.SoftWax;
+                            ActiveItemList[i].itemType = Items.SoftWax;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -869,10 +910,10 @@ namespace KluJam.Core
                         case StationType.Burner:
                             return;
                         case StationType.Former:
-                            ItemList[i].itemType = Items.Candle;
+                            ActiveItemList[i].itemType = Items.Candle;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -881,13 +922,13 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            ItemList[i].itemType = Items.HeatedSilver;
+                            ActiveItemList[i].itemType = Items.HeatedSilver;
                             break;
                         case StationType.Dispenser:
                             if (!UseStation(x, y, i)) return;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -901,15 +942,15 @@ namespace KluJam.Core
                             switch (currentAttack)
                             {
                                 case EnemyAttack.Swarm:
-                                    ItemList[i].itemType = FormNext(x, y, Items.Plate, Items.SilverCandleBase);
+                                    ActiveItemList[i].itemType = FormNext(x, y, Items.Plate, Items.SilverCandleBase);
                                     break;
                                 default:
-                                    ItemList[i].itemType = Items.Kaka;
+                                    ActiveItemList[i].itemType = Items.Kaka;
                                     break;
                             }
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -918,10 +959,10 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Former:
-                            ItemList[i].itemType = Items.Cup;
+                            ActiveItemList[i].itemType = Items.Cup;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -935,7 +976,7 @@ namespace KluJam.Core
                             if (!UseStation(x, y, i)) return;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -944,10 +985,10 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            ItemList[i].itemType = Items.TeaCupHot;
+                            ActiveItemList[i].itemType = Items.TeaCupHot;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -956,10 +997,10 @@ namespace KluJam.Core
                     switch (stationType)
                     {
                         case StationType.Burner:
-                            ItemList[i].itemType = Items.SpaceCandleholder;
+                            ActiveItemList[i].itemType = Items.SpaceCandleholder;
                             break;
                         default:
-                            ItemList[i].itemType = Items.Kaka;
+                            ActiveItemList[i].itemType = Items.Kaka;
                             break;
                     }
                     break;
@@ -982,9 +1023,9 @@ namespace KluJam.Core
                     return;
             }
 
-            Destroy(ItemList[i].Prefab);
+            Destroy(ActiveItemList[i].Prefab);
 
-            SetItem(ItemList[i], i, x, y);
+            SetItem(ActiveItemList[i], i, x, y);
         }
 
         private Items FormNext(int x, int y, params Items[] parts)
@@ -1003,7 +1044,7 @@ namespace KluJam.Core
             StationType stationType = board.tiles[x, y].stationType;
             Items stationSlotA = board.tiles[x, y].stationSlotA;
             Items stationSlotB = board.tiles[x, y].stationSlotB;
-            Items arrived = ItemList[i].itemType;
+            Items arrived = ActiveItemList[i].itemType;
             Items result = Items.Kaka;
 
             switch (stationType)
@@ -1035,7 +1076,7 @@ namespace KluJam.Core
 
             board.tiles[x, y].stationSlotA = Items.None;
             board.tiles[x, y].stationSlotB = Items.None;
-            ItemList[i].itemType = result;
+            ActiveItemList[i].itemType = result;
             return true;
         }
 
