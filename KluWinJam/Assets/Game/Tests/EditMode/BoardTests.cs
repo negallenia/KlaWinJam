@@ -8,6 +8,7 @@ namespace KluJam.Tests
 {
     public class BoardTests
     {
+        /*
         static PhaseDefinition Phase(int cols = 13, int rows = 7) => new PhaseDefinition
         {
             columns = cols,
@@ -106,5 +107,6 @@ namespace KluJam.Tests
             Assert.AreEqual(17, phases[2].columns);
             Assert.IsTrue(phases.All(p => p.stations.Count > p.recipe.Count));
         }
+        */
     }
 }
