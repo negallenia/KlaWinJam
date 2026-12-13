@@ -1,25 +1,22 @@
 fileFormatVersion: 2
-guid: 8f5dc8f65fffd6d4dab7c7ce32f6f840
+guid: 935690826813ae343b8f732014cc4272
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8609661933169443212
-    second: arrows_in_out-2.png_0
+      213: 1830094143224563904
+    second: ship_burn_effect-1.png_0
   - first:
-      213: -5538998567281605650
-    second: arrows_in_out-2.png_1
+      213: 6146658783684809147
+    second: ship_burn_effect-1.png_1
   - first:
-      213: 2789386672188697416
-    second: arrows_in_out-2.png_2
+      213: -8726520770977457622
+    second: ship_burn_effect-1.png_2
   - first:
-      213: -5916345172301576896
-    second: arrows_in_out-2.png_3
+      213: -8028979868522311159
+    second: ship_burn_effect-1.png_3
   - first:
-      213: 4279547925821322279
-    second: arrows_in_out-2.png_4
-  - first:
-      213: -5250711444982866822
-    second: arrows_in_out-2.png_5
+      213: -6984126775233062900
+    second: ship_burn_effect-1.png_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -130,13 +127,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: arrows_in_out-2.png_0
+      name: ship_burn_effect-1.png_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 33
-        width: 5
-        height: 9
+        x: 15
+        y: 73
+        width: 7
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -145,20 +142,86 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 47e7b357616548880800000000000000
-      internalID: -8609661933169443212
+      spriteID: 0c84c605decc56910800000000000000
+      internalID: 1830094143224563904
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: arrows_in_out-2.png_1
+      name: ship_burn_effect-1.png_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1511de8915d4550800000000000000
+      internalID: 6146658783684809147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ship_burn_effect-1.png_2
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a12d8089b25e680800000000000000
+      internalID: -8726520770977457622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ship_burn_effect-1.png_3
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 50
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90217f35955539090800000000000000
+      internalID: -8028979868522311159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ship_burn_effect-1.png_4
       rect:
         serializedVersion: 2
         x: 59
-        y: 33
-        width: 5
-        height: 9
+        y: 10
+        width: 20
+        height: 33
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -167,96 +230,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ee348c166268123b0800000000000000
-      internalID: -5538998567281605650
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arrows_in_out-2.png_2
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 21
-        width: 5
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 84b24094664e5b620800000000000000
-      internalID: 2789386672188697416
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arrows_in_out-2.png_3
-      rect:
-        serializedVersion: 2
-        x: 59
-        y: 21
-        width: 5
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0450e54796be4eda0800000000000000
-      internalID: -5916345172301576896
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arrows_in_out-2.png_4
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 9
-        width: 5
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 724f6dd1a22046b30800000000000000
-      internalID: 4279547925821322279
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arrows_in_out-2.png_5
-      rect:
-        serializedVersion: 2
-        x: 59
-        y: 9
-        width: 5
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a7cd7bf92c9b127b0800000000000000
-      internalID: -5250711444982866822
+      spriteID: c0850ff83b5631f90800000000000000
+      internalID: -6984126775233062900
       vertices: []
       indices: 
       edges: []
@@ -275,12 +250,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      arrows_in_out-2.png_0: -8609661933169443212
-      arrows_in_out-2.png_1: -5538998567281605650
-      arrows_in_out-2.png_2: 2789386672188697416
-      arrows_in_out-2.png_3: -5916345172301576896
-      arrows_in_out-2.png_4: 4279547925821322279
-      arrows_in_out-2.png_5: -5250711444982866822
+      ship_burn_effect-1.png_0: 1830094143224563904
+      ship_burn_effect-1.png_1: 6146658783684809147
+      ship_burn_effect-1.png_2: -8726520770977457622
+      ship_burn_effect-1.png_3: -8028979868522311159
+      ship_burn_effect-1.png_4: -6984126775233062900
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
